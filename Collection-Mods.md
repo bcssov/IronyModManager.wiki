@@ -16,7 +16,7 @@ Export button will prompt you on the location where to export your collection. E
 1. Export the collection data (name, mod order)
 2. Export the patch collection mod (if available)
 Notes: 
-- The collection which will be exported is the currently selected one in the dropdown.
+- The collection which will be exported is the currently selected one in the dropdown
 - Collection is exported as a zip file
 
 ### Importing Collection
