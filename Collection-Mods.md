@@ -35,6 +35,11 @@ Mods can be sorted by toggling the collection mod name column headers. The grid 
 ### Reordering Mods
 The reordering can be done by using the numeric up and down textbox buttons, by directly editing the position number in the textbox or by draging and dropping the mod item.
 
+### Saving Options
+The application will remember all of your options as soon as you perform an operation. What is remembered is the following:
+1. Sort order
+2. Search Mods text
+
 ### Applying Collection
 In order to reflect the collection on the game the collection must be applied this can be done by clicking the apply button. By doing so the changes should be reflected in the Paradox Launcher as well. The mod visual mod order that is applied to Paradox Launcher is as follows:
 1. All enabled mods are applied according to the load order set in the Collection Mods section.
