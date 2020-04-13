@@ -23,19 +23,29 @@ The application will remember all of your options as soon as you perform an oper
 
 ### Context Actions
 By right clicking on a Mod you can perform the following actions:
-#### Open Mod Url
+* Open Mod Url
+
 It opens the mod homepage in the browser.
-#### Copy Mod Url
+* Copy Mod Url
+
 It will copy the mod homepage url to the clipboard.
-#### Delete And Reload
+* Delete And Reload
+
 It will delete the mod desciptor and regenerate the descriptor.
-#### Delete All And Reload
+* Delete All And Reload
+
 It will delete all visible mod descriptors and regenerate the descriptors.
-#### Lock
+* Lock
+
 It will set the readonly descriptor file flag attribute for the hovered mod.
-#### Lock All
+
+* Lock All
+
 It will set the readonly descriptor file flag attribute for all visible mods.
-#### Unlock
+
+* Unlock
+
 It will remove the readonly descriptor file flag attribute for the hovered mod.
-#### Unlock All
+
+* Unlock All
 it will remove the readonly descriptor file flag attribute for all visible mods.
