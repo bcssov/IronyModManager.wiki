@@ -46,6 +46,7 @@ The application will remember all of your options as soon as you perform an oper
 In order to reflect the collection on the game the collection must be applied this can be done by clicking the apply button. By doing so the changes should be reflected in the Paradox Launcher as well. The mod visual mod order that is applied to Paradox Launcher is as follows:
 1. All enabled mods are applied according to the load order set in the Collection Mods section.
 2. All other mods that are in the Installed Mods section are set according to the order that is selected in Installed Mods section.
+
 NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
 
 ### Conflict Solver
