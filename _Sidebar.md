@@ -1,4 +1,4 @@
 * [Home](home)
 * Mod Management
-    * [Basic Options](Basic_Options)
-    * [Installed Mods](Installed_Mods)
+    * [Basic Options](Basic-Options)
+    * [Installed Mods](Installed-Mods)
