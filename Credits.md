@@ -228,8 +228,6 @@ Version:4.9.2
 
 project URL:https://simpleinjector.org/
 
-##############################
-
 Description:Adds support for packaging sets of related services to allow registering them together. Consumers can implement the IPackage interface and use the RegisterPackages extension method to dynamically add registrations in the supplied list of assemblies.
 
 licenseUrl:https://licenses.nuget.org/MIT
