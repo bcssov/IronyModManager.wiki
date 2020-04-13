@@ -50,7 +50,7 @@ In order to reflect the collection on the game the collection must be applied th
 NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
 
 ### Conflict Solver
-Clicking this button will initiate conflict solver. Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see [Conflict Solver](Conflict-Solver).
+Clicking this button will initiate conflict solver. Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see Conflict Solver section.
 
 ### Context Actions
 By right clicking on a Mod you can perform the following actions:
