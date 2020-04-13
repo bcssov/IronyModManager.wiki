@@ -1,0 +1,22 @@
+![installedmods](https://user-images.githubusercontent.com/5864390/79086848-d3e99880-7d3d-11ea-9e10-a9e85cc34445.jpg)
+
+Installed Mods section is where all of your installed mods are visible. This selection does not have any impact whether a mod will be enabled or disabled in the game. 
+
+### Filtering Mods
+By entering a query term in the Filter Mods text box you can filter mods by name or by their remote id. Querying will be performed by partial matching. This means that anything that matches the entered query term will be shown.
+
+In order to reset the textbox either hit the X button next to the textbox or simply delete all text.
+
+### Sorting Mods
+Mods can be sorted by toggling the installed mods column headers. The grid supports sorting by all the column headers.
+
+### Moving the mod to the Collection Mods section
+In order to move a mod to the Collection Mods section just toggle the selected checkbox. By performing this action the mod will be active in game. If you deselect the checkbox the mod will be removed from the Collection Mods section as well.
+
+If you toggle the column header checkbox all visible mods will be selected. You can use this in combination with filters textbox to enable\disable certain mods from the Collection.
+
+### Saving Options
+The application will remember all of your options as soon as you perform an operation. What is remembered is the following:
+1. Sort column
+2. Sort column sort order
+3. Filter Mods text
