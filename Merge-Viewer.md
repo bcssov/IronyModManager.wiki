@@ -37,11 +37,11 @@ Finds next\prev conflict.
 
 * Copy text
 
+Copies definition code to clipboard.
+
 * Edit
 
 Allows you to edit the virtual definition code directly in a textbox.
-
-Copies definition code to clipboard.
 
 * Move up\down
 
