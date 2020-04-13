@@ -49,4 +49,4 @@ It will remove the readonly descriptor file flag attribute for the hovered mod.
 
 * Unlock All
 
-it will remove the readonly descriptor file flag attribute for all visible mods.
+It will remove the readonly descriptor file flag attribute for all visible mods.
