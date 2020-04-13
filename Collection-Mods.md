@@ -32,7 +32,7 @@ These actions will overwrite any existing collection data by that name. This mea
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
 
 ### Sorting Mods
-Mods can be sorted by toggling the collection mod name column headers. The grid supports sorting by mod name column header only.
+Mods can be sorted by toggling the collection mod name column header. The grid supports sorting by mod name column header only.
 
 ### Reordering Mods
 The reordering can be done by using the numeric up and down textbox buttons, by directly editing the position number in the textbox or by draging and dropping the mod item.
