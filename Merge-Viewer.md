@@ -48,7 +48,9 @@ Copies definition code to clipboard.
 Moves the selected code block up or down.
 
 ### Resolve
-Resolving a conflict will write the virtual definition code do the patch collection. The conflict will dissapear from the conflicted objects tree view.
+Resolving a conflict will write the virtual definition code do the patch collection. The conflict will dissapear from the conflicted objects tree view. Conflicted objects will only be shown again (when conflict solver is run again) under these conditions:
+1. Mod collection has been changed (mod added\removed)
+2. An existing definition was changed (due to a mod update)
 
 ### Back
 Navigates back to the main screen.
