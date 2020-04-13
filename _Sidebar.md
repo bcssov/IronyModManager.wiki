@@ -5,4 +5,4 @@
     * [Collection Mods](Collection-Mods)
     * [Installing New Mods](Installing-New-Mods)
 * Conflict Solver
-    [Conflicted Objects](Conflicted-Objects)
+    * [Conflicted Objects](Conflicted-Objects)
