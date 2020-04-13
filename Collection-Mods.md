@@ -1,0 +1,39 @@
+![collectionmods](https://user-images.githubusercontent.com/5864390/79087490-b3bad900-7d3f-11ea-8ef9-e41bcca15abf.jpg)
+
+Collection Mods section is where you manage all mods that are going to be enabled in the game. In this section you can manage your load order, check for conflicts and of course apply the mod collection. 
+
+IMPORTANT: Before you do anything if the collections section dropdown is empty your first step is to create a new collection.
+
+### Creating a collection
+First time you take a look at this section you will notice that the dropdown is empty. In order to be able to manage your mods press the "+" button next to the dropdown in order to create one. A new screen will be opened prompting you to enter a new collection name.
+![newcol](https://user-images.githubusercontent.com/5864390/79087770-a81be200-7d40-11ea-9e56-4feb980a9451.jpg)
+
+### Deleting a collection
+In order to delete a collection press the "-" button next to the dropdown. You will be prompted to confirm the action. This action is irreversible and will delete your collection patch mod as well.
+
+### Exporting Collection
+Export button will prompt you on the location where to export your collection. Export function will:
+1. Export the collection data (name, mod order)
+2. Export the patch collection mod (if available)
+Notes: 
+- The collection which will be exported is the currently selected one in the dropdown.
+- Collection is exported as a zip file
+
+### Importing Collection
+Import button will prompt you on the location of the exported collection. Once a collection is selected to for import it will:
+1. Import the collection data
+2. Import the patch collection mod (if available)
+Notes:
+These actions will overwrite any existing collection data by that name. This means it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
+
+### Searching Mods
+Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
+
+### Applying Collection
+In order to reflect the collection on the game the collection must be applied this can be done by clicking the apply button. By doing so the changes should be reflected in the Paradox Launcher as well. The mod visual mod order that is applied to Paradox Launcher is as follows:
+1. All enabled mods are applied according to the load order set in the Collection Mods section.
+2. All other mods that are in the Installed Mods section are set according to the order that is selected in Installed Mods section.
+NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
+
+### Conflict Solver
+Clicking this button will initiate conflict solver. Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see [Conflict Solver](Conflict-Solver).
