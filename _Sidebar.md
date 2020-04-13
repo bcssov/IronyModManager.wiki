@@ -3,3 +3,4 @@
     * [Basic Options](Basic-Options)
     * [Installed Mods](Installed-Mods)
     * [Collection Mods](Collection-Mods)
+    * [Installing New Mods](Installing-New-Mods)
