@@ -10,4 +10,5 @@ The mods are installed on the following actions automatically:
 Mods are detected and installed from the following locations:
 1. Steam workshop content directory
 2. Documents\Paradox Interactive\Stellaris\mod directory
+
 Irony Mod Manager will scan both of these directories for any directory and or zip file containing a file called "descriptor.mod".
