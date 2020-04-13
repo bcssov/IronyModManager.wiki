@@ -21,7 +21,7 @@ Notes:
 - Collection is exported as a zip file
 
 ### Importing Collection
-Import button will prompt you on the location of the exported collection. Once a collection is selected to for import it will:
+Import button will prompt you on the location of the exported collection. Once a collection is selected for import it will:
 1. Import the collection data
 2. Import the patch collection mod (if available)
 
