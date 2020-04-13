@@ -58,3 +58,5 @@ By right clicking on a Mod you can perform the following actions:
 
 It opens the mod homepage in the browser.
 * Copy Mod Url
+
+It will copy the mod homepage url to the clipboard.
