@@ -20,3 +20,22 @@ The application will remember all of your options as soon as you perform an oper
 1. Sort column
 2. Sort column sort order
 3. Filter Mods text
+
+### Context Actions
+By right clicking on a Mod you can perform the following actions:
+#### Open Mod Url
+It opens the mod homepage in the browser.
+#### Copy Mod Url
+It will copy the mod homepage url to the clipboard.
+#### Delete And Reload
+It will delete the mod desciptor and regenerate the descriptor.
+#### Delete All And Reload
+It will delete all visible mod descriptors and regenerate the descriptors.
+#### Lock
+It will set the readonly descriptor file flag attribute for the hovered mod.
+#### Lock All
+It will set the readonly descriptor file flag attribute for all visible mods.
+#### Unlock
+It will remove the readonly descriptor file flag attribute for the hovered mod.
+#### Unlock All
+it will remove the readonly descriptor file flag attribute for all visible mods.
