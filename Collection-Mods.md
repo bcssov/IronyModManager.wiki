@@ -15,6 +15,7 @@ In order to delete a collection press the "-" button next to the dropdown. You w
 Export button will prompt you on the location where to export your collection. Export function will:
 1. Export the collection data (name, mod order)
 2. Export the patch collection mod (if available)
+
 Notes: 
 - The collection which will be exported is the currently selected one in the dropdown
 - Collection is exported as a zip file
@@ -23,6 +24,7 @@ Notes:
 Import button will prompt you on the location of the exported collection. Once a collection is selected to for import it will:
 1. Import the collection data
 2. Import the patch collection mod (if available)
+
 Notes:
 These actions will overwrite any existing collection data by that name. This means it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
 
