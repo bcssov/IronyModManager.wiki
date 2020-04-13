@@ -7,3 +7,4 @@
 * Conflict Solver
     * [Conflicted Objects](Conflicted-Objects)
     * [Merge Viewer](Merge-Viewer)
+    * [Binary Merge Viewer](Binary-Merge-Viewer)
