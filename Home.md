@@ -1,0 +1,26 @@
+# Testing Notes
+Project is still in an alpha phase in order to avoid any data loss please backup your Documents\Paradox Interactive\Stellaris directory.
+
+# About
+Irony Mod Manager is a new mod manager for Paradox Games which at the moment supports Stellaris only but at a later date support for additional games will be added. The games which will be supported are the ones which support the newest Paradox Launcher.
+
+# Supported Platforms
+* Windows x64
+* Linux x64 (to be added at a later date)
+* Mac x64 (to be added at a later date)
+
+# Main Features
+* Mod Management
+    * Searching\Filtering mods
+    * Ordering mods alphabetically (A-Z\Z-A)
+    * Reordering mods (Move up\down, Move to top\bottom, specifying exact position and drag and drop)
+* Collections
+    * Export
+    * Import
+* Conflict Solver
+    * Detects conflicts regardless of filename
+    * Exports resolved conflict to a separate patch collection
+    * Exports patch collection via export\import collection option
+
+# Reporting an issue
+All software has bugs or glitches if you encountered what seems to be a bug or a glitch please open an issue [here](https://github.com/bcssov/IronyModManager/issues). If you experienced an app crash please submit your app log which can be found in Irony Mod Managers logs directory. If you experienced a glitch please provide detailed steps on how to reproduce the issue.
