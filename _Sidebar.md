@@ -6,3 +6,4 @@
     * [Installing New Mods](Installing-New-Mods)
 * Conflict Solver
     * [Conflicted Objects](Conflicted-Objects)
+    * [Merge Viewer](Merge-Viewer)
