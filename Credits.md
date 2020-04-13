@@ -1,4 +1,4 @@
-Irony Mod Manager wouldn't be possible without these components:
+Irony Mod Manager wouldn't be possible without these components.
 
 
 
