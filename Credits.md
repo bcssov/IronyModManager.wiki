@@ -1,6 +1,6 @@
 Irony Mod Manager wouldn't be possible without these components.
 
-##############################
+#########################
 
 Package:Avalonia
 
@@ -16,7 +16,23 @@ license Type:MIT
 
 
 
-##############################
+#########################
+
+Package:Avalonia.AvaloniaEdit
+
+Version:0.9.0-preview1
+
+project URL:https://github.com/AvaloniaUI/AvaloniaEdit
+
+Description:A port of AvalonEdit to the AvaloniaUI Framework.
+
+licenseUrl:http://opensource.org/licenses/MIT
+
+license Type:MIT
+
+
+
+#########################
 
 Package:Avalonia.Desktop
 
@@ -32,7 +48,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:Avalonia.ReactiveUI
 
@@ -48,7 +64,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:DiffPlex
 
@@ -64,7 +80,7 @@ license Type:Apache-2
 
 
 
-##############################
+#########################
 
 Package:info.lundin.math.dll
 
@@ -80,7 +96,7 @@ license Type:Microsoft Public License (MS-PL)
 
 
 
-##############################
+#########################
 
 Package:Material.Avalonia
 
@@ -96,7 +112,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:MessageBox.Avalonia
 
@@ -112,7 +128,7 @@ license Type:Apache-2.0
 
 
 
-##############################
+#########################
 
 Package:Microsoft.VisualStudio.SlowCheetah
 
@@ -128,7 +144,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:Nerdbank.GitVersioning
 
@@ -144,7 +160,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:NLog
 
@@ -188,7 +204,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 
 
-##############################
+#########################
 
 Package:ReactiveUI
 
@@ -204,7 +220,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:SimpleInjector
 
@@ -220,7 +236,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:SimpleInjector.Packaging
 
@@ -236,7 +252,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:SmartFormat.NET
 
@@ -244,7 +260,7 @@ Version:2.5.0
 
 project URL:https://github.com/axuno/SmartFormat
 
-##############################
+#########################
 
 Package:Splat.NLog
 
@@ -260,7 +276,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:Splat.SimpleInjector
 
@@ -276,7 +292,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:StrongNamer
 
@@ -292,7 +308,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:AutoMapper
 
@@ -308,7 +324,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:Castle.Core
 
@@ -324,7 +340,7 @@ license Type:Apache-2
 
 
 
-##############################
+#########################
 
 Package:Newtonsoft.Json
 
@@ -340,15 +356,15 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:SharpCompress
 
-Version:0.24.0
+Version:0.25.0
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
-Description:SharpCompress is a compression library for NET Standard 1.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
+Description:SharpCompress is a compression library for NET Standard 1.3/2.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
 
 licenseUrl:https://github.com/adamhathcock/sharpcompress/blob/master/LICENSE.txt
 
@@ -356,16 +372,18 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:FluentAssertions
 
-Version:5.10.2
+Version:5.10.3
 
 project URL:https://www.fluentassertions.com/
 
 Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or
+
       BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
+
       Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
@@ -374,7 +392,7 @@ license Type:Apache-2.0
 
 
 
-##############################
+#########################
 
 Package:Microsoft.NET.Test.Sdk
 
@@ -390,7 +408,7 @@ license Type:MIT
 
 
 
-##############################
+#########################
 
 Package:Moq
 
@@ -406,7 +424,7 @@ license Type:BSD 3-Clause License
 
 
 
-##############################
+#########################
 
 Package:xunit
 
@@ -426,7 +444,7 @@ license Type:Apache-2
 
 
 
-##############################
+#########################
 
 Package:xunit.runner.visualstudio
 
@@ -442,7 +460,7 @@ license Type:Apache-2
 
 
 
-##############################
+#########################
 
 Package:CodexMicroORM.Core
 
@@ -458,7 +476,7 @@ license Type:Apache-2.0
 
 
 
-##############################
+#########################
 
 Package:MimeMapping
 
@@ -488,41 +506,7 @@ license Type:MIT
 
 
 
-##############################
-
-Package:Microsoft.Win32.Registry
-
-Version:4.7.0
-
-project URL:https://github.com/dotnet/corefx
-
-Description:Provides support for accessing and modifying the Windows Registry.
-
-
-
-Commonly Used Types:
-
-Microsoft.Win32.RegistryKey
-
-Microsoft.Win32.Registry
-
-Microsoft.Win32.RegistryValueKind
-
-Microsoft.Win32.RegistryHive
-
-Microsoft.Win32.RegistryView
-
- 
-
-When using NuGet 3.x this package requires at least version 3.4.
-
-licenseUrl:https://licenses.nuget.org/MIT
-
-license Type:MIT
-
-
-
-##############################
+#########################
 
 Package:Flettu
 
@@ -538,7 +522,7 @@ license Type:BSD 2-Clause "Simplified" License
 
 
 
-##############################
+#########################
 
 Package:System.Data.HashFunction.MetroHash
 
@@ -554,7 +538,7 @@ license Type:Apache-2
 
 
 
-##############################
+#########################
 
 Package:Jot
 
