@@ -1,6 +1,8 @@
 Irony Mod Manager wouldn't be possible without these components.
 
-#########################
+
+
+##############################################
 
 Package:Avalonia
 
@@ -16,7 +18,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Avalonia.AvaloniaEdit
 
@@ -32,7 +34,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Avalonia.Desktop
 
@@ -48,7 +50,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Avalonia.ReactiveUI
 
@@ -64,7 +66,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:DiffPlex
 
@@ -80,7 +82,7 @@ license Type:Apache-2
 
 
 
-#########################
+##############################################
 
 Package:info.lundin.math.dll
 
@@ -96,7 +98,7 @@ license Type:Microsoft Public License (MS-PL)
 
 
 
-#########################
+##############################################
 
 Package:Material.Avalonia
 
@@ -112,7 +114,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:MessageBox.Avalonia
 
@@ -128,7 +130,7 @@ license Type:Apache-2.0
 
 
 
-#########################
+##############################################
 
 Package:Microsoft.VisualStudio.SlowCheetah
 
@@ -144,7 +146,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Nerdbank.GitVersioning
 
@@ -160,7 +162,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:NLog
 
@@ -204,7 +206,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 
 
-#########################
+##############################################
 
 Package:ReactiveUI
 
@@ -220,7 +222,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:SimpleInjector
 
@@ -236,7 +238,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:SimpleInjector.Packaging
 
@@ -252,7 +254,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:SmartFormat.NET
 
@@ -260,7 +262,7 @@ Version:2.5.0
 
 project URL:https://github.com/axuno/SmartFormat
 
-#########################
+##############################################
 
 Package:Splat.NLog
 
@@ -276,7 +278,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Splat.SimpleInjector
 
@@ -292,7 +294,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:StrongNamer
 
@@ -308,7 +310,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:AutoMapper
 
@@ -324,7 +326,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Castle.Core
 
@@ -340,7 +342,7 @@ license Type:Apache-2
 
 
 
-#########################
+##############################################
 
 Package:Newtonsoft.Json
 
@@ -356,7 +358,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:SharpCompress
 
@@ -372,7 +374,23 @@ license Type:MIT
 
 
 
-#########################
+##############################################
+
+Package:CWTools
+
+Version:0.4.0-alpha3
+
+project URL:
+
+Description:A library for parsing editing and validating Paradox Interactive script files.
+
+licenseUrl:
+
+license Type:MIT
+
+
+
+##############################################
 
 Package:FluentAssertions
 
@@ -392,7 +410,7 @@ license Type:Apache-2.0
 
 
 
-#########################
+##############################################
 
 Package:Microsoft.NET.Test.Sdk
 
@@ -408,7 +426,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Moq
 
@@ -424,7 +442,7 @@ license Type:BSD 3-Clause License
 
 
 
-#########################
+##############################################
 
 Package:xunit
 
@@ -444,7 +462,7 @@ license Type:Apache-2
 
 
 
-#########################
+##############################################
 
 Package:xunit.runner.visualstudio
 
@@ -460,7 +478,7 @@ license Type:Apache-2
 
 
 
-#########################
+##############################################
 
 Package:CodexMicroORM.Core
 
@@ -476,7 +494,7 @@ license Type:Apache-2.0
 
 
 
-#########################
+##############################################
 
 Package:MimeMapping
 
@@ -506,7 +524,7 @@ license Type:MIT
 
 
 
-#########################
+##############################################
 
 Package:Flettu
 
@@ -522,7 +540,7 @@ license Type:BSD 2-Clause "Simplified" License
 
 
 
-#########################
+##############################################
 
 Package:System.Data.HashFunction.MetroHash
 
@@ -538,7 +556,7 @@ license Type:Apache-2
 
 
 
-#########################
+##############################################
 
 Package:Jot
 
@@ -551,6 +569,10 @@ Description:Jot is a library for tracking application state. Typically this incl
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
+
+
+
 
 
 
