@@ -2,11 +2,11 @@ Irony Mod Manager wouldn't be possible without these components.
 
 
 
-##############################################
+#########################
 
 Package:Avalonia
 
-Version:0.9.7
+Version:0.9.9
 
 project URL:https://avaloniaui.net/
 
@@ -18,7 +18,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Avalonia.AvaloniaEdit
 
@@ -34,11 +34,11 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Avalonia.Desktop
 
-Version:0.9.7
+Version:0.9.9
 
 project URL:https://avaloniaui.net/
 
@@ -50,11 +50,11 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Avalonia.ReactiveUI
 
-Version:0.9.7
+Version:0.9.9
 
 project URL:https://avaloniaui.net/
 
@@ -66,7 +66,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:DiffPlex
 
@@ -82,7 +82,7 @@ license Type:Apache-2
 
 
 
-##############################################
+#########################
 
 Package:info.lundin.math.dll
 
@@ -98,7 +98,7 @@ license Type:Microsoft Public License (MS-PL)
 
 
 
-##############################################
+#########################
 
 Package:Material.Avalonia
 
@@ -114,7 +114,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:MessageBox.Avalonia
 
@@ -130,7 +130,7 @@ license Type:Apache-2.0
 
 
 
-##############################################
+#########################
 
 Package:Microsoft.VisualStudio.SlowCheetah
 
@@ -146,7 +146,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Nerdbank.GitVersioning
 
@@ -162,7 +162,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:NLog
 
@@ -206,11 +206,11 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 
 
-##############################################
+#########################
 
 Package:ReactiveUI
 
-Version:11.3.1
+Version:11.3.8
 
 project URL:https://reactiveui.net/
 
@@ -222,11 +222,11 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:SimpleInjector
 
-Version:4.9.2
+Version:4.10.2
 
 project URL:https://simpleinjector.org/
 
@@ -238,11 +238,11 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:SimpleInjector.Packaging
 
-Version:4.9.2
+Version:4.10.2
 
 project URL:https://simpleinjector.org/
 
@@ -254,7 +254,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:SmartFormat.NET
 
@@ -262,11 +262,19 @@ Version:2.5.0
 
 project URL:https://github.com/axuno/SmartFormat
 
-##############################################
+Description:A string composition library written in C# that can format data into a string with a minimal, intuitive syntax. It uses extensions to provide named placeholders, pluralization, gender conjugation, and time and list formatting. Project hosted on GitHub https://github.com/axuno/SmartFormat
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
 
 Package:Splat.NLog
 
-Version:9.4.1
+Version:9.4.5
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -278,11 +286,11 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Splat.SimpleInjector
 
-Version:9.4.1
+Version:9.4.5
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -294,7 +302,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:StrongNamer
 
@@ -310,7 +318,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:AutoMapper
 
@@ -326,7 +334,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Castle.Core
 
@@ -342,7 +350,7 @@ license Type:Apache-2
 
 
 
-##############################################
+#########################
 
 Package:Newtonsoft.Json
 
@@ -358,7 +366,7 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:SharpCompress
 
@@ -374,23 +382,7 @@ license Type:MIT
 
 
 
-##############################################
-
-Package:CWTools
-
-Version:0.4.0-alpha3
-
-project URL:
-
-Description:A library for parsing editing and validating Paradox Interactive script files.
-
-licenseUrl:
-
-license Type:MIT
-
-
-
-##############################################
+#########################
 
 Package:FluentAssertions
 
@@ -410,7 +402,7 @@ license Type:Apache-2.0
 
 
 
-##############################################
+#########################
 
 Package:Microsoft.NET.Test.Sdk
 
@@ -426,11 +418,11 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:Moq
 
-Version:4.13.1
+Version:4.14.0
 
 project URL:
 
@@ -442,7 +434,7 @@ license Type:BSD 3-Clause License
 
 
 
-##############################################
+#########################
 
 Package:xunit
 
@@ -462,7 +454,7 @@ license Type:Apache-2
 
 
 
-##############################################
+#########################
 
 Package:xunit.runner.visualstudio
 
@@ -478,7 +470,7 @@ license Type:Apache-2
 
 
 
-##############################################
+#########################
 
 Package:CodexMicroORM.Core
 
@@ -494,7 +486,23 @@ license Type:Apache-2.0
 
 
 
-##############################################
+#########################
+
+Package:CWTools
+
+Version:0.4.0-alpha3
+
+project URL:
+
+Description:A library for parsing editing and validating Paradox Interactive script files.
+
+licenseUrl:
+
+license Type:MIT
+
+
+
+#########################
 
 Package:MimeMapping
 
@@ -524,23 +532,23 @@ license Type:MIT
 
 
 
-##############################################
+#########################
 
-Package:Flettu
+Package:Nito.AsyncEx
 
-Version:1.0.3
+Version:5.0.0
 
-project URL:
+project URL:https://github.com/StephenCleary/AsyncEx
 
-Description:A library of core helpers, extensions, Async/Await locks on object, strings, integers
+Description:A helper library for the Task-Based Asynchronous Pattern (TAP).
 
-licenseUrl:https://raw.githubusercontent.com/mysteryjeans/Flettu/master/LICENSE
+licenseUrl:https://github.com/StephenCleary/AsyncEx/blob/master/LICENSE
 
-license Type:BSD 2-Clause "Simplified" License
+license Type:MIT
 
 
 
-##############################################
+#########################
 
 Package:System.Data.HashFunction.MetroHash
 
@@ -556,7 +564,7 @@ license Type:Apache-2
 
 
 
-##############################################
+#########################
 
 Package:Jot
 
@@ -569,10 +577,6 @@ Description:Jot is a library for tracking application state. Typically this incl
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
-
-
-
 
 
 
