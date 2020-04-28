@@ -1,9 +1,15 @@
-![conflictedobjects](https://user-images.githubusercontent.com/5864390/80548340-012f7b00-89bb-11ea-8c2d-71c0244647b6.jpg)
+![1](https://user-images.githubusercontent.com/5864390/80548619-a0547280-89bb-11ea-81e7-b44b67cb5968.jpg)
 
 Conflicted Objects view contains a game logic hierarchy of all detected conflicts. Selecting a conflict is easy opening the dropdown and selecting a conflicted hierarchy folder.
 
-![conflictedobjects2](https://user-images.githubusercontent.com/5864390/80548441-3d62db80-89bb-11ea-8dc9-3fafe51a587c.jpg)
+![2](https://user-images.githubusercontent.com/5864390/80548625-a34f6300-89bb-11ea-9b81-d994d7d882d2.jpg)
 
 After that use the listbox to select a definition.
 
-![conflictedobjects3](https://user-images.githubusercontent.com/5864390/80548339-0096e480-89bb-11ea-8f74-01832f025942.jpg)
+![3](https://user-images.githubusercontent.com/5864390/80548632-a4809000-89bb-11ea-8c70-ae3be08f2bf1.jpg)
+
+# Invalid Objects
+
+From time to time Irony can detect what appears to be an invalid definition, this data is gathered by utilizing underneath excellent CWTools. Such errors indicate that a file potentially has an issue and may not perform in the game. These objects can be found in the dropdown under "Invalid" section. By selecting an invalid section you can see the details of the parsing error on the right hand side.
+
+![4](https://user-images.githubusercontent.com/5864390/80548868-0a6d1780-89bc-11ea-9f00-faf48f4cf45f.jpg)
