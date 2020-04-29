@@ -1,4 +1,5 @@
 * [Home](home)
+* [New User Checklist](New-User-Checklist)
 * Mod Management
     * [Basic Options](Basic-Options)
     * [Installed Mods](Installed-Mods)
