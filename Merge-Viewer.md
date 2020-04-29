@@ -14,7 +14,7 @@ This is a virtual definition on which you can perform editing actions
 
 * Orange
 
-This is the virtual definition which Irony has taken as the default one and copied its content (unless conflict history is available as previously stated). This definition was chosen by Irony as it believe it will be the one used by the game. On this definition you may also notice the following terms appended:
+This is the virtual definition which Irony has taken as the default one and copied its content (unless conflict history is available as previously stated). This definition was chosen by Irony as it believes it will be the one used by the game. On this definition you may also notice the following terms appended:
 1. FIOS
 2. LIOS
 3. Load Order
