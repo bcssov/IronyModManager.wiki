@@ -13,7 +13,7 @@ Irony Mod Manager is a new mod manager for Paradox Games which at the moment sup
 
 #### Notes:
 1. Basic testing has been performed. No testers and no feedback is available at the time of writing this.
-2. No testing performed due to lack of any Mac machine(s). No testers and no feedback is available at the time of writing this
+2. No testing performed due to lack of any Mac machine(s). No testers and no feedback is available at the time of writing this.
 
 # Main Features
 * Mod Management
