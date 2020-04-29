@@ -1,11 +1,25 @@
 ![mergeviewer](https://user-images.githubusercontent.com/5864390/79090009-91798900-7d48-11ea-8d05-7c29ff5a997f.jpg)
 
 ### Definitions
-![selectingdefinition](https://user-images.githubusercontent.com/5864390/79090157-ff25b500-7d48-11ea-8d7a-3c510dbb2ce1.jpg)
+![1](https://user-images.githubusercontent.com/5864390/80548946-38eaf280-89bc-11ea-8c36-c3beb0bb0f3f.jpg)
 
 This section will list all valid detected conflicts. It doesn't matter whether you pick a definition to be on the left or the right side. It is recommended however to put the definition that you are merging on the right side but it is not required. 
 
-On all text based conflicts you will notice a special definition usually called "IronyModManager_[name of the collection]". This is a special virtual definition created on which only merge actions can be performed. The virtual definition is created from the content of the first definition in the list unless conflict history is available. Once a conflict is resolved Irony Mod Manager will store the resolved code in a state.json file in the patch mod collection and if available this code will be used for virtual definition.
+On all text based conflicts you will notice a special definition usually called "IronyModManager_[name of the collection]" colored green. This is a special virtual definition on which only merge actions **can be performed**. The virtual definition is created from the content of the definition colored orange in the list, unless conflict history is available. Once a conflict is resolved Irony Mod Manager will store the resolved code in a state.json file in the patch mod collection and if available this code will be used for virtual definition.
+
+#### Definition color codes
+* Green 
+
+This is a virtual definition on which you can perform editing actions
+
+* Orange
+
+This is the virtual definition which Irony has taken as the default one and copied its content (unless conflict history is available as previously stated). This definition was chosen by Irony as it believe it will be the one used by the game. On this definition you may also notice the following terms appended:
+1. FIOS
+2. LIOS
+3. Load Order
+
+These indicate the reason why the definition was chosen. For more information about this terminology please visit the [Stellaris Modding Wiki](https://stellaris.paradoxwikis.com/Modding). If you are an experienced Stellaris modder and find that an item has been flagged as a false positive please report this on the [issue tracker](https://github.com/bcssov/IronyModManager/issues). Irony only uses publicly available information from the modding wiki to make such assumptions and information can be erroneous at times.
 
 ### Merge Viewer Actions (Non Virtual Definition)
 The code is readonly and cannot be directly edited, this was done in order to make the tool friendly for inexperienced users. The merge process offers the following actions:
@@ -16,6 +30,10 @@ Finds next\prev conflict.
 * Copy text
 
 Copies definition code to clipboard.
+
+* Copy all
+
+This action will copy all code blocks to the virtual definition. Consider this as a shortcut to CTRL-A and Copy this.
 
 * Copy this
 
