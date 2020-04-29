@@ -5,9 +5,15 @@ Project is still in an alpha phase in order to avoid any data loss please backup
 Irony Mod Manager is a new mod manager for Paradox Games which at the moment supports Stellaris only but at a later date support for additional games will be added. The games which will be supported are the ones which support the newest Paradox Launcher.
 
 # Supported Platforms
-* Windows x64
-* Linux x64 (basic testing performed no testers and no feedback is available at the time of writing this)
-* Mac x64 (no testing performed and no testers and no feedback is available at the time of writing this)
+| OS  | Architecture   | Status | Notes |
+|---|---|---|---|
+| Windows | x64  | Fully tested  | 
+| Linux  | x64  | Basic testing | #1 |
+| Mac  | x64  | No testing |  #2 |
+
+#### Notes:
+1. Basic testing performed no testers and no feedback is available at the time of writing this
+2. No testing performed and no testers and no feedback is available at the time of writing this
 
 # Main Features
 * Mod Management
