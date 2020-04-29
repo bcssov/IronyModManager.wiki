@@ -6,8 +6,8 @@ Irony Mod Manager is a new mod manager for Paradox Games which at the moment sup
 
 # Supported Platforms
 * Windows x64
-* Linux x64 (to be added at a later date)
-* Mac x64 (to be added at a later date)
+* Linux x64 (basic testing performed no testers and no feedback is available at the time of writing this)
+* Mac x64 (no testing performed and no testers and no feedback is available at the time of writing this)
 
 # Main Features
 * Mod Management
