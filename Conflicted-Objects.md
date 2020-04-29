@@ -1,12 +1,12 @@
 ![1](https://user-images.githubusercontent.com/5864390/80548619-a0547280-89bb-11ea-81e7-b44b67cb5968.jpg)
 
-Conflicted Objects view contains a game logic hierarchy of all detected conflicts. Selecting a conflict is easy opening the dropdown and selecting a conflicted hierarchy folder.
+Conflicted Objects view contains a game logic hierarchy of all detected conflicts. Selecting a conflict is easy as opening the dropdown and selecting a conflicted hierarchy folder.
 
-![2](https://user-images.githubusercontent.com/5864390/80548625-a34f6300-89bb-11ea-9b81-d994d7d882d2.jpg)
+![2](https://user-images.githubusercontent.com/5864390/80548632-a4809000-89bb-11ea-8c70-ae3be08f2bf1.jpg)
 
 After that use the listbox to select a definition.
 
-![3](https://user-images.githubusercontent.com/5864390/80548632-a4809000-89bb-11ea-8c70-ae3be08f2bf1.jpg)
+![3](https://user-images.githubusercontent.com/5864390/80548625-a34f6300-89bb-11ea-9b81-d994d7d882d2.jpg)
 
 # Invalid Objects
 
