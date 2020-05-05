@@ -7,6 +7,7 @@
     * [Installing New Mods](Installing-New-Mods)
 * Conflict Solver
     * [Conflicted Objects](Conflicted-Objects)
+    * [Ignore Rules](Ignore-Rules)
     * [Merge Viewer](Merge-Viewer)
     * [Binary Merge Viewer](Binary-Merge-Viewer)
 * [FAQ](FAQ)
