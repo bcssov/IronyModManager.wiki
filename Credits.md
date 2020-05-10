@@ -1,6 +1,7 @@
 # Special Thanks
 * My friends who tested this for me
 * Stellaris discord members, especially: LordOfLA, CottonPickerJoe, Makarya, whitespacekilla, Trabber Shir who were most persistant bug hunters.
+* tbody for extending CWTools support for Irony
 
 # Component Credits
 Irony Mod Manager wouldn't be possible without these components.
