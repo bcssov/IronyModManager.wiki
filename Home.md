@@ -1,6 +1,3 @@
-# Testing Notes
-Project is still in an alpha phase in order to avoid any data loss please backup your Documents\Paradox Interactive\Stellaris directory.
-
 # About
 Irony Mod Manager is a new mod manager for Paradox Games which at the moment supports Stellaris only but at a later date support for additional games will be added. The games which will be supported are the ones which support the newest Paradox Launcher.
 
@@ -12,8 +9,8 @@ Irony Mod Manager is a new mod manager for Paradox Games which at the moment sup
 | Mac  | x64  | Basic testing |  #2 |
 
 #### Notes:
-1. Basic testing has been performed. No testers and no feedback is available at the time of writing this.
-2. Extract the .7z file to a location you want Irony installed to. Open Terminal.app and cd to the directory you installed to. Run chmod +x IronyModManager. That will allow you to execute the app. Then you can either start the app in Terminal.app with the command ./IronyModManger (the ./ are important!) or double-click the file in Finder.
+1. Extract the 7z file somewhere that you'd like to have Irony installed. Navigate to the folder where you extracted Irony and run the ```chmod +x IronyModManager``` command. That will allow you to execute the app. Finally you can run the app using the ```./IronyModManager``` command.
+2. Extract the .7z file to a location you want Irony installed to. Open Terminal.app and cd to the directory you installed to. Run ```chmod +x IronyModManager```. That will allow you to execute the app. Then you can either start the app in Terminal.app with the command ./IronyModManger (the ./ are important!) or double-click the file in Finder.
 
 # Main Features
 * Mod Management
