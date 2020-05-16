@@ -52,6 +52,9 @@ NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony
 ### Conflict Solver
 Clicking this button will initiate conflict solver. Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see Conflict Solver section.
 
+NOTE:
+If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
+
 ### Context Actions
 By right clicking on a Mod you can perform the following actions:
 * Open Mod Url
