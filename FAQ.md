@@ -7,6 +7,7 @@ It uses the same load order as the official mod manager.
 No, but it's scheduled for sometime in the future. The feature can be tracked [here](https://github.com/bcssov/IronyModManager/issues/12).
 
 * I modified the collection how do I purge the patch mod? Or how do I force Irony to clean up the patch mod?
+
 If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
 
 * _My Game or Stellaris is not detected on Linux_
