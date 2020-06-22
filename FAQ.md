@@ -10,14 +10,14 @@ No, but it's scheduled for sometime in the future. The feature can be tracked [h
 
 If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
 
-* _My Game or Stellaris is not detected on Linux_
+* _My Game or Stellaris is not detected on Linux. What's wrong?_
 
 Some Linux distros don't set an environment variable that is used to detect the LocalAppData directory. According to [this](https://developers.redhat.com/blog/2018/11/07/dotnet-special-folder-api-linux/) `XDG_DATA_HOME `is not set.
 
-* _App Freezes on Linux_
+* _App Freezes on Linux. What's wrong?_
 
-This is caused by an Avalonia bug (nothing I can do at the moment) and on some distros the app hangs due to tooltips. In this case please edit the appSettings.json and set ```Tooltips.Disable``` flag to ```true```. Alternatively you can try to edit one of the exposed ```LinuxOptions``` to see if different rendering methods fix the issue for you.
+This is caused by an Avalonia bug (nothing I can do at the moment) and on some distros the app hangs due to tooltips. In this case please edit the ```appSettings.json``` and set ```Tooltips.Disable``` flag to ```true```. Alternatively you can try to edit one of the exposed ```LinuxOptions``` to see if different rendering methods fix the issue for you. Be sure to restart the app once you edit ```appSettings.json```.
 
-* _Editing some conflicts is hard_
+* _Editing some conflicts is hard. Any tips?_
 
 Some conflicts are extremely complex and Irony might not be suited to fully handle this at times. You might want to copy the text to a tool of your choice such as WinMerge, KDiff, BeyondCompare... and perform a diff merge there. You can paste the merge output back in.
