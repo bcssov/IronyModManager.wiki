@@ -45,7 +45,7 @@ It will copy the mod homepage url to the clipboard.
 
 * Check new mods
 
-Irony will rescan the whole workshop directory and mods directory to see if there are any new mods added and generate a descriptor.mod for them.
+Irony will rescan the whole workshop directory and mods directory to see if there are any new mods added and generate a mod file for them.
 
 * Delete And Reload
 
