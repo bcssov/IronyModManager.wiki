@@ -18,6 +18,7 @@ This is the virtual definition which Irony has taken as the default one and copi
 1. FIOS
 2. LIOS
 3. Load Order
+4. Override (This is shown in advanced conflict solver mode and indicates that this definition wins due to dependencies tag)
 
 These indicate the reason why the definition was chosen. For more information about this terminology please visit the [Stellaris Modding Wiki](https://stellaris.paradoxwikis.com/Modding). If you are an experienced Stellaris modder and find that an item has been flagged as a false positive please report this on the [issue tracker](https://github.com/bcssov/IronyModManager/issues). Irony only uses publicly available information from the modding wiki to make such assumptions and information can be erroneous at times.
 
