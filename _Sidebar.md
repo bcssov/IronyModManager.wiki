@@ -10,5 +10,6 @@
     * [Ignore Rules](Ignore-Rules)
     * [Merge Viewer](Merge-Viewer)
     * [Binary Merge Viewer](Binary-Merge-Viewer)
+    * [Mod Filter](Mod-Filter)
 * [FAQ](FAQ)
 * [Credits](Credits)
