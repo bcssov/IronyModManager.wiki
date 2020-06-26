@@ -11,5 +11,6 @@
     * [Merge Viewer](Merge-Viewer)
     * [Binary Merge Viewer](Binary-Merge-Viewer)
     * [Mod Filter](Mod-Filter)
+    * [Reset Conflicts](Reset-Conflicts)
 * [FAQ](FAQ)
 * [Credits](Credits)
