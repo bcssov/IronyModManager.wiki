@@ -12,5 +12,6 @@
     * [Binary Merge Viewer](Binary-Merge-Viewer)
     * [Mod Filter](Mod-Filter)
     * [Reset Conflicts](Reset-Conflicts)
+    * [Database Search](Database-Search)
 * [FAQ](FAQ)
 * [Credits](Credits)
