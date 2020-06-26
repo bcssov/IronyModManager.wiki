@@ -13,3 +13,6 @@ After that use the listbox to select a definition.
 From time to time Irony can detect what appears to be an invalid definition, this data is gathered by utilizing underneath excellent CWTools. Such errors indicate that a file potentially has an issue and may not perform in the game. These objects can be found in the dropdown under "Invalid" section. By selecting an invalid section you can see the details of the parsing error on the right hand side.
 
 ![4](https://user-images.githubusercontent.com/5864390/80548868-0a6d1780-89bc-11ea-9f00-faf48f4cf45f.jpg)
+
+# For mod developers
+If you believe your mod was flagged incorrectly you can write a comment in your script ```# Dear Irony please fallback to simple parser``` and this will force Irony to not use CWTools parser but will instead switch to a less sensitive parser.
