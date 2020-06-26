@@ -67,6 +67,9 @@ In order to reflect the collection on the game the collection must be applied th
 
 NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
 
+### Launching game
+Depending on what you set in the options section Irony will run the specified executable when you toggle the launch game command.
+
 ### Conflict Solver
 Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode:
 * Default (this is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag)
