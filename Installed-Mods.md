@@ -29,7 +29,7 @@ Irony will indicate next to the mod name an icon whether a mod is achievement co
 By right clicking on a Mod you can perform the following actions:
 * Open Mod File/Directory
 
-It opens the location in file explorer of the mod.
+It opens the mod location in file explorer.
 
 * Open Mod Url
 
