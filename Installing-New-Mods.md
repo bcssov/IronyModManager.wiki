@@ -6,6 +6,8 @@ The mods are installed on the following actions automatically:
 2. When a mod collection selection is changed
 3. When descriptors are deleted
 
+Manually they are performed when you toggle the "Check new mods" context menu option in the Installed Mods area.
+
 ### Mod Installation Locations
 Mods are detected and installed from the following locations:
 1. Steam workshop content directory
