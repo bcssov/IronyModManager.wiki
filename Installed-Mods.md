@@ -41,11 +41,12 @@ It opens the mod homepage in the steam app.
 
 * Copy Mod Url
 
+It will copy the mod homepage url to the clipboard.
+
 * Check new mods
 
 Irony will rescan the whole workshop directory and mods directory to see if there are any new mods added and generate a descriptor.mod for them.
 
-It will copy the mod homepage url to the clipboard.
 * Delete And Reload
 
 It will delete the mod desciptor and regenerate the descriptor.
