@@ -20,10 +20,13 @@ Irony Mod Manager is a new mod manager for Paradox Games which at the moment sup
 * Collections
     * Export
     * Import
+    * Merge (as of 1.2 version)
 * Conflict Solver
     * Detects conflicts regardless of filename
     * Exports resolved conflict to a separate patch collection
     * Exports patch collection via export\import collection option
+    * Filter conflicts by mods
+    * Search a generated database of all definitions in analyzed mods
 
 # Reporting an issue
 All software has bugs or glitches if you encountered what seems to be a bug or a glitch please open an issue [here](https://github.com/bcssov/IronyModManager/issues). If you experienced an app crash please submit your app log which can be found in Irony Mod Managers logs directory. If you experienced a glitch please provide detailed steps on how to reproduce the issue.
