@@ -21,12 +21,29 @@ The application will remember all of your options as soon as you perform an oper
 2. Sort column sort order
 3. Filter Mods text
 
+### Determining achievement compatibility
+
+Irony will indicate next to the mod name an icon whether a mod is achievement compatible. Broken trophy icon indicates that a mod is not achievement compatible, while an intact trophy indicates that it is achievement compatible.
+
 ### Context Actions
 By right clicking on a Mod you can perform the following actions:
+* Open Mod File/Directory
+
+It opens the location in file explorer of the mod.
+
 * Open Mod Url
 
 It opens the mod homepage in the browser.
+
+* Open in Steam
+
+It opens the mod homepage in the steam app.
+
 * Copy Mod Url
+
+* Check new mods
+
+Irony will rescan the whole workshop directory and mods directory to see if there are any new mods added and generate a descriptor.mod for them.
 
 It will copy the mod homepage url to the clipboard.
 * Delete And Reload
