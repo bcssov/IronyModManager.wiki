@@ -6,6 +6,7 @@ IMPORTANT: Before you do anything if the collections section dropdown is empty y
 
 ### Creating a collection
 First time you take a look at this section you will notice that the dropdown is empty. In order to be able to manage your mods press the "+" button next to the dropdown in order to create one. A new screen will be opened prompting you to enter a new collection name.
+
 ![newcol](https://user-images.githubusercontent.com/5864390/79087770-a81be200-7d40-11ea-9e56-4feb980a9451.jpg)
 
 ### Deleting a collection
@@ -27,6 +28,17 @@ Import button will prompt you on the location of the exported collection. Once a
 
 Notes:
 These actions will overwrite any existing collection data by that name. This means it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
+
+### Importing other collections
+Next to the import button you'll notice the "..." button. Clicking on it will allow present you with 2 options:
+1. Import from Paradoxos. This will import a valid paradoxos collection and its associated load order into Irony.
+2. Import from the game. Irony will read the dlc_load.json and import its load order under a new collection name called "Paradox".
+
+### Duplicating a collection
+Just click on the duplicate button and Irony will generate a new collection using the windows file explorer copy file naming scheme. Or in short a number will be appended to the copied collection.
+
+### Renaming a collection
+Just click on the rename button and the same screen will be opened as when creating a new collection. Just enter a new name for your collection and hit the OK button. Your collection and patch collection will be modified acordingly.
 
 ### Searching Mods
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
@@ -50,16 +62,36 @@ In order to reflect the collection on the game the collection must be applied th
 NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
 
 ### Conflict Solver
-Clicking this button will initiate conflict solver. Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see Conflict Solver section.
+Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode:
+* Default (this is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag)
+* Advanced (in this mode Irony will not respect the dependencies tag and instead it will treat these as conflicts)
+
+NOTE: Once a mod is set for the collection there is no supported way of switching to another version 
+
+Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see Conflict Solver section.
 
 NOTE:
 If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
 
 ### Context Actions
 By right clicking on a Mod you can perform the following actions:
+
+* Auto focus
+
+You can toggle whether the listbox will autoselect a moved object. This can result in the UI jumping to track the newly selected option.
+
+* Open Mod File/Directory
+
+It opens the mod location in file explorer.
+
 * Open Mod Url
 
 It opens the mod homepage in the browser.
+
+* Open in Steam
+
+It opens the mod homepage in the steam app.
+
 * Copy Mod Url
 
 It will copy the mod homepage url to the clipboard.
