@@ -43,7 +43,7 @@ Just click on the rename button and the same screen will be opened as when creat
 ### Merging a collection
 If you click on the merge button Irony will begin the merging process. The following things will happen:
 1. Irony will initiate a process similar to what conflict solver is doing. It will load all mods and analyze and breakdown their definitions.
-2. Irony will create a new empty collection the name will be the same as the name of the collection you're merging with a Merged suffix being appended.
+2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
 3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
 
 ### Searching Mods
