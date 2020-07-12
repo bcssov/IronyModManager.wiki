@@ -9,7 +9,7 @@ Supported syntax is as follows:
 events
 # You can also specify more refined paths by slashes
 common\defines
-# If you're a linus user you might be used to this, whis is also fine ans is valid
+# If you're a linux user you might be used to this, whis is also fine and is valid
 common/defines
 # If you'd like to allow a subfolder you can use the following syntax to negate a subfolder
 !common\defines\subfolder
