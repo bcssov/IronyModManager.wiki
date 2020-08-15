@@ -10,9 +10,39 @@ Irony Mod Manager wouldn't be possible without these components.
 
 #########################
 
+Package:Avalonia.IconPacks
+
+project URL:https://github.com/ahopper/Avalonia.IconPacks
+
+Description:Import of Visual Studio image library and MahApps.Metro.IconPacks for Avalonia 
+
+licenseUrl:https://github.com/ahopper/Avalonia.IconPacks/blob/master/LICENSE
+
+license Type:MIT
+
+
+
+#########################
+
+Package:AutoMapper
+
+Version:10.0.0
+
+project URL:https://automapper.org/
+
+Description:A convention-based object-object mapper.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
 Package:Avalonia
 
-Version:0.9.9
+Version:0.9.12
 
 project URL:https://avaloniaui.net/
 
@@ -44,7 +74,7 @@ license Type:MIT
 
 Package:Avalonia.Desktop
 
-Version:0.9.9
+Version:0.9.12
 
 project URL:https://avaloniaui.net/
 
@@ -60,7 +90,7 @@ license Type:MIT
 
 Package:Avalonia.ReactiveUI
 
-Version:0.9.9
+Version:0.9.12
 
 project URL:https://avaloniaui.net/
 
@@ -74,17 +104,85 @@ license Type:MIT
 
 #########################
 
+Package:Castle.Core
+
+Version:4.4.1
+
+project URL:http://www.castleproject.org/
+
+Description:Castle Core, including DynamicProxy, Logging Abstractions and DictionaryAdapter
+
+licenseUrl:http://www.apache.org/licenses/LICENSE-2.0.html
+
+license Type:Apache-2.0
+
+
+
+#########################
+
+Package:CodexMicroORM.Core
+
+Version:0.9.7
+
+project URL:https://github.com/codexguy/CodexMicroORM
+
+Description:A high performance, low code alternative to ORM's such as Entity Framework, offers intelligent database mapping to your existing CLR objects with minimal effort. Visit "Design Goals" on GitHub to see more rationale and guidance.
+
+licenseUrl:https://licenses.nuget.org/Apache-2.0
+
+license Type:Apache-2.0
+
+
+
+#########################
+
+Package:CWTools
+
+Version:0.4.0-alpha4
+
+project URL:
+
+Description:A library for parsing editing and validating Paradox Interactive script files.
+
+licenseUrl:
+
+license Type:MIT
+
+
+
+#########################
+
 Package:DiffPlex
 
-Version:1.6.1
+Version:1.6.3
 
 project URL:https://github.com/mmanela/diffplex/
 
 Description:DiffPlex is a diffing library that allows you to programatically create text diffs. DiffPlex is a fast and tested library.
 
-licenseUrl:https://github.com/mmanela/diffplex/blob/master/License.txt
+licenseUrl:https://licenses.nuget.org/Apache-2.0
 
-license Type:Apache-2
+license Type:Apache-2.0
+
+
+
+#########################
+
+Package:FluentAssertions
+
+Version:5.10.3
+
+project URL:https://www.fluentassertions.com/
+
+Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or
+
+      BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
+
+      Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
+
+licenseUrl:https://licenses.nuget.org/Apache-2.0
+
+license Type:Apache-2.0
 
 
 
@@ -101,6 +199,22 @@ Description:Math expression parser, evaluates a string mathematical expression a
 licenseUrl:https://opensource.org/licenses/ms-pl.html
 
 license Type:Microsoft Public License (MS-PL)
+
+
+
+#########################
+
+Package:Jot
+
+Version:2.1.7
+
+project URL:https://github.com/anakic/Jot
+
+Description:Jot is a library for tracking application state. Typically this includes window sizes and locations, last entered data, application settings, and user preferences. In short: a better alternative to using settings files.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
 
 
 
@@ -138,6 +252,52 @@ license Type:Apache-2.0
 
 #########################
 
+Package:Microsoft.Bcl.AsyncInterfaces
+
+Version:1.1.1
+
+project URL:https://github.com/dotnet/corefx
+
+Description:Provides the IAsyncEnumerable<T> and IAsyncDisposable interfaces and helper types for .NET Standard 2.0. This package is not required starting with .NET Standard 2.1 and .NET Core 3.0.
+
+
+
+Commonly Used Types:
+
+System.IAsyncDisposable
+
+System.Collections.Generic.IAsyncEnumerable
+
+System.Collections.Generic.IAsyncEnumerator
+
+ 
+
+When using NuGet 3.x this package requires at least version 3.4.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Microsoft.NET.Test.Sdk
+
+Version:16.6.1
+
+project URL:https://github.com/microsoft/vstest/
+
+Description:The MSbuild targets and properties for building .NET test projects.
+
+licenseUrl:http://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
+
+license Type:MS-EULA
+
+
+
+#########################
+
 Package:Microsoft.VisualStudio.SlowCheetah
 
 Version:3.2.26
@@ -154,9 +314,51 @@ license Type:MIT
 
 #########################
 
+Package:MimeMapping
+
+Version:1.0.1.30
+
+project URL:https://github.com/zone117x/MimeMapping
+
+Description:Constants for (almost) all MIME types and method to determine MIME type from a file name. Contains just over 1000 mime types.
+
+Generated from the Apache server mime.types file and the H5PB nginx mime.types file. Works similar to .NET's System.Web.MimeMapping.GetMimeMapping.
+
+See:
+
+http://svn.apache.org/repos/asf/httpd/httpd/trunk/docs/conf/mime.types
+
+https://github.com/h5bp/server-configs-nginx/blob/master/mime.types
+
+https://msdn.microsoft.com/en-us/library/system.web.mimemapping.getmimemapping(v=vs.110).aspx
+
+licenseUrl:https://github.com/zone117x/MimeMapping/blob/master/LICENSE.md
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Moq
+
+Version:4.14.5
+
+project URL:https://github.com/moq/moq4
+
+Description:Moq is the most popular and friendly mocking framework for .NET.
+
+licenseUrl:https://raw.githubusercontent.com/moq/moq4/master/License.txt
+
+license Type:BSD 3-Clause License
+
+
+
+#########################
+
 Package:Nerdbank.GitVersioning
 
-Version:3.1.74
+Version:3.2.31
 
 project URL:https://github.com/dotnet/Nerdbank.GitVersioning
 
@@ -170,9 +372,41 @@ license Type:MIT
 
 #########################
 
+Package:Newtonsoft.Json
+
+Version:12.0.3
+
+project URL:https://www.newtonsoft.com/json
+
+Description:Json.NET is a popular high-performance JSON framework for .NET
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Nito.AsyncEx
+
+Version:5.0.0
+
+project URL:https://github.com/StephenCleary/AsyncEx
+
+Description:A helper library for the Task-Based Asynchronous Pattern (TAP).
+
+licenseUrl:https://github.com/StephenCleary/AsyncEx/blob/master/LICENSE
+
+license Type:MIT
+
+
+
+#########################
+
 Package:NLog
 
-Version:4.7.0
+Version:4.7.3
 
 project URL:https://nlog-project.org/
 
@@ -216,7 +450,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 Package:ReactiveUI
 
-Version:11.3.8
+Version:11.5.17
 
 project URL:https://reactiveui.net/
 
@@ -230,9 +464,41 @@ license Type:MIT
 
 #########################
 
+Package:RepoDb.SqLite
+
+Version:1.0.16
+
+project URL:http://repodb.net/
+
+Description:A hybrid .NET ORM library for SqLite.
+
+licenseUrl:https://aka.ms/deprecateLicenseUrl
+
+license Type:Apache License 2.0
+
+
+
+#########################
+
+Package:SharpCompress
+
+Version:0.26.0
+
+project URL:https://github.com/adamhathcock/sharpcompress
+
+Description:SharpCompress is a compression library for NET Standard 1.3/2.0/NET 4.6 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
+
+licenseUrl:https://github.com/adamhathcock/sharpcompress/blob/master/LICENSE.txt
+
+license Type:MIT
+
+
+
+#########################
+
 Package:SimpleInjector
 
-Version:4.10.2
+Version:5.0.3
 
 project URL:https://simpleinjector.org/
 
@@ -248,7 +514,7 @@ license Type:MIT
 
 Package:SimpleInjector.Packaging
 
-Version:4.10.2
+Version:5.0.0
 
 project URL:https://simpleinjector.org/
 
@@ -262,9 +528,25 @@ license Type:MIT
 
 #########################
 
+Package:SlimMessageBus.Host.Memory
+
+Version:1.8.2
+
+project URL:https://github.com/zarusz/SlimMessageBus
+
+Description:Simple provider for SlimMessageBus for in process message passing. Messages are stored in memory (state is transient).
+
+licenseUrl:https://licenses.nuget.org/Apache-2.0
+
+license Type:Apache-2.0
+
+
+
+#########################
+
 Package:SmartFormat.NET
 
-Version:2.5.0
+Version:2.5.2
 
 project URL:https://github.com/axuno/SmartFormat
 
@@ -280,7 +562,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:9.4.5
+Version:9.5.20
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -296,7 +578,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:9.4.5
+Version:9.5.20
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -326,31 +608,15 @@ license Type:MIT
 
 #########################
 
-Package:AutoMapper
+Package:System.Data.HashFunction.MetroHash
 
-Version:9.0.0
+Version:2.0.0
 
-project URL:https://automapper.org/
+project URL:
 
-Description:A convention-based object-object mapper.
+Description:Data.HashFunction implementation of MetroHash (https://github.com/jandrewrogers/MetroHash).
 
-licenseUrl:https://github.com/AutoMapper/AutoMapper/blob/master/LICENSE.txt
-
-license Type:MIT
-
-
-
-#########################
-
-Package:Castle.Core
-
-Version:4.4.0
-
-project URL:http://www.castleproject.org/
-
-Description:Castle Core, including DynamicProxy, Logging Abstractions and DictionaryAdapter
-
-licenseUrl:http://www.apache.org/licenses/LICENSE-2.0.html
+licenseUrl:https://raw.githubusercontent.com/brandondahler/Data.HashFunction/master/LICENSE
 
 license Type:Apache-2
 
@@ -358,83 +624,17 @@ license Type:Apache-2
 
 #########################
 
-Package:Newtonsoft.Json
+Package:System.Reactive
 
-Version:12.0.3
+Version:4.4.1
 
-project URL:https://www.newtonsoft.com/json
+project URL:https://github.com/dotnet/reactive
 
-Description:Json.NET is a popular high-performance JSON framework for .NET
+Description:Reactive Extensions (Rx) for .NET
 
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
-
-
-#########################
-
-Package:SharpCompress
-
-Version:0.25.0
-
-project URL:https://github.com/adamhathcock/sharpcompress
-
-Description:SharpCompress is a compression library for NET Standard 1.3/2.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
-
-licenseUrl:https://github.com/adamhathcock/sharpcompress/blob/master/LICENSE.txt
-
-license Type:MIT
-
-
-
-#########################
-
-Package:FluentAssertions
-
-Version:5.10.3
-
-project URL:https://www.fluentassertions.com/
-
-Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
-
-Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
-
-licenseUrl:https://licenses.nuget.org/Apache-2.0
-
-license Type:Apache-2.0
-
-
-
-#########################
-
-Package:Microsoft.NET.Test.Sdk
-
-Version:16.5.0
-
-project URL:https://github.com/microsoft/vstest/
-
-Description:The MSbuild targets and properties for building .NET test projects.
-
-licenseUrl:http://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
-
-license Type:MIT 
-
-
-
-#########################
-
-Package:Moq
-
-Version:4.14.0
-
-project URL:
-
-Description:Moq is the most popular and friendly mocking framework for .NET.
-
-licenseUrl:https://raw.githubusercontent.com/moq/moq4/master/License.txt
-
-license Type:BSD 3-Clause License
 
 
 
@@ -462,125 +662,16 @@ license Type:Apache-2
 
 Package:xunit.runner.visualstudio
 
-Version:2.4.1
+Version:2.4.2
 
-project URL:https://github.com/xunit/xunit
+project URL:https://github.com/xunit/visualstudio.xunit
 
-Description:Visual Studio 2012+ Test Explorer runner for the xUnit.net framework. Capable of running xUnit.net v1.9.2 and v2.0+ tests. Supports .NET 2.0 or later, .NET Core 1.0 or later, and Universal Windows 10.0 or later.
-
-licenseUrl:https://raw.githubusercontent.com/xunit/xunit/master/license.txt
-
-license Type:Apache-2
-
-
-
-#########################
-
-Package:CodexMicroORM.Core
-
-Version:0.9.3
-
-project URL:https://github.com/codexguy/CodexMicroORM
-
-Description:A high performance, low code alternative to ORM's such as Entity Framework, offers intelligent database mapping to your existing CLR objects with minimal effort. Visit "Design Goals" on GitHub to see more rationale and guidance.
-
-licenseUrl:https://licenses.nuget.org/Apache-2.0
-
-license Type:Apache-2.0
-
-
-
-#########################
-
-Package:CWTools
-
-Version:0.4.0-alpha3
-
-project URL:
-
-Description:A library for parsing editing and validating Paradox Interactive script files.
-
-licenseUrl:
-
-license Type:MIT
-
-
-
-#########################
-
-Package:MimeMapping
-
-Version:1.0.1.26
-
-project URL:https://github.com/zone117x/MimeMapping
-
-Description:Constants for (almost) all MIME types and method to determine MIME type from a file name. Contains just over 1000 mime types.
-
-
-
-Generated from the Apache server mime.types file and the H5PB nginx mime.types file. Works similar to .NET's System.Web.MimeMapping.GetMimeMapping.
-
-
-
-See:
-
-http://svn.apache.org/repos/asf/httpd/httpd/trunk/docs/conf/mime.types
-
-https://github.com/h5bp/server-configs-nginx/blob/master/mime.types
-
-https://msdn.microsoft.com/en-us/library/system.web.mimemapping.getmimemapping(v=vs.110).aspx
-
-licenseUrl:https://github.com/zone117x/MimeMapping/blob/master/LICENSE.md
-
-license Type:MIT
-
-
-
-#########################
-
-Package:Nito.AsyncEx
-
-Version:5.0.0
-
-project URL:https://github.com/StephenCleary/AsyncEx
-
-Description:A helper library for the Task-Based Asynchronous Pattern (TAP).
-
-licenseUrl:https://github.com/StephenCleary/AsyncEx/blob/master/LICENSE
-
-license Type:MIT
-
-
-
-#########################
-
-Package:System.Data.HashFunction.MetroHash
-
-Version:2.0.0
-
-project URL:
-
-Description:Data.HashFunction implementation of MetroHash (https://github.com/jandrewrogers/MetroHash).
-
-licenseUrl:https://raw.githubusercontent.com/brandondahler/Data.HashFunction/master/LICENSE
-
-license Type:Apache-2
-
-
-
-#########################
-
-Package:Jot
-
-Version:2.1.4
-
-project URL:https://github.com/anakic/Jot
-
-Description:Jot is a library for tracking application state. Typically this includes window sizes and locations, last entered data, application settings, and user preferences. In short: a better alternative to using settings files.
+Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net framework. Capable of running xUnit.net v1.9.2 and v2.0+ tests. Supports .NET 2.0 or later, .NET Core 2.1 or later, and Universal Windows 10.0.16299 or later.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
 
 
 
