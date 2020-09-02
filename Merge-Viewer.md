@@ -3,9 +3,9 @@
 ### Definitions
 ![1](https://user-images.githubusercontent.com/5864390/80548946-38eaf280-89bc-11ea-8c36-c3beb0bb0f3f.jpg)
 
-This section will list all valid detected conflicts. It doesn't matter whether you pick a definition to be on the left or the right side. It is recommended however to put the definition that you are merging on the right side but it is not required. 
+This section will list all valid detected conflicts. It doesn't matter whether you pick a definition to be on the left or the right side.
 
-On all text based conflicts you will notice a special definition usually called "IronyModManager_[name of the collection]" colored green. This is a special virtual definition on which only merge actions **can be performed**. The virtual definition is created from the content of the definition colored orange in the list, unless conflict history is available. Once a conflict is resolved Irony Mod Manager will store the resolved code in a state.json file in the patch mod collection and if available this code will be used for virtual definition.
+On all text based conflicts you will notice a special definition usually called "IronyModManager_[name of the collection]" colored green. This is a special virtual definition on which only merge actions **can be performed**. The virtual definition is created from the content of the definition colored orange in the list (unless conflict history is available). Once a conflict is resolved Irony Mod Manager will store the resolved code in a state.json file in the patch mod collection and if available this code will be used for virtual definition.
 
 #### Definition color codes
 * Green 
