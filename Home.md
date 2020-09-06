@@ -39,11 +39,11 @@ Irony Mod Manager is a new advanced mod manager for Paradox Games, it started ou
 
 ### Video Tutorials
 
-* Basic intro tutorial: [Tutorial on Youtube](https://www.youtube.com/watch?v=98dKbDxtqQw)
+* Basic intro tutorial: [Watch on Youtube](https://www.youtube.com/watch?v=98dKbDxtqQw)
 
 Made by OldEnt
 
-* Video without any captions showing off how to use Conflict Solver in combination with VS Code: [Tutorial on Vimeo](https://vimeo.com/443078952) 
+* Video without any captions showing off how to use Conflict Solver in combination with VS Code: [Watch on Vimeo](https://vimeo.com/443078952) 
 
 Made by LordOfLA
 
