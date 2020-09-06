@@ -1,6 +1,6 @@
 * _What mod load order does this mod manager use?_
 
-It uses the same load order as the official mod manager.
+It uses the same load order as the official mod manager aka Paradox Launcher v2. For more information please refer the official guidelines.
 
 * _Does drag and drop support multiple items?_
 
