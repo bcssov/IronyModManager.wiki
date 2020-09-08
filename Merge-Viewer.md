@@ -70,6 +70,7 @@ Moves the selected code block up or down.
 Resolving a conflict will write the virtual definition code to the patch collection. The conflict will disappear from the conflicted objects tree view. Conflicted objects will only be shown again (when conflict solver is run again) under these conditions:
 1. Mod collection has been changed (mod added\removed)
 2. An existing definition was changed (due to a mod update)
+3. Conflict was reset using "Reset Conflicts" feature
 
 ### Ignore
 Ignoring a conflict will tell Irony to ignore this conflict until the contents of the conflicted objects change again. After that point the conflict will be shown again. From that point on you can also ignore or resolve it again.
