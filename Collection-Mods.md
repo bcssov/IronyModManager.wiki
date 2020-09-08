@@ -101,7 +101,7 @@ You can toggle whether the listbox will autoselect a moved object. This can resu
 
 * Copy collection to clipboard
 
-Irony will copy mod names into your clipboard so you can post to other for debugging purposes (if needed).
+Irony will copy mod names into your clipboard so you can share with others for debugging purposes (if needed).
 
 * Open Mod File/Directory
 
