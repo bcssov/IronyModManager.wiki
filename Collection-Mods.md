@@ -27,24 +27,34 @@ Import button will prompt you on the location of the exported collection. Once a
 2. Import the patch collection mod (if available)
 
 Notes:
-These actions will overwrite any existing collection data by that name. This means it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
+You will be prompted to overwrite a collection if it exists. If you say yes to the prompt. These actions will overwrite any existing collection data by that name. What this means is that it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
 
 ### Importing other collections
 Next to the import button you'll notice the "..." button. Clicking on it will allow present you with 2 options:
 1. Import from Paradoxos. This will import a valid paradoxos collection and its associated load order into Irony.
 2. Import from the game. Irony will read the dlc_load.json and import its load order under a new collection name called "Paradox".
+3. Import from Paradox Launcher. Irony will import from the launcher sqlite database active playset; its name and load order.
 
 ### Duplicating a collection
 Just click on the duplicate button and Irony will generate a new collection using the windows file explorer copy file naming scheme. Or in short a number will be appended to the copied collection.
 
 ### Renaming a collection
-Just click on the rename button and the same screen will be opened as when creating a new collection. Just enter a new name for your collection and hit the OK button. Your collection and patch collection will be modified acordingly.
+Just click on the rename button and the same screen will be opened as when creating a new collection. Just enter a new name for your collection and hit the OK button. Your collection and patch collection will be modified accordingly.
 
 ### Merging a collection
-If you click on the merge button Irony will begin the merging process. The following things will happen:
-1. Irony will initiate a process similar to what conflict solver is doing. It will load all mods and analyze and breakdown their definitions.
+If you click on the merge button Irony will offer you a prompt whether you'd like to do a Basic or Advanced merge.
+NOTE: If a collection already exists with a desired name (Merged suffix) Irony will prompt you whether you'd like to overwrite an existing collection. Choosing "yes" means Irony will overwrite the collection. Choosing "no" Irony will append a number at the end to avoid overwriting existing collection.
+#### Basic Merge
+The following things will happen:
+1. Irony will initiate file copy procedure following the mod load order and copy all the files into a huge mega mod.
 2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
 3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
+#### Advanced Merge
+The following things will happen:
+1. Irony will initiate a process similar to what conflict solver is doing. It will load all mods and analyze and breakdown their definitions. It will actually analyze the whole code logic structure and output code based on this analysis. This means it will actually prevent any code duplication since simple file copy paste will not do this. It will attempt to output any variables related to an overriding definition as well. 
+2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
+3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
+NOTE: This mode is more sensitive and potentially more error prone. So some mod collections might not be compatible with it. Try both and see which one suits you more. Advanced *should* be potentially more bug free.
 
 ### Searching Mods
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
@@ -61,14 +71,12 @@ The application will remember all of your options as soon as you perform an oper
 2. Search Mods text
 
 ### Applying Collection
-In order to reflect the collection on the game the collection must be applied this can be done by clicking the apply button. By doing so the changes should be reflected in the Paradox Launcher as well. The mod visual mod order that is applied to Paradox Launcher is as follows:
-1. All enabled mods are applied according to the load order set in the Collection Mods section.
-2. All other mods that are in the Installed Mods section are set according to the order that is selected in Installed Mods section.
+In order to reflect the collection on the game the collection must be applied this can be done by clicking the apply button. By doing so the changes should be reflected in the Paradox Launcher as well. In the newest Paradox Launcher versions (>= 2020.10) Irony creates a separate playset called "IronyModManager" and sets it as active in the Paradox Launcher.
 
 NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
 
 ### Launching game
-Depending on what you set in the options section Irony will run the specified executable when you toggle the launch game command.
+Irony will apply the mod collection and the depending on what you set in the options section Irony will run the specified executable when you toggle the launch game command.
 
 ### Conflict Solver
 Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode:
@@ -88,6 +96,10 @@ By right clicking on a Mod you can perform the following actions:
 * Auto focus
 
 You can toggle whether the listbox will autoselect a moved object. This can result in the UI jumping to track the newly selected option.
+
+* Copy collection to clipboard
+
+Irony will copy mod names into your clipboard so you can post to other for debugging purposes (if needed).
 
 * Open Mod File/Directory
 
