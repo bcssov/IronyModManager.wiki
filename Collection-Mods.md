@@ -55,6 +55,7 @@ The following things will happen:
 1. Irony will initiate a process similar to what conflict solver is doing. It will load all mods and analyze and breakdown their definitions. It will actually analyze the whole code logic structure and output code based on this analysis. This means it will actually prevent any code duplication since simple file copy paste will not do this. It will attempt to output any variables related to an overriding definition as well. 
 2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
 3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
+
 NOTE: This mode is more sensitive and potentially more error prone. So some mod collections might not be compatible with it. Try both and see which one suits you more. Advanced *should* be potentially more bug free.
 
 ### Searching Mods
