@@ -30,7 +30,7 @@ Notes:
 If a collection with the same name exists that you're about to import you will be prompted to overwrite that collection. If you say yes to the prompt then these actions will overwrite any existing collection data by that name. What this means is that it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
 
 ### Importing other collections
-Next to the import button you'll notice the "..." button. Clicking on it will allow present you with 2 options:
+Next to the import button you'll notice the "..." button. Clicking on it will allow present you with these options:
 1. Import from Paradoxos. This will import a valid paradoxos collection and its associated load order into Irony.
 2. Import from the game. Irony will read the dlc_load.json and import its load order under a new collection name called "Paradox".
 3. Import from Paradox Launcher. Irony will import from the launcher sqlite database active playset; its name and load order.
