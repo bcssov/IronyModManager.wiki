@@ -27,7 +27,7 @@ Import button will prompt you on the location of the exported collection. Once a
 2. Import the patch collection mod (if available)
 
 Notes:
-You will be prompted to overwrite a collection if it exists. If you say yes to the prompt. These actions will overwrite any existing collection data by that name. What this means is that it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
+You will be prompted to overwrite a collection if it exists and if you say yes to the prompt then these actions will overwrite any existing collection data by that name. What this means is that it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
 
 ### Importing other collections
 Next to the import button you'll notice the "..." button. Clicking on it will allow present you with 2 options:
