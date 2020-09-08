@@ -43,6 +43,7 @@ Just click on the rename button and the same screen will be opened as when creat
 
 ### Merging a collection
 If you click on the merge button Irony will offer you a prompt whether you'd like to do a Basic or Advanced merge.
+
 NOTE: If a collection already exists with a desired name (Merged suffix) Irony will prompt you whether you'd like to overwrite an existing collection. Choosing "yes" means Irony will overwrite the collection. Choosing "no" Irony will append a number at the end to avoid overwriting existing collection.
 #### Basic Merge
 The following things will happen:
