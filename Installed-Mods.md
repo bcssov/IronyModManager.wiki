@@ -49,7 +49,7 @@ Irony will rescan the whole workshop directory and mods directory to see if ther
 
 * Delete And Reload
 
-It will delete the selected mod descriptor and regenerate the descriptor.
+It will delete the hovered mod descriptor and regenerate the descriptor.
 * Delete All And Reload
 
 It will delete all visible mod descriptors and regenerate the descriptors.
