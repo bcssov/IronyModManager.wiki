@@ -24,6 +24,6 @@
 
 9. OPTIONAL: Run conflict solver (if available)
 
-10. OPTIONAL: Merge any conflicts that you may find (You can learn more under the Conflict Solver section on this wiki)
+10. OPTIONAL: Merge any conflicts that you may find (if available). You can learn more under the Conflict Solver section on this wiki.
 
 11. Press apply button to apply the collection mod ordering to the game
