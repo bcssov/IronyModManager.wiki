@@ -26,4 +26,4 @@
 
 10. OPTIONAL: Merge any conflicts that you may find (if available). You can learn more under the Conflict Solver section on this wiki.
 
-11. Press apply button to apply the collection mod ordering to the game
+11. Press "Apply" or "Launch Game" button to apply the collection mod ordering to the game (and launch the game if "Launch Game" option was used)
