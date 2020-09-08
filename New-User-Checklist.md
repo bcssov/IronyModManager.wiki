@@ -22,7 +22,7 @@
 
 8. Perform any sorting you deem necessary
 
-9. OPTIONAL: Run conflict solver
+9. OPTIONAL: Run conflict solver (if available)
 
 10. OPTIONAL: Merge any conflicts that you may find (You can learn more under the Conflict Solver section on this wiki)
 
