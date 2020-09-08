@@ -1,6 +1,6 @@
 1. Go and check out the [home](home) page. It contains some useful info.
 2. Go to the [releases](https://github.com/bcssov/IronyModManager/releases) page and download the latest release
-3. Select a game (Stellaris is only available at the moment of writting this)
+3. Select a game
 
 ![2020-04-29_2-19-55](https://user-images.githubusercontent.com/5864390/80550296-f3302900-89bf-11ea-92ba-f91c4ab1af37.png)
 
