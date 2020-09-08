@@ -7,7 +7,7 @@ Allows you to open the:
 * Irony wiki page
 * Irony logs directory
 * Selected game error.log
-### Games
+### Game
 Allows you to change to the game.
 ### Options
 Allows you to set game specific and global application options. Available options are:
