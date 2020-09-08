@@ -56,7 +56,7 @@ The following things will happen:
 2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
 3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
 
-NOTE: This mode is more sensitive and potentially more error prone. So some mod collections might not be compatible with it. Try both and see which one suits you more. Advanced *should* be potentially more bug free.
+NOTE: This mode is more sensitive and potentially more error prone. So some mod collections might not be compatible with it. Try both and see which one suits you more. Advanced *should* be potentially more bug free in the game if done right.
 
 ### Searching Mods
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
