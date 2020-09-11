@@ -406,7 +406,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:4.7.3
+Version:4.7.4
 
 project URL:https://nlog-project.org/
 
@@ -421,6 +421,8 @@ Supported platforms:
 
 
 - .NET Framework 3.5, 4, 4.5, 4.6, 4.7 & 4.8
+
+- .NET Core 1, 2 and 3
 
 - .NET Standard 1.3+ and 2.0+;
 
@@ -450,7 +452,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 Package:ReactiveUI
 
-Version:11.5.17
+Version:11.5.35
 
 project URL:https://reactiveui.net/
 
@@ -562,7 +564,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:9.5.20
+Version:9.5.35
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -578,7 +580,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:9.5.20
+Version:9.5.35
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -601,6 +603,22 @@ project URL:https://github.com/dsplaisted/strongnamer
 Description:Strong Namer will automatically add strong names to referenced assemblies which do not already have a strong name.
 
 licenseUrl:
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Syroot.Windows.IO.KnownFolders
+
+Version:1.2.3
+
+project URL:https://gitlab.com/Syroot/KnownFolders
+
+Description:.NET library for retrieving and changing all special Windows folder paths.
+
+licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
 
@@ -662,7 +680,7 @@ license Type:Apache-2
 
 Package:xunit.runner.visualstudio
 
-Version:2.4.2
+Version:2.4.3
 
 project URL:https://github.com/xunit/visualstudio.xunit
 
@@ -671,7 +689,3 @@ Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
-
-
-
