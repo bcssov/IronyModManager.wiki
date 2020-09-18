@@ -18,7 +18,7 @@ Some Linux distros don't set an environment variable that is used to detect the 
 
 This is caused by an Avalonia bug (nothing I can do at the moment) and on some distros the app hangs due to tooltips. In this case please edit the ```appSettings.json``` and set ```Tooltips.Disable``` flag to ```true```. Alternatively you can try to edit one of the exposed ```LinuxOptions``` to see if different rendering methods fix the issue for you. Be sure to restart the app once you edit ```appSettings.json```.
 
-* _Irony fails to launch of OSX Catalina*?
+* _Irony fails to launch of OSX Catalina?_
 
 Please see [this ticket](https://github.com/bcssov/IronyModManager/issues/119).
 
