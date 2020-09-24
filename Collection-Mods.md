@@ -80,7 +80,16 @@ In order to reflect the collection on the game the collection must be applied th
 NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony Mod Manager. In order to make any changes to mod order you must use the Irony Mod Manager for that.
 
 ### Launching game
-Irony will apply the mod collection and then depending on what you set in the options section Irony will run the specified executable when you toggle the launch game command.
+Irony will apply the mod collection and then depending on what you set in the options section Irony will run the specified executable when you toggle the launch game command. 
+
+NOTE: If you have a steam game installation and steam is not running Irony will attempt to run steam before launching the game. This will allow steam to validate your dlcs otherwise they will be unavailable to you.
+
+### Resume Game
+Irony will perform the same procedures as when launching the game but it will append internally an additional game argument to signal to the game executable to load last saved game. 
+
+NOTE: 
+- If this option is invisible it means that there is no valid save game present in continue_game.json
+- Irony will periodically verify if the resume game button needs to be shown or hidden
 
 ### Conflict Solver
 Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode:
