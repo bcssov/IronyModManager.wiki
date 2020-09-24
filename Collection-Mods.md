@@ -114,6 +114,10 @@ You can toggle whether the listbox will autoselect a moved object. This can resu
 
 Irony will copy mod names into your clipboard so you can share with others for debugging purposes (if needed).
 
+* Import mod order from clipboard
+
+Irony will check your clipboard for any valid mod names and if there are any present it'll import mod order from clipboard overwriting your existing mod selection and order. You can use this feature along with copy collection to clipboard; make your changes in some text editor copy that to clipboard and then toggle the import mod order option in Irony.
+
 * Open Mod File/Directory
 
 It opens the mod location in file explorer.
