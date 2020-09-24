@@ -17,7 +17,7 @@ Export button will prompt you on the location where to export your collection. E
 1. Export the collection data (name, mod order)
 2. Export the patch collection mod (if available)
 
-If you want to export only mod order you can export only mod order by toggling the "..." button next to the Export button and selecting "Export Order Only" option. This function will only export the collection name and mod order nothing else.
+If you want to export only mod order you do that by toggling the "..." button next to the Export button and selecting "Export Order Only" option. This function will only export the collection name and mod order nothing else.
 
 Notes: 
 - The collection which will be exported is the currently selected one in the dropdown
