@@ -10,3 +10,14 @@ Technical details regarding updates are covered in the Options section and the o
 ## Site
 
 I don't collect any information and any information that is gathered is available to GitHub and not me.
+
+## Removing Irony
+
+1. If you wish to uninstall Irony first you need to determine which version of it you're using either portable or installer based.
+
+* Portable: Delete the directory where you unpacked Irony.
+* Installer (Windows only): Go to add\remove programs and find Irony Mod Manager v{version-info} and select uninstall option.
+
+2. Now you'll want to cleanup any leftovers (Irony settings and downloaded updates). These can be found in %appdata%\Mario directory. Simply remove this directory and you should be set. 
+
+3. (Optional) Remove patch mods go to your game mod directory and remove any folders and descriptor mods prefixed with IronyModManager.
