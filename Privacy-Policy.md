@@ -13,7 +13,7 @@ I don't collect any information and any information that is gathered is availabl
 
 ## Removing Irony
 
-1. If you wish to uninstall Irony first you need to determine which version of it you're using either portable or installer based.
+1. If you wish to uninstall Irony first you need to determine which version of it you're using; either portable or installer based.
 
 * Portable: Delete the directory where you unpacked Irony.
 * Installer (Windows only): Go to add\remove programs and find Irony Mod Manager v{version-info} and select uninstall option.
