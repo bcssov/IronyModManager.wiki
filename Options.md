@@ -63,7 +63,8 @@ At first run you'll be greeted by this message (only once):
 ![update_check](https://user-images.githubusercontent.com/5864390/94176785-e7765f00-fe98-11ea-8b8a-a97a161b4616.png)
 
 If you allow the prompt or if you do a manual update check it'll connect to this feed: https://bcssov.github.io/IronyModManager/appcast.xml.
-This is a simple xml holding all the download links and info about available updates. So in short a simple GET request.
+
+This is a simple xml holding all the download links and info about available updates. In short a simple GET request is performed at the mentioned address.
 If you selected yes at the initial prompt Irony will automatically at each app start check for updates. You can always turn it off in the options screen.
 
 If there are updates available you should see something like this:
