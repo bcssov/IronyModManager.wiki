@@ -15,3 +15,4 @@
     * [Database Search](Database-Search)
 * [FAQ](FAQ)
 * [Credits](Credits)
+* [Privacy Policy](Privacy-Policy)
