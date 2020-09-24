@@ -20,4 +20,4 @@ I don't collect any information and any information that is gathered is availabl
 
 2. Now you'll want to cleanup any leftovers (Irony settings and downloaded updates). These can be found in %appdata%\Mario directory. Simply remove this directory and you should be set. 
 
-3. (Optional) Remove patch mods go to your game mod directory and remove any folders and descriptor mods prefixed with IronyModManager.
+3. (Optional) To remove patch mods go to your game mod directory and remove any folders and descriptor mods prefixed with IronyModManager.
