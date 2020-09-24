@@ -17,6 +17,9 @@ common/defines
 # Mods can also be excluded by name
 modName:Name of the mod you'd like to exclude
 # However there is also a more user friendly Mod Filter which you can use and just toggle on\off mods.
+# With 1.6 Irony also supports wildcards as well, for example
+localisation\*l_german.yml
+# Will tell Irony to ignore all German localisation files.
 ```
 
 Once you are done hit save and the conflict resolver will be refreshed and will ignore the matching rules.
