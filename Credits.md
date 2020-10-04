@@ -2,9 +2,38 @@
 * My friends who tested this for me
 * Stellaris discord members, especially: LordOfLA, CottonPickerJoe (MinorDawnu), Makarya, whitespacekilla, Trabber Shir who were most persistant bug hunters
 * tbody for extending CWTools support for Irony
+* Windmill-City for Chinese translation
 
 # Component Credits
 Irony Mod Manager wouldn't be possible without these components.
+
+
+
+#########################
+
+Package:Noto Sans Font
+
+project URL:https://fonts.google.com/specimen/Noto+Sans
+
+Description:Noto Font
+
+licenseUrl:http://www.apache.org/licenses/LICENSE-2.0
+
+license Type:Apache-2.0
+
+
+
+#########################
+
+Package:Noto Sans Font SC
+
+project URL:https://fonts.google.com/specimen/Noto+Sans+SC
+
+Description:Noto Font sc
+
+licenseUrl:https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL
+
+license Type:SIL Open Font License 1.1
 
 
 
@@ -785,3 +814,4 @@ Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
