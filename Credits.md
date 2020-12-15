@@ -55,7 +55,7 @@ license Type:MIT
 
 Package:AutoMapper
 
-Version:10.0.0
+Version:10.1.1
 
 project URL:https://automapper.org/
 
@@ -119,6 +119,8 @@ license Type:MIT
 
 Package:Avalonia.ReactiveUI
 
+Package:Avalonia.ReactiveUI
+
 Version:0.9.12
 
 project URL:https://avaloniaui.net/
@@ -128,6 +130,34 @@ Description:Avalonia is a WPF/UWP-inspired cross-platform XAML-based UI framewor
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
+
+
+#########################
+
+Package:BCnEncoder.Net
+
+Version:1.2.3
+
+project URL:https://github.com/Nominom/BCnEncoder.NET
+
+Description:BCnEncoder.NET is a library for compressing rgba images to different block-compressed formats. Both ktx and dds output formats are supported. It has no native dependencies and is .NET Standard 2.1 compatible.
+
+
+
+Supported formats are:
+
+- Raw unsigned byte R, RG, RGB and RGBA formats
+- BC1 (S3TC DXT1)
+- BC2 (S3TC DXT3)
+- BC3 (S3TC DXT5)
+- BC4 (RGTC1)
+- BC5 (RGTC2)
+- BC7 (BPTC)
+
+licenseUrl:https://licenses.nuget.org/MIT%20OR%20Unlicense
+
+license Type:MIT OR Unlicense
 
 
 
@@ -221,9 +251,9 @@ project URL:https://www.fluentassertions.com/
 
 Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or
 
-      BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
+BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
 
-      Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
+Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
@@ -235,9 +265,9 @@ license Type:Apache-2.0
 
 Package:info.lundin.math.dll
 
-Version:1.2.6
+Version:1.2.7
 
-project URL:http://lundin.info/mathparser
+project URL:http://lundin.live/mathparser
 
 Description:Math expression parser, evaluates a string mathematical expression and returns a double value.
 
@@ -299,9 +329,9 @@ license Type:Apache-2.0
 
 Package:Microsoft.Bcl.AsyncInterfaces
 
-Version:1.1.1
+Version:5.0.0
 
-project URL:https://github.com/dotnet/corefx
+project URL:https://github.com/dotnet/runtime
 
 Description:Provides the IAsyncEnumerable<T> and IAsyncDisposable interfaces and helper types for .NET Standard 2.0. This package is not required starting with .NET Standard 2.1 and .NET Core 3.0.
 
@@ -329,7 +359,7 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:16.6.1
+Version:16.8.3
 
 project URL:https://github.com/microsoft/vstest/
 
@@ -367,7 +397,11 @@ project URL:https://github.com/zone117x/MimeMapping
 
 Description:Constants for (almost) all MIME types and method to determine MIME type from a file name. Contains just over 1000 mime types.
 
+
+
 Generated from the Apache server mime.types file and the H5PB nginx mime.types file. Works similar to .NET's System.Web.MimeMapping.GetMimeMapping.
+
+
 
 See:
 
@@ -403,11 +437,15 @@ license Type:Apache-2.0
 
 Package:Moq
 
-Version:4.14.5
+Version:4.15.2
 
 project URL:https://github.com/moq/moq4
 
 Description:Moq is the most popular and friendly mocking framework for .NET.
+
+
+
+Built from https://github.com/moq/moq4/tree/f2aa090ff
 
 licenseUrl:https://raw.githubusercontent.com/moq/moq4/master/License.txt
 
@@ -419,7 +457,7 @@ license Type:BSD 3-Clause License
 
 Package:Nerdbank.GitVersioning
 
-Version:3.2.31
+Version:3.3.37
 
 project URL:https://github.com/dotnet/Nerdbank.GitVersioning
 
@@ -435,7 +473,7 @@ license Type:MIT
 
 Package:NetSparkle.New
 
-Version:2.0.0-preview20200906002
+Version:2.0.0-preview20201108002
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
@@ -467,13 +505,13 @@ license Type:MIT
 
 Package:Nito.AsyncEx
 
-Version:5.0.0
+Version:5.1.0
 
 project URL:https://github.com/StephenCleary/AsyncEx
 
 Description:A helper library for the Task-Based Asynchronous Pattern (TAP).
 
-licenseUrl:https://github.com/StephenCleary/AsyncEx/blob/master/LICENSE
+licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
 
@@ -483,7 +521,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:4.7.4
+Version:4.7.6
 
 project URL:https://nlog-project.org/
 
@@ -545,7 +583,7 @@ license Type:MIT
 
 Package:Portable.BouncyCastle
 
-Version:1.8.6.7
+Version:1.8.8
 
 project URL:https://www.bouncycastle.org/csharp/
 
@@ -561,7 +599,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:11.5.35
+Version:13.0.1
 
 project URL:https://reactiveui.net/
 
@@ -575,9 +613,25 @@ license Type:MIT
 
 #########################
 
+Package:RepoDb
+
+Version:1.12.4
+
+project URL:http://repodb.net/
+
+Description:A hybrid ORM library for .NET.
+
+licenseUrl:https://aka.ms/deprecateLicenseUrl
+
+license Type:Apache License 2.0
+
+
+
+#########################
+
 Package:RepoDb.SqLite
 
-Version:1.0.16
+Version:1.1.1
 
 project URL:http://repodb.net/
 
@@ -597,7 +651,7 @@ Version:0.26.0
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
-Description:SharpCompress is a compression library for NET Standard 1.3/2.0/NET 4.6 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
+Description:SharpCompress is a compression library for NET Standard 2.0/2.1//NET 4.6 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
 
 licenseUrl:https://github.com/adamhathcock/sharpcompress/blob/master/LICENSE.txt
 
@@ -609,7 +663,7 @@ license Type:MIT
 
 Package:SimpleInjector
 
-Version:5.0.3
+Version:5.1.0
 
 project URL:https://simpleinjector.org/
 
@@ -639,9 +693,25 @@ license Type:MIT
 
 #########################
 
+Package:SixLabors.ImageSharp
+
+Version:1.0.2
+
+project URL:https://github.com/SixLabors/ImageSharp
+
+Description:A cross-platform library for the processing of image files; written in C#
+
+licenseUrl:https://licenses.nuget.org/Apache-2.0
+
+license Type:Apache-2.0
+
+
+
+#########################
+
 Package:SixLabors.ImageSharp.Drawing
 
-Version:1.0.0-beta0010
+Version:1.0.0-beta11
 
 project URL:https://github.com/SixLabors/ImageSharp.Drawing
 
@@ -673,11 +743,11 @@ license Type:Apache-2.0
 
 Package:SmartFormat.NET
 
-Version:2.5.2
+Version:2.5.3
 
 project URL:https://github.com/axuno/SmartFormat
 
-Description:A string composition library written in C# that can format data into a string with a minimal, intuitive syntax. It uses extensions to provide named placeholders, pluralization, gender conjugation, and time and list formatting. Project hosted on GitHub https://github.com/axuno/SmartFormat
+Description:A string composition library written in C# that can format data into a string with a minimal, intuitive syntax. It uses extensions to provide named placeholders, pluralization, gender conjugation, and time and list formatting.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -689,7 +759,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:9.5.37
+Version:9.8.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -705,7 +775,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:9.5.37
+Version:9.8.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -769,7 +839,7 @@ license Type:Apache-2
 
 Package:System.Reactive
 
-Version:4.4.1
+Version:5.0.0
 
 project URL:https://github.com/dotnet/reactive
 
@@ -814,4 +884,5 @@ Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
 
