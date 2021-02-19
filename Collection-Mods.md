@@ -44,7 +44,7 @@ Just click on the duplicate button and Irony will generate a new collection usin
 Just click on the rename button and the same screen will be opened as when creating a new collection. Just enter a new name for your collection and hit the OK button. Your collection and patch collection will be modified accordingly.
 
 ### Merging a collection
-If you click on the merge button Irony will offer you a prompt whether you'd like to do a Basic or Advanced merge.
+If you click on the merge button Irony will offer you a prompt whether you'd like to do a Basic or Compress merge.
 
 NOTE: If a collection already exists with a desired name (Merged suffix) Irony will prompt you whether you'd like to overwrite an existing collection. Choosing "yes" means Irony will overwrite the collection. Choosing "no" Irony will append a number at the end to avoid overwriting existing collection.
 #### Basic Merge
