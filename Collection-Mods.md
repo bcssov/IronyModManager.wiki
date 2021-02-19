@@ -54,7 +54,8 @@ The following things will happen:
 3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
 #### Compress Merge
 The following will happen:
-Irony will take all mods from a collection and zip them in the mod folder individually (if you have 100 mods in a collection you'll now have 100 zipped local mods). Merged prefix will be appended to these individual mods along with the collection name. This behavior mimics <= 2.3 game behavior where all mods were zipped and is the cleanest "merge" type as the game will behave exactly as an "unmerged" collection as all mods are kept separately.
+
+Irony will take all mods from a collection and zip them in the mod folder individually (if you have 100 mods in a collection you'll now have 100 zipped local mods). Merged prefix will be appended to these individual mods along with the collection name. This behavior mimics <= 2.3 game behavior where all mods were zipped and is the cleanest "merge" type as the game will behave exactly as an "unmerged" collection as all mods are kept separately. The collection name will follow the basic merge naming convetion.
 
 ### Searching Mods
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
