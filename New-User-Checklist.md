@@ -6,7 +6,8 @@
 
 4. Create a new collection
 
-![2020-04-29_2-17-53](https://user-images.githubusercontent.com/5864390/80550244-c2e88a80-89bf-11ea-8756-ce32e2f2bc03.png)
+![2021-02-19_20-10-46](https://user-images.githubusercontent.com/5864390/108550286-a9b61f00-72ee-11eb-8efe-45d4f6d6a2b8.png)
+
 
 5. Enter a collection name
 
