@@ -24,4 +24,4 @@ Please see [this ticket](https://github.com/bcssov/IronyModManager/issues/119).
 
 * _Editing some conflicts is hard. Any tips?_
 
-Some conflicts are extremely complex and Irony might not be suited to fully handle this at times. You might want to copy the text to a tool of your choice such as WinMerge, KDiff, BeyondCompare... and perform a diff merge there. You can paste the merge output back in.
+Some conflicts are extremely complex and Irony might not be suited to fully handle this at times. You might want configure the External Editor in the options screen and use a third party tool to perform a diff merge (ex. KDiff, VS Code, WinMerge). Please see the Options and Merge Viewer sections for more info.
