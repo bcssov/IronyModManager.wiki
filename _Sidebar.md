@@ -14,6 +14,7 @@
     * [Reset Conflicts](Reset-Conflicts)
     * [Database Search](Database-Search)
     * [Custom Patches](Custom-Patches)
+* [Keyboard Shortcuts](Keyboard-Shortcuts)
 * [FAQ](FAQ)
 * [Credits](Credits)
 * [Privacy Policy](Privacy-Policy)
