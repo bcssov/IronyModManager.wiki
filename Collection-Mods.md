@@ -75,7 +75,7 @@ The application will remember all of your options as soon as you perform an oper
 Irony has the ability to verify mod file hashes which can be used for MP diagnostics in case you find yourself in a situation where the game hashes don't match. An example use case would be:
 1. Via Irony you share share the load order with your friends as well as the json hash report (using Export Collection Hashes context menu option)
 2. Your friends import the load order via Irony on their computers
-3. You friend use the "Verify Collection Hashes" context menu option to validate their installs
+3. Your friends use the "Verify Collection Hashes" context menu option to validate their installs
 4. If Irony report states that a certain file has any differences the player will sub\unsub from a mod and rerun the hash report
 5. In more extreme cases the mod which is problematic will be manually shared between players
 The following procedure can save bandwidth instead.
