@@ -1,12 +1,15 @@
-![2020-06-26_18-53-00](https://user-images.githubusercontent.com/5864390/85881761-6c8ca200-b7de-11ea-95fc-faee004d594c.png)
+![2021-02-19_20-13-30](https://user-images.githubusercontent.com/5864390/108550534-fac61300-72ee-11eb-91f2-34e05e440570.png)
+
 
 ### Language
 Allows you to change the application language.
-### Shortcuts
-Allows you to open the:
-* Irony wiki page
-* Irony logs directory
-* Selected game error.log
+### Actions
+Allows you to perform the following:
+* Open DLC Manager (see DLC Manager for more info)
+* Open Irony wiki page in the browser
+* Open Irony logs directory in file explorer (ex. windows explorer)
+* Open Selected game error.log in default text editor
+
 ### Game
 Allows you to change to the game.
 ### Options
@@ -14,8 +17,12 @@ Allows you to set game specific and global application options. See options scre
 ### Themes
 Allows you to select one of the available application themes.
 
+### DLC Manager
+By toggling this actions option will open the DLC Manager screen where you can either check or uncheck a DLC. To apply settings press the close button.
+
 ### Options screen
-![Image3](https://user-images.githubusercontent.com/5864390/94176055-d547f100-fe97-11ea-99ac-8df5c9d643f5.jpg)
+![2021-02-19_20-17-25](https://user-images.githubusercontent.com/5864390/108551212-e8000e00-72ef-11eb-834d-49ac902c1f5f.png)
+
 #### Game Options
 * Configure all
 
@@ -41,6 +48,23 @@ Root game data directory where the game holds its settings, mods etc. An example
 * Refresh descriptors before playing
 
 Irony will delete and recreate all descriptors before launching the game
+
+* Close After Launching Game
+
+If disabled Irony will not shut itself down after you launch the game using Irony.
+
+### External Editor Options
+This option is used in Conflict Solver which allows you to specify an external diff compare editor which you can launch using the context menu on the Irony virtual definition.
+
+* Editor Executable
+
+The patch to the binary of the external diff editor (ex. winmerge.exe)
+
+* Editor Args
+
+Arguments that Irony will send to the external diff editor
+
+NOTE: You can share your external editor args with others [here](https://github.com/bcssov/IronyModManager/discussions/176)
 
 #### Update Options
 
