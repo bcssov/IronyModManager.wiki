@@ -1,0 +1,3 @@
+This screen allows you to include your own patches in Irony Patch Mod. The recommended use case is to use this option for small scale patches which you do not believe are important enough for Irony to parse and include in its analysis. For anything else creating an external patch mod is recommended.
+
+Custom Patches also supports patching Invalid definitions which can be found in the invalid section of the "mod folder" selector. By using this Irony will prefer to use the overriden definitions when performing an analysis of the mod collection for conflicts. Please note that once you create a custom patch for invalid objects you must re-run the conflict solver to allow the changes to take effect.
