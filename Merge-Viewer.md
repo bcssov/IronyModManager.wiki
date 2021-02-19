@@ -50,6 +50,11 @@ This action will copy the selected code block to the virtual definition after th
 
 ### Merge Viewer Actions (Virtual Definition)
 The merge process offers the following actions:
+
+* External Merge
+
+If you configured an external editor on the options screen this context menu action will be visible. By clicking it Irony will launch the external diff viewer and wait for you to finish editing before taking back the changes made in the external editor. Be sure to save the changes via the external editor before toggling confirm button to signal Irony to take back the changes.
+
 * Next\Prev conflict
 
 Finds next\prev conflict.
