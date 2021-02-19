@@ -13,6 +13,7 @@
     * [Mod Filter](Mod-Filter)
     * [Reset Conflicts](Reset-Conflicts)
     * [Database Search](Database-Search)
+    * [Custom Patches](Custom-Patches)
 * [FAQ](FAQ)
 * [Credits](Credits)
 * [Privacy Policy](Privacy-Policy)
