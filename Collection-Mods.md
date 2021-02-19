@@ -83,6 +83,7 @@ The following procedure can save bandwidth.
 
 ### Patch Mod Controls
 ![2021-02-19_21-00-46](https://user-images.githubusercontent.com/5864390/108555295-96f31880-72f5-11eb-9a22-dfa7bf1526ad.png)
+
 As of 1.12 version Irony will visually present you information that a Irony patch mod is created and allow you to either toggle on\off the patch mod or completely delete it.
 
 ### Applying Collection
