@@ -78,7 +78,8 @@ Irony has the ability to verify mod file hashes which can be used for MP diagnos
 3. Your friends use the "Verify Collection Hashes" context menu option to validate their installs
 4. If Irony report states that a certain file has any differences the player will sub\unsub from a mod and rerun the hash report
 5. In more extreme cases the mod which is problematic will be manually shared between players
-The following procedure can save bandwidth instead.
+
+The following procedure can save bandwidth.
 
 ### Patch Mod Controls
 ![2021-02-19_21-00-46](https://user-images.githubusercontent.com/5864390/108555295-96f31880-72f5-11eb-9a22-dfa7bf1526ad.png)
