@@ -46,7 +46,7 @@ Just click on the rename button and the same screen will be opened as when creat
 ### Merging a collection
 If you click on the merge button Irony will offer you a prompt whether you'd like to do a Basic or Compress merge.
 
-NOTE: If a collection already exists with a desired name (Merged suffix) Irony will prompt you whether you'd like to overwrite an existing collection. Choosing "yes" means Irony will overwrite the collection. Choosing "no" Irony will append a number at the end to avoid overwriting existing collection.
+NOTE: If a collection already exists with a desired name (Merged prefix) Irony will prompt you whether you'd like to overwrite an existing collection. Choosing "yes" means Irony will overwrite the collection. Choosing "no" Irony will append a number at the end to avoid overwriting existing collection.
 #### Basic Merge
 The following things will happen:
 1. Irony will initiate file copy procedure following the mod load order and copy all the files into a huge mega mod.
