@@ -23,3 +23,5 @@ localisation\*l_german.yml
 ```
 
 Once you are done hit save and the conflict resolver will be refreshed and will ignore the matching rules.
+
+You can share you ignore rule configurations [here](https://github.com/bcssov/IronyModManager/discussions/156)
