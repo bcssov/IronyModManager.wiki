@@ -50,15 +50,11 @@ NOTE: If a collection already exists with a desired name (Merged suffix) Irony w
 #### Basic Merge
 The following things will happen:
 1. Irony will initiate file copy procedure following the mod load order and copy all the files into a huge mega mod.
-2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
+2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged prefix being appended.
 3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
-#### Advanced Merge
-The following things will happen:
-1. Irony will initiate a process similar to what conflict solver is doing. It will load all mods and analyze and breakdown their definitions. It will actually analyze the whole code logic structure and output code based on this analysis. This means it will actually prevent any code duplication since simple file copy paste will not do this. It will attempt to output any variables related to an overriding definition as well. 
-2. Irony will create a new empty collection, the name will be the same as the name of the collection you're merging; with a Merged suffix being appended.
-3. Irony will create a new mod under all which content will be dumped (the mod name will be the same as that of the merged collection)
-
-NOTE: This mode is more sensitive and potentially more error prone. So some mod collections might not be compatible with it. Try both and see which one suits you more. Advanced *should* be potentially more bug free in the game if done right.
+#### Compress Merge
+The following will happen:
+Irony will take all mods from a collection and zip them in the mod folder individually (if you have 100 mods in a collection you'll now have 100 zipped local mods). Merged prefix will be appended to these individual mods along with the collection name. This behavior mimics <= 2.3 game behavior where all mods were zipped and is the cleanest "merge" type as the game will behave exactly as an "unmerged" collection as all mods are kept separately.
 
 ### Searching Mods
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id.
@@ -73,6 +69,19 @@ The reordering can be done by using the numeric up and down textbox buttons, by 
 The application will remember all of your options as soon as you perform an operation. What is remembered is the following:
 1. Sort order
 2. Search Mods text
+
+### Verifying Mod Hashes
+Irony has the ability to verify mod file hashes which can be used for MP diagnostics in case you find yourself in a situation where the game hashes don't match. An example use case would be:
+1. Via Irony you share share the load order with your friends as well as the json hash report (using Export Collection Hashes context menu option)
+2. Your friends import the load order via Irony on their computers
+3. You friend use the "Verify Collection Hashes" context menu option to validate their installs
+4. If Irony report states that a certain file has any differences the player will sub\unsub from a mod and rerun the hash report
+5. In more extreme cases the mod which is problematic will be manually shared between players
+The following procedure can save bandwidth instead.
+
+### Patch Mod Controls
+![2021-02-19_21-00-46](https://user-images.githubusercontent.com/5864390/108555295-96f31880-72f5-11eb-9a22-dfa7bf1526ad.png)
+As of 1.12 version Irony will visually present you information that a Irony patch mod is created and allow you to either toggle on\off the patch mod or completely delete it.
 
 ### Applying Collection
 In order to reflect the collection on the game the collection must be applied this can be done by clicking the apply button. By doing so the changes should be reflected in the Paradox Launcher as well. In the newest Paradox Launcher versions (>= 2020.10) Irony creates a separate playset called "IronyModManager" and sets it as active in the Paradox Launcher.
@@ -117,6 +126,14 @@ Irony will copy mod names into your clipboard so you can share with others for d
 * Import mod order from clipboard
 
 Irony will check your clipboard for any valid mod names and if there are any present it'll import mod order from clipboard overwriting your existing mod selection and order. You can use this feature along with copy collection to clipboard; make your changes in some text editor copy that to clipboard and then toggle the import mod order option in Irony.
+
+* Export Collection Hashes
+
+Irony will export all mods file hashes which can be used to verify that the mod files are the same on all computers (this should be used for MP syncing)
+
+* Verify Collection Hashes
+
+This option validates an existing hash json report exported using Export Collection Hashes option. Once the validation finishes, and if there are any files that mismatch, it will show a complete report of mismatched mods and files.
 
 * Open Mod File/Directory
 
