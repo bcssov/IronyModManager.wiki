@@ -1,6 +1,6 @@
 ### Main Screen
 #### Collection Mods Area
-First ensure that you select a mod in the listbox.
+Hotkeys react to hovered mod.
 - CTRL+UP: Move up mod
 - CTRL+DOWN: Move down mod
 - CTRL+SHIFT+DOWN: Move mod to top
@@ -23,3 +23,6 @@ First ensure that you select a mod in the listbox.
 - CTRL+C: Perform copy this action
 - CTRL+V: Perform copy before action
 - CTRL+B: Perform copy after action
+- CTRL+Z: Undo
+- CTRL+Y: Redo
+- CTRL+X: Launch external editor
