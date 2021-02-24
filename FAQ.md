@@ -25,3 +25,7 @@ Please see [this ticket](https://github.com/bcssov/IronyModManager/issues/119).
 * _Editing some conflicts is hard. Any tips?_
 
 Some conflicts are extremely complex and Irony might not be suited to fully handle this at times. You might want configure the External Editor in the options screen and use a third party tool to perform a diff merge (ex. KDiff, VS Code, WinMerge). Please see the Options and Merge Viewer sections for more info.
+
+* Irony is crashing unexpectedly! Or Irony auto update doesn't work! Or Irony seems to show conflict solver needs a re-run icon even though I run it!
+
+Please check whether your anti virus is blocking Irony. I could probably solve this by digitally signing the binaries but that costs quite a lot and I've already invested much of my spare time into this project as is.
