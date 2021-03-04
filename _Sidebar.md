@@ -15,6 +15,7 @@
     * [Database Search](Database-Search)
     * [Custom Patches](Custom-Patches)
 * [Keyboard Shortcuts](Keyboard-Shortcuts)
+* [Add Irony To Steam](Add-Irony-To-Steam)
 * [FAQ](FAQ)
 * [Credits](Credits)
 * [Privacy Policy](Privacy-Policy)
