@@ -26,10 +26,10 @@ Please see [this ticket](https://github.com/bcssov/IronyModManager/issues/119).
 
 Some conflicts are extremely complex and Irony might not be suited to fully handle this at times. You might want configure the External Editor in the options screen and use a third party tool to perform a diff merge (ex. KDiff, VS Code, WinMerge). Please see the Options and Merge Viewer sections for more info.
 
-* Irony is crashing unexpectedly! Or Irony auto update doesn't work!
+* _Irony is crashing unexpectedly! Or Irony auto update doesn't work!_
 
 Please check whether your anti virus is blocking Irony. I could probably solve this by digitally signing the binaries but that costs quite a lot and I've already invested much of my spare time into this project as is.
 
-* Irony is crashing on startup on Windows.
+* _Irony is crashing on startup on Windows._
 
 Try installing Microsoft Visual C++ 2017 Redistributable from [here](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). Or direct links [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe) and [vc_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe).
