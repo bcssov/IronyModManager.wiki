@@ -8,7 +8,7 @@ No, but it's scheduled for sometime in the future. The feature can be tracked [h
 
 * _I modified the collection how do I purge the patch mod? Or how do I force Irony to clean up the patch mod? Or Irony patch mod seems to cause issues in my game!_
 
-If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
+If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod. Alternatively you can deactivate or delete the patch mod on the collections mods area.
 
 * _My Game or Stellaris is not detected on Linux. What's wrong?_
 
