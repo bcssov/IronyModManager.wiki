@@ -50,4 +50,4 @@ Made by OldEnt
 Made by LordOfLA
 
 # Reporting an issue
-All software has bugs or glitches if you encountered what seems to be a bug or a glitch please open an issue [here](https://github.com/bcssov/IronyModManager/issues). If you experienced an app crash please submit your app log which can be found in Irony Mod Managers logs directory. If you experienced a glitch please provide detailed steps on how to reproduce the issue.
+All software has bugs or glitches if you encountered what seems to be a bug or a glitch please open an issue [here](https://github.com/bcssov/IronyModManager/issues). If you experienced an app crash please submit your app log which can be found in %AppData%\Mario\IronyModManager-Logs directory. If you experienced a glitch please provide detailed steps on how to reproduce the issue.
