@@ -17,7 +17,7 @@ Hotkeys react to hovered mod.
 - CTRL+SHIFT+(1-0): Select right side definition for comparison in merge viewer (1 being the first definition)
 - CTRL+I: Ignore conflict
 - CTRL+R: Resolve conflict
-- CTRL+E: Enter edit mod (selects edit mode for the virtual definition)
+- CTRL+E: Enter edit mode (selects edit mode for the virtual definition)
 - CTRL+T: Copy text on the left side
 - CTRL+SHIFT+T: Copy text on the right side
 - CTRL+C: Perform copy this action
