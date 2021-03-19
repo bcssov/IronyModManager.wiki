@@ -45,6 +45,10 @@ Set any additional executable parameters you'd like Irony to send to the game ex
 
 Root game data directory where the game holds its settings, mods etc. An example would be for Stellaris: Documents\Paradox Interactive\Stellaris
 
+* Custom mod directory
+
+If this option is set Irony will use this as an additional folder from where it will look for mods. If set it'll also use this folder to create merged mods and patch mods.
+
 * Refresh descriptors before playing
 
 Irony will delete and recreate all descriptors before launching the game
