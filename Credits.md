@@ -73,7 +73,7 @@ license Type:MIT
 
 Package:Avalonia
 
-Version:0.9.12
+Version:0.10.0
 
 project URL:https://avaloniaui.net/
 
@@ -89,7 +89,7 @@ license Type:MIT
 
 Package:Avalonia.AvaloniaEdit
 
-Version:0.9.0-preview1
+Version:0.10.0-preview6
 
 project URL:https://github.com/AvaloniaUI/AvaloniaEdit
 
@@ -105,7 +105,7 @@ license Type:MIT
 
 Package:Avalonia.Desktop
 
-Version:0.9.12
+Version:0.10.10
 
 project URL:https://avaloniaui.net/
 
@@ -119,11 +119,27 @@ license Type:MIT
 
 #########################
 
-Package:Avalonia.ReactiveUI
+Package:Avalonia.Diagnostics
+
+Version:0.10.0
+
+project URL:https://avaloniaui.net/
+
+Description:Avalonia is a WPF/UWP-inspired cross-platform XAML-based UI framework providing a flexible styling system and supporting a wide range of Operating Systems such as Windows (.NET Framework, .NET Core), Linux (via Xorg), MacOS and with experimental support for Android and iOS.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+
+
+#########################
 
 Package:Avalonia.ReactiveUI
 
-Version:0.9.12
+Version:0.10.10
 
 project URL:https://avaloniaui.net/
 
@@ -139,7 +155,7 @@ license Type:MIT
 
 Package:BCnEncoder.Net
 
-Version:1.2.3
+Version:2.0.2
 
 project URL:https://github.com/Nominom/BCnEncoder.NET
 
@@ -149,13 +165,19 @@ Description:BCnEncoder.NET is a library for compressing rgba images to different
 
 Supported formats are:
 
-- Raw unsigned byte R, RG, RGB and RGBA formats
-- BC1 (S3TC DXT1)
-- BC2 (S3TC DXT3)
-- BC3 (S3TC DXT5)
-- BC4 (RGTC1)
-- BC5 (RGTC2)
-- BC7 (BPTC)
+    Raw unsigned byte R, RG, RGB and RGBA formats
+
+    BC1 (S3TC DXT1)
+
+    BC2 (S3TC DXT3)
+
+    BC3 (S3TC DXT5)
+
+    BC4 (RGTC1)
+
+    BC5 (RGTC2)
+
+    BC7 (BPTC)
 
 licenseUrl:https://licenses.nuget.org/MIT%20OR%20Unlicense
 
@@ -183,7 +205,7 @@ license Type:Apache-2.0
 
 Package:CodexMicroORM.Core
 
-Version:0.9.7
+Version:0.9.8
 
 project URL:https://github.com/codexguy/CodexMicroORM
 
@@ -231,7 +253,7 @@ license Type:MIT
 
 Package:DiffPlex
 
-Version:1.6.3
+Version:1.7.0
 
 project URL:https://github.com/mmanela/diffplex/
 
@@ -253,9 +275,9 @@ project URL:https://www.fluentassertions.com/
 
 Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or
 
-BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
+      BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
 
-Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
+      Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
@@ -283,7 +305,7 @@ license Type:Microsoft Public License (MS-PL)
 
 Package:Jot
 
-Version:2.1.7
+Version:2.1.8
 
 project URL:https://github.com/anakic/Jot
 
@@ -299,13 +321,13 @@ license Type:MIT
 
 Package:Material.Avalonia
 
-Version:0.9.0
+Version:1.0.1
 
-project URL:https://github.com/CreateLab/material.avalonia
+project URL:https://github.com/AvaloniaUtils/material.avalonia
 
 Description:This repository is a set of styles that will help you customize your application in an appropriate material design.
 
-licenseUrl:https://github.com/CreateLab/material.avalonia/blob/master/LICENSE
+licenseUrl:https://github.com/AvaloniaUtils/material.avalonia/blob/master/LICENSE
 
 license Type:MIT
 
@@ -315,15 +337,15 @@ license Type:MIT
 
 Package:MessageBox.Avalonia
 
-Version:0.9.6.1
+Version:1.1.1
 
-project URL:https://github.com/CreateLab/MessageBox.Avalonia
+project URL:https://github.com/AvaloniaUtils/MessageBox.Avalonia
 
 Description:Messagebox for AvaloniaUI
 
-licenseUrl:https://licenses.nuget.org/Apache-2.0
+licenseUrl:https://github.com/AvaloniaUtils/MessageBox.Avalonia/blob/master/LICENSE
 
-license Type:Apache-2.0
+license Type:MIT
 
 
 
@@ -361,7 +383,7 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:16.8.3
+Version:16.9.1
 
 project URL:https://github.com/microsoft/vstest/
 
@@ -393,7 +415,7 @@ license Type:MIT
 
 Package:MimeMapping
 
-Version:1.0.1.30
+Version:1.0.1.37
 
 project URL:https://github.com/zone117x/MimeMapping
 
@@ -423,11 +445,11 @@ license Type:MIT
 
 Package:MimeTypes
 
-Version:2.0.2
+Version:2.2.0
 
 project URL:https://github.com/khellang/MimeTypes
 
-Description:A simple lookup from file name/extension to MIME/media type, generated from Apache's mime.types.
+Description:A simple lookup from file name/extension to MIME/media type, generated from mime-db, which in turn is compiled from IANA, Apache and nginx's MIME types.
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
@@ -439,7 +461,7 @@ license Type:Apache-2.0
 
 Package:Moq
 
-Version:4.15.2
+Version:4.16.1
 
 project URL:https://github.com/moq/moq4
 
@@ -447,7 +469,7 @@ Description:Moq is the most popular and friendly mocking framework for .NET.
 
 
 
-Built from https://github.com/moq/moq4/tree/f2aa090ff
+Built from https://github.com/moq/moq4/tree/fc484fb85
 
 licenseUrl:https://raw.githubusercontent.com/moq/moq4/master/License.txt
 
@@ -475,7 +497,7 @@ license Type:MIT
 
 Package:NetSparkle.New
 
-Version:2.0.0-preview20201108002
+Version:2.0.0-preview20210131001
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
@@ -523,7 +545,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:4.7.6
+Version:4.7.8
 
 project URL:https://nlog-project.org/
 
@@ -537,11 +559,13 @@ Supported platforms:
 
 
 
-- .NET Framework 3.5, 4, 4.5, 4.6, 4.7 & 4.8
+- .NET 5
 
 - .NET Core 1, 2 and 3
 
 - .NET Standard 1.3+ and 2.0+;
+
+- .NET Framework 3.5, 4, 4.5, 4.6, 4.7 & 4.8
 
 - .NET Framework 4 client profile
 
@@ -569,7 +593,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 Package:Pfim
 
-Version:0.9.1
+Version:0.10.0
 
 project URL:https://nickbabcock.github.io/Pfim/
 
@@ -585,7 +609,7 @@ license Type:MIT
 
 Package:Portable.BouncyCastle
 
-Version:1.8.8
+Version:1.8.10
 
 project URL:https://www.bouncycastle.org/csharp/
 
@@ -601,7 +625,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:13.0.1
+Version:13.2.2
 
 project URL:https://reactiveui.net/
 
@@ -617,9 +641,9 @@ license Type:MIT
 
 Package:RepoDb
 
-Version:1.12.4
+Version:1.12.7
 
-project URL:http://repodb.net/
+project URL:https://repodb.net/
 
 Description:A hybrid ORM library for .NET.
 
@@ -633,9 +657,9 @@ license Type:Apache License 2.0
 
 Package:RepoDb.SqLite
 
-Version:1.1.1
+Version:1.1.3
 
-project URL:http://repodb.net/
+project URL:https://repodb.net/
 
 Description:A hybrid .NET ORM library for SqLite.
 
@@ -649,7 +673,7 @@ license Type:Apache License 2.0
 
 Package:SharpCompress
 
-Version:0.26.0
+Version:0.28.1
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
@@ -665,7 +689,7 @@ license Type:MIT
 
 Package:SimpleInjector
 
-Version:5.1.0
+Version:5.3.0
 
 project URL:https://simpleinjector.org/
 
@@ -697,11 +721,11 @@ license Type:MIT
 
 Package:SixLabors.ImageSharp
 
-Version:1.0.2
+Version:1.0.3
 
 project URL:https://github.com/SixLabors/ImageSharp
 
-Description:A cross-platform library for the processing of image files; written in C#
+Description:A new, fully featured, fully managed, cross-platform, 2D graphics API for .NET
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
@@ -745,7 +769,7 @@ license Type:Apache-2.0
 
 Package:SmartFormat.NET
 
-Version:2.5.3
+Version:2.6.2
 
 project URL:https://github.com/axuno/SmartFormat
 
@@ -761,7 +785,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:9.8.1
+Version:10.0.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -777,7 +801,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:9.8.1
+Version:10.0.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -886,5 +910,4 @@ Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
 
