@@ -71,11 +71,11 @@ The application will remember all of your options as soon as you perform an oper
 1. Sort order
 2. Search Mods text
 
-### Verifying Mod Hashes
-Irony has the ability to verify mod file hashes which can be used for MP diagnostics in case you find yourself in a situation where the game hashes don't match. An example use case would be:
-1. Via Irony you share share the load order with your friends as well as the json hash report (using Export Collection Hashes context menu option)
+### Verifying Hashes
+Irony has the ability to verify game and mod file hashes which can be used for MP diagnostics in case you find yourself in a situation where the game hashes don't match. An example use case would be:
+1. Via Irony you share share the load order with your friends as well as the json hash report(s) (using Export Collection Hashes and or Export Game Hashes context menu option)
 2. Your friends import the load order via Irony on their computers
-3. Your friends use the "Verify Collection Hashes" context menu option to validate their installs
+3. Your friends use the "Verify Hashes" context menu option to validate their installs
 4. If Irony report states that a certain file has any differences the player will sub\unsub from a mod and rerun the hash report
 5. In more extreme cases the mod which is problematic will be manually shared between players
 
@@ -134,9 +134,13 @@ Irony will check your clipboard for any valid mod names and if there are any pre
 
 Irony will export all mods file hashes which can be used to verify that the mod files are the same on all computers (this should be used for MP syncing)
 
-* Verify Collection Hashes
+* Export Game Hashes
 
-This option validates an existing hash json report exported using Export Collection Hashes option. Once the validation finishes, and if there are any files that mismatch, it will show a complete report of mismatched mods and files.
+Irony will export all game file hashes which can be used to verify that the mod files are the same on all computers (this should be used for MP syncing)
+
+* Verify Hashes
+
+This option validates an existing hash json report exported using Export Game\Collection Hashes option. Once the validation finishes, and if there are any files that mismatch, it will show a complete report of mismatched mods and files.
 
 * Open Mod File/Directory
 
