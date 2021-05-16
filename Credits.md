@@ -2,8 +2,8 @@
 * My friends who tested this for me
 * Stellaris discord members, especially: LordOfLA, CottonPickerJoe (MinorDawnu), Makarya, whitespacekilla, Trabber Shir who were most persistent bug hunters
 * tbody for extending CWTools support for Irony
-* Windmill-City, Sciencmine and LunarTraveller for Chinese translation
-* Cranky for some minor German translation updates
+* Windmill-City, Sciencmine, LunarTraveller and SANagisa for Chinese translation
+* Bhaeron and Cranky for German translation updates
 * Werety for Spanish translation
 * Arkhorse for helping maintain the Wiki
 
