@@ -5,6 +5,7 @@
 * Windmill-City, Sciencmine, LunarTraveller and SANagisa for Chinese translation
 * Bhaeron and Cranky for German translation updates
 * Werety for Spanish translation
+* Vitalyudin  for Russian Translation
 * Arkhorse for helping maintain the Wiki
 
 # Component Credits
