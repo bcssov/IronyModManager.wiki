@@ -91,7 +91,7 @@ license Type:MIT
 
 Package:Avalonia.AvaloniaEdit
 
-Version:0.10.0-preview6
+Version:0.10.0
 
 project URL:https://github.com/AvaloniaUI/AvaloniaEdit
 
@@ -107,7 +107,7 @@ license Type:MIT
 
 Package:Avalonia.Desktop
 
-Version:0.10.10
+Version:0.10.0
 
 project URL:https://avaloniaui.net/
 
@@ -135,8 +135,6 @@ license Type:MIT
 
 
 
-
-
 #########################
 
 Package:Avalonia.ReactiveUI
@@ -157,7 +155,7 @@ license Type:MIT
 
 Package:BCnEncoder.Net
 
-Version:2.0.2
+Version:2.0.3
 
 project URL:https://github.com/Nominom/BCnEncoder.NET
 
@@ -207,7 +205,7 @@ license Type:Apache-2.0
 
 Package:CodexMicroORM.Core
 
-Version:0.9.8
+Version:0.9.9
 
 project URL:https://github.com/codexguy/CodexMicroORM
 
@@ -229,7 +227,7 @@ project URL:https://github.com/commandlineparser/commandline
 
 Description:Terse syntax C# command line parser for .NET.  For FSharp support see CommandLineParser.FSharp.  The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command line arguments and related tasks.
 
-licenseUrl:https://aka.ms/deprecateLicenseUrl
+licenseUrl:https://www.nuget.org/packages/CommandLineParser/2.8.0/License
 
 license Type:MIT
 
@@ -264,6 +262,22 @@ Description:DiffPlex is a diffing library that allows you to programatically cre
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
 license Type:Apache-2.0
+
+
+
+#########################
+
+Package:DotNetZip
+
+Version:1.15.0
+
+project URL:https://github.com/haf/DotNetZip.Semverd
+
+Description:A fork of the DotNetZip project without signing with a solution that compiles cleanly. This project aims to follow semver to avoid versioning conflicts. DotNetZip is a FAST, FREE class library and toolset for manipulating zip files. Use VB, C# or any .NET language to easily create, extract, or update zip files.
+
+licenseUrl:https://raw.githubusercontent.com/haf/DotNetZip.Semverd/master/LICENSE
+
+license Type:BSD, Apache, zlib and MIT
 
 
 
@@ -385,15 +399,15 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:16.9.1
+Version:16.10.0
 
 project URL:https://github.com/microsoft/vstest/
 
 Description:The MSbuild targets and properties for building .NET test projects.
 
-licenseUrl:http://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
+licenseUrl:https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/16.10.0/License
 
-license Type:MS-EULA
+license Type:MICROSOFT SOFTWARE LICENSE TERMS
 
 
 
@@ -483,7 +497,7 @@ license Type:BSD 3-Clause License
 
 Package:Nerdbank.GitVersioning
 
-Version:3.3.37
+Version:3.4.203
 
 project URL:https://github.com/dotnet/Nerdbank.GitVersioning
 
@@ -497,15 +511,15 @@ license Type:MIT
 
 #########################
 
-Package:NetSparkle.New
+Package:NetSparkleUpdater.SparkleUpdater
 
-Version:2.0.0-preview20210131001
+Version:2.0.5
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
-Description:NetSparkleUpdater/NetSparkle is a C# .NET software update framework that allows you to easily download installer files and update your C# .NET Framework or .NET Core software. Built-in UIs are available for WinForms, WPF, and Avalonia. You provide, somewhere on the internet, an XML appcast with software version information along with release notes in Markdown or HTML format. The NetSparkle framework then checks for an update in the background, displays the release notes to the user, and lets users download or skip the software update. The framework can also perform silent downloads so that you can present all of the UI yourself or set up your own silent software update system, as allowed by your software architecture. It was inspired by the Sparkle (https://sparkle-project.org/) project for Cocoa developers and the WinSparkle (https://winsparkle.org/) project (a Win32 port).
+Description:NetSparkleUpdater/NetSparkle is a C# .NET software update framework that allows you to easily download installer files and update your C# .NET Framework or .NET Core software. Built-in UIs are available for WinForms, WPF, and Avalonia; if you want a built-in UI, please reference a NetSparkleUpdater.UI package. You provide, somewhere on the internet, an XML appcast with software version information along with release notes in Markdown or HTML format. The NetSparkle framework then checks for an update in the background, displays the release notes to the user, and lets users download or skip the software update. The framework can also perform silent downloads so that you can present all of the UI yourself or set up your own silent software update system, as allowed by your software architecture. It was inspired by the Sparkle (https://sparkle-project.org/) project for Cocoa developers and the WinSparkle (https://winsparkle.org/) project (a Win32 port).
 
-licenseUrl:https://aka.ms/deprecateLicenseUrl
+licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.0.5/License
 
 license Type:MIT
 
@@ -515,7 +529,7 @@ license Type:MIT
 
 Package:Newtonsoft.Json
 
-Version:12.0.3
+Version:13.0.1
 
 project URL:https://www.newtonsoft.com/json
 
@@ -547,7 +561,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:4.7.8
+Version:4.7.10
 
 project URL:https://nlog-project.org/
 
@@ -627,7 +641,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:13.2.2
+Version:13.3.2
 
 project URL:https://reactiveui.net/
 
@@ -649,7 +663,7 @@ project URL:https://repodb.net/
 
 Description:A hybrid ORM library for .NET.
 
-licenseUrl:https://aka.ms/deprecateLicenseUrl
+licenseUrl:https://www.nuget.org/packages/RepoDb/1.12.7/License
 
 license Type:Apache License 2.0
 
@@ -665,7 +679,7 @@ project URL:https://repodb.net/
 
 Description:A hybrid .NET ORM library for SqLite.
 
-licenseUrl:https://aka.ms/deprecateLicenseUrl
+licenseUrl:https://www.nuget.org/packages/RepoDb.SqLite/1.1.3/License
 
 license Type:Apache License 2.0
 
@@ -675,7 +689,7 @@ license Type:Apache License 2.0
 
 Package:SharpCompress
 
-Version:0.28.1
+Version:0.28.2
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
@@ -755,7 +769,7 @@ license Type:Apache-2.0
 
 Package:SlimMessageBus.Host.Memory
 
-Version:1.9.0
+Version:1.12.1
 
 project URL:https://github.com/zarusz/SlimMessageBus
 
@@ -771,7 +785,7 @@ license Type:Apache-2.0
 
 Package:SmartFormat.NET
 
-Version:2.6.2
+Version:2.7.0
 
 project URL:https://github.com/axuno/SmartFormat
 
@@ -787,7 +801,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:10.0.1
+Version:11.1.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -803,7 +817,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:10.0.1
+Version:11.1.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -912,4 +926,3 @@ Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
