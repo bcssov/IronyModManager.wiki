@@ -205,7 +205,7 @@ license Type:Apache-2.0
 
 Package:CodexMicroORM.Core
 
-Version:0.9.9
+Version:0.9.10
 
 project URL:https://github.com/codexguy/CodexMicroORM
 
@@ -298,6 +298,38 @@ Description:A very extensive set of extension methods that allow you to more nat
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
 license Type:Apache-2.0
+
+
+
+#########################
+
+Package:Gameloop.Vdf
+
+Version:0.6.1
+
+project URL:https://github.com/shravan2x/Gameloop.Vdf
+
+Description:A high-performance framework for the Valve Data Format, also called KeyValues.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Gameloop.Vdf.JsonConverter
+
+Version:0.2.1
+
+project URL:https://github.com/shravan2x/Gameloop.Vdf.JsonConverter
+
+Description:VDF-JSON converters for Vdf.NET.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
 
 
 
@@ -497,7 +529,7 @@ license Type:BSD 3-Clause License
 
 Package:Nerdbank.GitVersioning
 
-Version:3.4.203
+Version:3.3.37
 
 project URL:https://github.com/dotnet/Nerdbank.GitVersioning
 
@@ -689,7 +721,7 @@ license Type:Apache License 2.0
 
 Package:SharpCompress
 
-Version:0.28.2
+Version:0.28.3
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
