@@ -22,6 +22,8 @@ localisation\*l_german.yml
 # Will tell Irony to ignore all German localisation files.
 ```
 
+You can find more information on the Mod Filter/excluding mods by name [here](https://github.com/bcssov/IronyModManager/wiki/Mod-Filter)
+
 Once you are done hit save and the conflict resolver will be refreshed and will ignore the matching rules.
 
 You can share you ignore rule configurations [here](https://github.com/bcssov/IronyModManager/discussions/156)
