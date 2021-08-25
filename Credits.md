@@ -5,8 +5,9 @@
 * Windmill-City, Sciencmine, LunarTraveller and SANagisa for Chinese translation
 * Bhaeron and Cranky for German translation updates
 * Werety for Spanish translation
-* Vitalyudin  for Russian Translation
-* Arkhorse for helping maintain the Wiki
+* Vitalyudin for Russian Translation
+* Arkhorse and Lloyd Page for helping maintain the Wiki
+* scrangos for code contribution
 
 # Component Credits
 Irony Mod Manager wouldn't be possible without these components.
