@@ -20,6 +20,7 @@ Export button will prompt you on the location where to export your collection. E
 Additional options can be accessed by toggling the "..." button next to the export button. The supported options are:
 1. Export Order Only: This function will only export the collection name and mod order nothing else.
 2. Export Whole Collection: This function will export your whole mod collection (Patch Mod, Load Order and all Mods)
+3. Export to Paradox Launcher Json: This function will export your mod order to a compliant format that Paradox Launcher can use (min version 2021.7.rc5). Please note that Paradox Launcher only exports non local mods therefore Irony export will do the same.
 
 Notes: 
 - The collection which will be exported is the currently selected one in the dropdown
@@ -38,6 +39,7 @@ Next to the import button you'll notice the "..." button. Clicking on it will al
 1. Import from Paradoxos. This will import a valid paradoxos collection and its associated load order into Irony.
 2. Import from the game. Irony will read the dlc_load.json and import its load order under a new collection name called "Paradox".
 3. Import from Paradox Launcher. Irony will import from the launcher sqlite database active playset; its name and load order.
+4. Import from Paradox Launcher Json. Irony will import from a exported Paradox Launcher Json load order (minimum Paradox Launcher version 2021.7.rc5).
 
 ### Duplicating a collection
 Just click on the duplicate button and Irony will generate a new collection using the windows file explorer copy file naming scheme. Or in short a number will be appended to the copied collection.
