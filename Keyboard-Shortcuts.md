@@ -9,6 +9,8 @@ Hotkeys react to hovered mod.
 ### Conflict Solver
 - CTRL+UP: Find next conflict
 - CTRL+DOWN: Find prev conflict
+- CTRL+LEFT Find next conflict (skips imaginary lines)
+- CTRL+Right Find prev conflict (skips imaginary lines)
 - CTRL+SHIFT+UP: Scroll down the merge viewer
 - CTRL+SHIFT+DOWN: Scroll up the merge viewer
 - SHIFT+UP: Select next conflict
