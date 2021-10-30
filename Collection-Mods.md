@@ -65,10 +65,10 @@ Irony will take all mods from a collection and zip them in the mod folder indivi
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id. Additional filters can be applied using the following syntax:
 1. search term
 2. Use && to split various filters
-3. achievements:<yes|true> to include <no|false> to exclude
-4. selected:<yes|true> to include <no|false> to exclude
-5. source:<steam|paradox|local>
-6. version:\<version syntax\>
+3. achievements:[yes|true] to include [no|false] to exclude
+4. selected:[yes|true] to include [no|false] to exclude
+5. source:[steam|paradox|local]
+6. version:[version syntax]
 
 Example:
 ```
