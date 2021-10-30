@@ -9,7 +9,7 @@ By entering a query term in the Filter Mods text box you can filter mods by name
 3. achievements:<yes|true> to include <no|false> to exclude
 4. selected:<yes|true> to include <no|false> to exclude
 5. source:<steam|paradox|local>
-6. version:<version syntax>
+6. version:\<version syntax\>
 
 Example:
 ```
