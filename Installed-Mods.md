@@ -6,10 +6,10 @@ Installed Mods section is where all of your installed mods are visible. This sel
 By entering a query term in the Filter Mods text box you can filter mods by name or by their remote id. Querying will be performed by partial matching. This means that anything that matches the entered query term will be shown. Additional filters can be applied using the following syntax:
 1. search term
 2. Use && to split various filters
-3. achievements:<yes|true> to include <no|false> to exclude
-4. selected:<yes|true> to include <no|false> to exclude
-5. source:<steam|paradox|local>
-6. version:\<version syntax\>
+3. achievements:[yes|true] to include [no|false] to exclude
+4. selected:[yes|true] to include [no|false] to exclude
+5. source:[steam|paradox|local]
+6. version:[version syntax]
 
 Example:
 ```
