@@ -3,7 +3,18 @@
 Installed Mods section is where all of your installed mods are visible. This selection does not have any impact whether a mod will be enabled or disabled in the game. 
 
 ### Filtering Mods
-By entering a query term in the Filter Mods text box you can filter mods by name or by their remote id. Querying will be performed by partial matching. This means that anything that matches the entered query term will be shown.
+By entering a query term in the Filter Mods text box you can filter mods by name or by their remote id. Querying will be performed by partial matching. This means that anything that matches the entered query term will be shown. Additional filters can be applied using the following syntax:
+1. search term
+2. Use && to split various filters
+3. achievements:<yes|true> to include <no|false> to exclude
+4. selected:<yes|true> to include <no|false> to exclude
+5. source:<steam|paradox|local>
+6. version:<version syntax>
+
+Example:
+```
+my mod && achievements:yes && source:steam && selected:no && version:2.0
+```
 
 In order to reset the textbox either hit the X button next to the textbox or simply delete all text.
 
