@@ -76,7 +76,7 @@ license Type:MIT
 
 Package:Avalonia
 
-Version:0.10.0
+Version:0.10.10
 
 project URL:https://avaloniaui.net/
 
@@ -92,7 +92,7 @@ license Type:MIT
 
 Package:Avalonia.AvaloniaEdit
 
-Version:0.10.0
+Version:0.10.10
 
 project URL:https://github.com/AvaloniaUI/AvaloniaEdit
 
@@ -108,7 +108,7 @@ license Type:MIT
 
 Package:Avalonia.Desktop
 
-Version:0.10.0
+Version:0.10.10
 
 project URL:https://avaloniaui.net/
 
@@ -124,7 +124,7 @@ license Type:MIT
 
 Package:Avalonia.Diagnostics
 
-Version:0.10.0
+Version:0.10.10
 
 project URL:https://avaloniaui.net/
 
@@ -154,13 +154,29 @@ license Type:MIT
 
 #########################
 
+Package: Avalonia.HtmlRenderer
+
+Version:0.10.10
+
+project URL:https://avaloniaui.net/
+
+Description:Avalonia front-end for the HtmlRenderer project. Binaries were taken from NetSparkleUpdater project.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
 Package:BCnEncoder.Net
 
-Version:2.0.3
+Version:2.1.0
 
 project URL:https://github.com/Nominom/BCnEncoder.NET
 
-Description:BCnEncoder.NET is a library for compressing rgba images to different block-compressed formats. Both ktx and dds output formats are supported. It has no native dependencies and is .NET Standard 2.1 compatible.
+Description:BCnEncoder.NET is a library for compressing rgba images to different block-compressed formats. Both ktx and dds output file-formats are supported. It has no native dependencies and is .NET Standard 2.1 compatible.
 
 
 
@@ -177,6 +193,8 @@ Supported formats are:
     BC4 (RGTC1)
 
     BC5 (RGTC2)
+
+    BC6 (BPTC-FLOAT)
 
     BC7 (BPTC)
 
@@ -206,7 +224,7 @@ license Type:Apache-2.0
 
 Package:CodexMicroORM.Core
 
-Version:0.9.10
+Version:0.9.12
 
 project URL:https://github.com/codexguy/CodexMicroORM
 
@@ -286,19 +304,35 @@ license Type:BSD, Apache, zlib and MIT
 
 Package:FluentAssertions
 
-Version:5.10.3
+Version:6.2.0
 
 project URL:https://www.fluentassertions.com/
 
 Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or
 
-      BDD-style unit tests. Targets .NET Framework 4.5 and 4.7, as well as .NET Core 2.0, .NET Core 3.0, .NET Core 2.1, .NET Standard 1.3, 1.6, 2.0 and 2.1.
+      BDD-style unit tests. Targets .NET Framework 4.7, .NET Core 2.1 and 3.0, as well as .NET Standard 2.0 and 2.1.
 
-      Supports the unit test frameworks MSTest, MSTest2, Gallio, NUnit, XUnit, MBUnit, MSpec, and NSpec.
+      Supports the unit test frameworks MSTest2, NUnit3, XUnit2, MSpec, and NSpec3.
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
 license Type:Apache-2.0
+
+
+
+#########################
+
+Package:FSharp.Core
+
+Version:6.0.1
+
+project URL:https://github.com/dotnet/fsharp
+
+Description:FSharp.Core redistributables from F# Tools version 12.0.0 For F# 6.0.  Contains code from the F# Software Foundation.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
 
 
 
@@ -354,7 +388,7 @@ license Type:Microsoft Public License (MS-PL)
 
 Package:Jot
 
-Version:2.1.8
+Version:2.1.11
 
 project URL:https://github.com/anakic/Jot
 
@@ -432,13 +466,13 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:16.10.0
+Version:17.0.0
 
 project URL:https://github.com/microsoft/vstest/
 
 Description:The MSbuild targets and properties for building .NET test projects.
 
-licenseUrl:https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/16.10.0/License
+licenseUrl:https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/17.0.0/License
 
 license Type:MICROSOFT SOFTWARE LICENSE TERMS
 
@@ -494,11 +528,11 @@ license Type:MIT
 
 Package:MimeTypes
 
-Version:2.2.0
+Version:2.2.1
 
 project URL:https://github.com/khellang/MimeTypes
 
-Description:A simple lookup from file name/extension to MIME/media type, generated from mime-db, which in turn is compiled from IANA, Apache and nginx's MIME types.
+Description:A simple lookup from file name/extension to MIME/media type and vice versa, generated from mime-db, which in turn is compiled from IANA, Apache and nginx's MIME types.
 
 licenseUrl:https://licenses.nuget.org/Apache-2.0
 
@@ -546,13 +580,13 @@ license Type:MIT
 
 Package:NetSparkleUpdater.SparkleUpdater
 
-Version:2.0.5
+Version:2.0.8
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
 Description:NetSparkleUpdater/NetSparkle is a C# .NET software update framework that allows you to easily download installer files and update your C# .NET Framework or .NET Core software. Built-in UIs are available for WinForms, WPF, and Avalonia; if you want a built-in UI, please reference a NetSparkleUpdater.UI package. You provide, somewhere on the internet, an XML appcast with software version information along with release notes in Markdown or HTML format. The NetSparkle framework then checks for an update in the background, displays the release notes to the user, and lets users download or skip the software update. The framework can also perform silent downloads so that you can present all of the UI yourself or set up your own silent software update system, as allowed by your software architecture. It was inspired by the Sparkle (https://sparkle-project.org/) project for Cocoa developers and the WinSparkle (https://winsparkle.org/) project (a Win32 port).
 
-licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.0.5/License
+licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.0.8/License
 
 license Type:MIT
 
@@ -578,7 +612,7 @@ license Type:MIT
 
 Package:Nito.AsyncEx
 
-Version:5.1.0
+Version:5.1.2
 
 project URL:https://github.com/StephenCleary/AsyncEx
 
@@ -594,7 +628,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:4.7.10
+Version:4.7.12
 
 project URL:https://nlog-project.org/
 
@@ -642,7 +676,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 Package:Pfim
 
-Version:0.10.0
+Version:0.10.1
 
 project URL:https://nickbabcock.github.io/Pfim/
 
@@ -658,7 +692,7 @@ license Type:MIT
 
 Package:Portable.BouncyCastle
 
-Version:1.8.10
+Version:1.9.0
 
 project URL:https://www.bouncycastle.org/csharp/
 
@@ -674,7 +708,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:13.3.2
+Version:16.3.9
 
 project URL:https://reactiveui.net/
 
@@ -690,13 +724,13 @@ license Type:MIT
 
 Package:RepoDb
 
-Version:1.12.7
+Version:1.12.9
 
 project URL:https://repodb.net/
 
 Description:A hybrid ORM library for .NET.
 
-licenseUrl:https://www.nuget.org/packages/RepoDb/1.12.7/License
+licenseUrl:https://www.nuget.org/packages/RepoDb/1.12.9/License
 
 license Type:Apache License 2.0
 
@@ -706,13 +740,13 @@ license Type:Apache License 2.0
 
 Package:RepoDb.SqLite
 
-Version:1.1.3
+Version:1.1.4
 
-project URL:https://repodb.net/
+project URL:https://repodb.net/tutorial/get-started-sqlite
 
 Description:A hybrid .NET ORM library for SqLite.
 
-licenseUrl:https://www.nuget.org/packages/RepoDb.SqLite/1.1.3/License
+licenseUrl:https://www.nuget.org/packages/RepoDb.SqLite/1.1.4/License
 
 license Type:Apache License 2.0
 
@@ -722,11 +756,11 @@ license Type:Apache License 2.0
 
 Package:SharpCompress
 
-Version:0.28.3
+Version:0.30.0
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
-Description:SharpCompress is a compression library for NET Standard 2.0/2.1//NET 4.6 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
+Description:SharpCompress is a compression library for NET Standard 2.0/2.1/NET 5.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
 
 licenseUrl:https://github.com/adamhathcock/sharpcompress/blob/master/LICENSE.txt
 
@@ -738,7 +772,7 @@ license Type:MIT
 
 Package:SimpleInjector
 
-Version:5.3.0
+Version:5.3.2
 
 project URL:https://simpleinjector.org/
 
@@ -770,7 +804,7 @@ license Type:MIT
 
 Package:SixLabors.ImageSharp
 
-Version:1.0.3
+Version:1.0.4
 
 project URL:https://github.com/SixLabors/ImageSharp
 
@@ -802,7 +836,7 @@ license Type:Apache-2.0
 
 Package:SlimMessageBus.Host.Memory
 
-Version:1.12.1
+Version:1.14.1
 
 project URL:https://github.com/zarusz/SlimMessageBus
 
@@ -818,7 +852,7 @@ license Type:Apache-2.0
 
 Package:SmartFormat.NET
 
-Version:2.7.0
+Version:2.7.1
 
 project URL:https://github.com/axuno/SmartFormat
 
@@ -834,7 +868,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:11.1.1
+Version:13.1.30
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -850,7 +884,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:11.1.1
+Version:13.1.30
 
 project URL:https://github.com/reactiveui/splat/
 
