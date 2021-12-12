@@ -7,7 +7,7 @@
 * Werety for Spanish translation
 * Vitalyudin for Russian Translation
 * Arkhorse and Lloyd Page for helping maintain the Wiki
-* scrangos for code contribution
+* scrangos and corsairmarks for code contribution
 
 # Component Credits
 Irony Mod Manager wouldn't be possible without these components.
