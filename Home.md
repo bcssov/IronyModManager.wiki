@@ -6,9 +6,9 @@ Irony Mod Manager is a new advanced mod manager for Paradox Games, it started ou
 |---|---|---|---|
 | Crusader Kings III | Yes  | No  | Yes
 | Europa Universalis IV | Yes  | No  | Yes
-| Hearts of Iron IV | Yes  | No  | Yes
+| Hearts of Iron IV | Yes  | Analysis Only  | Yes
 | Imperator Rome | Yes  | No  | Yes
-| Stellaris | Yes  | Yes  | Yes |
+| Stellaris | Yes  | Full  | Yes |
 
 NOTE: Irony supports only game versions which are supported by the Paradox Launcher.
 
