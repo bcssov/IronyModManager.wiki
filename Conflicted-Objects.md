@@ -8,6 +8,15 @@ After that use the listbox to select a definition.
 
 ![3](https://user-images.githubusercontent.com/5864390/80548625-a34f6300-89bb-11ea-9b81-d994d7d882d2.jpg)
 
+# Reset Indicators
+
+Irony by default resets any conflicts if it detects they were modified (i.e a mod file was updated by mod author). The reset happens to bring the change to your attention. These reset conflicts are now indicated on the conflicted objects listbox. 
+
+* Red border around a conflicted object indicates that the reset conflict was previously resolved item
+* Yellow border around a conflicted object indicates that the reset conflict was previously ignored item
+
+To toggle the listbox to only show these items you can toggle this option in the Mod Filter.
+
 # Invalid Objects
 
 From time to time Irony can detect what appears to be an invalid definition, this data is gathered by utilizing underneath excellent CWTools. Such errors indicate that a file potentially has an issue and may not perform in the game. These objects can be found in the dropdown under "Invalid" section. By selecting an invalid section you can see the details of the parsing error on the right hand side.
