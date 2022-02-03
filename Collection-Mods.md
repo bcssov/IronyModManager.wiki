@@ -124,7 +124,7 @@ NOTE:
 Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode:
 * Default (this is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag)
 * Advanced (in this mode Irony will not respect the dependencies tag and instead it will treat these as conflicts)
-* Analyze Only (this mode will just analyze conflicts and show them, it will not perform any autofixing or patching)
+* Analyze Only (this mode will just analyze conflicts and show them, it will not perform any autofixing or patching. This mod in Conflict Solver behaves as read only mode, which means you cannot edit anything.)
 
 NOTE: Once a mod is set for the collection there is no supported way of switching to another version 
 
