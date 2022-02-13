@@ -6,6 +6,7 @@
 * Bhaeron and Cranky for German translation updates
 * Werety for Spanish translation
 * Vitalyudin for Russian Translation
+* Asketyll for French Translation
 * Arkhorse and Lloyd Page for helping maintain the Wiki
 * scrangos and corsairmarks for code contribution
 
