@@ -17,11 +17,11 @@ Export button will prompt you on the location where to export your collection. E
 1. Export the collection data (name, mod order)
 2. Export the patch collection mod (if available)
 
-Additional options can be accessed by toggling the "..." button next to the export button. The supported options are:
+Additional options can be accessed by toggling the `...` button next to the export button. The supported options are:
 1. Export Order Only: This function will only export the collection name and mod order nothing else.
 2. Export Whole Collection: This function will export your whole mod collection (Patch Mod, Load Order and all Mods)
-3. Export to Paradox Launcher Json (<2021.10): This function will export your mod order to a compliant format that Paradox Launcher can use (min version 2021.7.rc5 and max version 2021.9). Please note that Paradox Launcher only exports non local mods therefore Irony export will do the same.
-4. Export to Paradox Launcher Json (>=2021.10): This function will export your mod order to a compliant format that Paradox Launcher can use (min version 2021.10.rc). Please note that Paradox Launcher only exports non local mods therefore Irony export will do the same.
+3. Export to Paradox Launcher json (<2021.10): This function will export your mod order to a compliant format that Paradox Launcher can use (min version 2021.7.rc5 and max version 2021.9). Please note that Paradox Launcher only exports non local mods therefore Irony export will do the same.
+4. Export to Paradox Launcher json (>=2021.10): This function will export your mod order to a compliant format that Paradox Launcher can use (min version 2021.10.rc). Please note that Paradox Launcher only exports non local mods therefore Irony export will do the same.
 
 Notes: 
 - The collection which will be exported is the currently selected one in the dropdown
@@ -36,12 +36,12 @@ Notes:
 If a collection with the same name exists that you're about to import you will be prompted to overwrite that collection. If you say yes to the prompt then these actions will overwrite any existing collection data by that name. What this means is that it will overwrite the existing collection mod order, and it will delete any existing patch collection mod and overwrite with the one from the package.
 
 ### Importing other collections
-Next to the import button you'll notice the "..." button. Clicking on it will allow present you with these options:
-1. Import from Paradoxos. This will import a valid paradoxos collection and its associated load order into Irony.
-2. Import from the game. Irony will read the dlc_load.json and import its load order under a new collection name called "Paradox".
-3. Import from Paradox Launcher. Irony will import from the launcher sqlite database active playset; its name and load order.
-3. Import from Paradox Launcher Beta. Irony will import from the launcher sqlite beta database active playset; its name and load order.
-5. Import from Paradox Launcher Json. Irony will import from a exported Paradox Launcher Json load order (minimum Paradox Launcher version 2021.7.rc5). Irony will accept any paradox launcher json format (<2021.10 and >=2021.10).
+Next to the import button you'll notice the `...` button. Clicking on it will allow present you with these options:
+1. Import from Paradoxos. This will import a valid Paradoxos collection and its associated load order into Irony.
+2. Import from the game. Irony will read the `dlc_load.json` and import its load order under a new collection named "Paradox".
+3. Import from Paradox Launcher. Irony will import from the launcher SQLite database active playset; its name and load order.
+3. Import from Paradox Launcher Beta. Irony will import from the launcher SQLite beta database active playset; its name and load order.
+5. Import from Paradox Launcher Json. Irony will import from a exported Paradox Launcher json load order (minimum Paradox Launcher version 2021.7.rc5). Irony will accept any paradox launcher json format (<2021.10 and >=2021.10).
 
 ### Duplicating a collection
 Just click on the duplicate button and Irony will generate a new collection using the windows file explorer copy file naming scheme. Or in short a number will be appended to the copied collection.
@@ -61,16 +61,24 @@ The following things will happen:
 #### Compress Merge
 The following will happen:
 
-Irony will take all mods from a collection and zip them in the mod folder individually (if you have 100 mods in a collection you'll now have 100 zipped local mods). Merged prefix will be appended to these individual mods along with the collection name. This behavior mimics <= 2.3 game behavior where all mods were zipped and is the cleanest "merge" type as the game will behave exactly as an "unmerged" collection as all mods are kept separately. The collection name will follow the basic merge naming convetion.
+Irony will take all mods from a collection and zip them in the mod folder individually (if you have 100 mods in a collection you'll now have 100 zipped local mods). Merged prefix will be appended to these individual mods along with the collection name. This behavior mimics <= 2.3 game behavior where all mods were zipped and is the cleanest "merge" type as the game will behave exactly as an "unmerged" collection as all mods are kept separately. The collection name will follow the basic merge naming convention.
+
+##### Dev Request for More Details
+This info will allow for better understanding of the files and allow for advanced users to add their own zips to merged collections without remerging the collections
+* Archive format?
+* Compression Level?
+* Compression Method?
+* Update mode?
+* Paths format?
 
 ### Searching Mods
 Unlike Filter Mods in Installed Mods section searching mods will highlight a match. Use the up\down buttons next to the textbox to navigate up\down. The search mods also performs a partial search by name or remote id. Additional filters can be applied using the following syntax:
 1. search term
 2. Use && to split various filters
-3. achievements:[yes|true] to include [no|false] to exclude
-4. selected:[yes|true] to include [no|false] to exclude
-5. source:[steam|paradox|local]
-6. version:[version syntax]
+3. `achievements:[yes|true]` to include `[no|false]` to exclude
+4. `selected:[yes|true]` to include `[no|false]` to exclude
+5. `source:[steam|paradox|local]`
+6. `version:[version syntax]`
 
 Example:
 ```
@@ -111,69 +119,59 @@ NOTE: Making any changes via Paradox Launcher will not be reflected in the Irony
 ### Launching game
 Irony will apply the mod collection and then depending on what you set in the options section Irony will run the specified executable when you toggle the launch game command. 
 
-NOTE: If you have a steam game installation and steam is not running Irony will attempt to run steam before launching the game. This will allow steam to validate your dlcs otherwise they will be unavailable to you.
+NOTE: If you have a steam game installation and steam is not running Irony will attempt to run steam before launching the game. This will allow steam to validate your DLC otherwise they will be unavailable to you.
 
 ### Resume Game
 Irony will perform the same procedures as when launching the game but it will append internally an additional game argument to signal to the game executable to load last saved game. 
 
 NOTE: 
-- If this option is invisible it means that there is no valid save game present in continue_game.json
+- If this option does not show, then there is no valid save game present in `continue_game.json`
 - Irony will periodically verify if the resume game button needs to be shown or hidden
 
 ### Conflict Solver
-Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode (Default, Advaned or Analyze):
-* Default (this is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag)
-* Advanced (in this mode Irony will not respect the dependencies tag and instead it will treat these as conflicts)
-* Analyze Only (this mode will just analyze conflicts and show them, it will not perform any autofixing or patching. This mod in Conflict Solver behaves as read only mode, which means you cannot edit anything.)
+Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode (Default, Advanced or Analyze Only):
+#### Default 
+This is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag
+#### Advanced 
+In this mode Irony will not respect the dependencies tag and instead it will treat these as conflicts
+#### Analyze Only 
+This mode will just analyze conflicts and show them, it will not perform any fixes or patching. This mode in is read-only
 
 NOTE: 
 * Once a mod is set for the collection there is no supported way of switching to another version 
 * A prompt to run Analyze or selected mode will always be presented on concurrent runs
-
-Please note that this might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see Conflict Solver section.
-
-NOTE:
-If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
+* This might take some time and might consume a lot of memory (depending on the number of mods being used). For more about conflict solver please see Conflict Solver section.
+* If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod.
 
 ### Context Actions
 By right clicking on a Mod you can perform the following actions:
 
 * Auto focus
-
 You can toggle whether the listbox will autoselect a moved object. This can result in the UI jumping to track the newly selected option.
 
 * Copy collection to clipboard
-
 Irony will copy mod names into your clipboard so you can share with others for debugging purposes (if needed).
 
 * Import mod order from clipboard
-
 Irony will check your clipboard for any valid mod names and if there are any present it'll import mod order from clipboard overwriting your existing mod selection and order. You can use this feature along with copy collection to clipboard; make your changes in some text editor copy that to clipboard and then toggle the import mod order option in Irony.
 
 * Export Collection Hashes
-
 Irony will export all mods file hashes which can be used to verify that the mod files are the same on all computers (this should be used for MP syncing)
 
 * Export Game Hashes
-
 Irony will export all game file hashes which can be used to verify that the mod files are the same on all computers (this should be used for MP syncing)
 
 * Verify Hashes
-
-This option validates an existing hash json report exported using Export Game\Collection Hashes option. Once the validation finishes, and if there are any files that mismatch, it will show a complete report of mismatched mods and files.
+This option validates an existing hash `json` report exported using Export Game\Collection Hashes option. Once the validation finishes, and if there are any files that mismatch, it will show a complete report of mismatched mods and files.
 
 * Open Mod File/Directory
-
 It opens the mod location in file explorer.
 
 * Open Mod Url
-
 It opens the mod homepage in the browser.
 
 * Open in Steam
-
 It opens the mod homepage in the steam app.
 
 * Copy Mod Url
-
 It will copy the mod homepage url to the clipboard.
