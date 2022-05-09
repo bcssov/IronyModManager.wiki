@@ -1,6 +1,9 @@
 ### Main Screen
+
 #### Collection Mods Area
+
 Hotkeys react to hovered mod.
+
 | Hotkey | What the Hotkey Does |
 | ----------------------------- | ------------- |
 | `CTRL`+`UP` | Move up mod |
@@ -9,6 +12,7 @@ Hotkeys react to hovered mod.
 | `CTRL`+`SHIFT`+`Bottom Arrow` (`⤓`) | Move mod to bottom |
 
 ### Conflict Solver
+
 | Hotkey | What the Hotkey Does |
 | ----------------------------- | ------------- |
 | `CTRL`+`UP `| Find next conflict |
