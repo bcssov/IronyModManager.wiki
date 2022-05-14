@@ -33,3 +33,14 @@ Please check whether your anti virus is blocking Irony. I could probably solve t
 * _Irony is crashing on startup on Windows._
 
 Try installing Microsoft Visual C++ 2017 Redistributable from [here](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). Or direct links [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe) and [vc_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe).
+
+* _Can Irony upload to workshop?_
+
+No.
+
+* _How can I freeze my game state?_
+
+There are 3 options:
+1. Merge -> Compress
+2. Merge -> Basic
+3. Duplicate collection -> Export -> Whole Collection -> Import collection (Now all your mods are local in the exact same state -- zipped or unzipped just all are local)
