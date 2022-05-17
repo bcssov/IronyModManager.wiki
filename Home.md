@@ -2,22 +2,22 @@
 Irony Mod Manager is a new advanced mod manager for Paradox Games, it started out as a Stellaris oriented mod manager at first with plans to add additional games later. Not all of the advanced Stellaris equivalent features might be available for most supported games but that might change depending on community support in these games. In order to have a fully operational conflict solver Irony needs to understand the game structure and whether certain game folders utilize FIOS\LIOS rules.
 
 # Supported Games
-| Game  | Mod Management | Conflict Solver | Mod Merging |
-|---|---|---|---|
-| Crusader Kings III | Yes  | No  | Yes
-| Europa Universalis IV | Yes  | No  | Yes
-| Hearts of Iron IV | Yes  | Analysis Only  | Yes
-| Imperator Rome | Yes  | No  | Yes
-| Stellaris | Yes  | Full  | Yes |
+| Game                      | Mod Management    | Conflict Solver   | Mod Merging       |
+| ------------------------- | :---------------: | :---------------: | :---------------: |
+| Crusader Kings III        | Yes               | No                | Yes               |
+| Europa Universalis IV     | Yes               | No                | Yes               |
+| Hearts of Iron IV         | Yes               | Analysis Only     | Yes               |
+| Imperator Rome            | Yes               | No                | Yes               |
+| Stellaris                 | Yes               | Full              | Yes               |
 
-NOTE: Irony supports only game versions which are supported by the Paradox Launcher.
+NOTE: Irony only supports versions that the Paradox Launcher also supports
 
 # Supported Platforms
-| OS  | Architecture   | Status |
-|---|---|---|
-| Windows | x64  | Fully tested  | 
-| Linux  | x64  | Basic testing |
-| Mac  | x64  | Basic testing |
+| OS        | Architecture  | Status        |
+| --------- | ------------- | ------------- |
+| Windows   | `x64`         | Fully Tested  | 
+| Linux     | `x64`         | Basic Testing |
+| Mac       | `x64`         | Basic Testing |
 
 ## Linux & Mac Install Instructions:
 #### **Linux**
