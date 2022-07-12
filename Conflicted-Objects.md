@@ -25,3 +25,17 @@ From time to time Irony can detect what appears to be an invalid definition, thi
 
 # For mod developers
 If you believe your mod was flagged incorrectly you can write a comment in your script ```# Dear Irony please fallback to simple parser``` and this will force Irony to not use CWTools parser but will instead switch to a less sensitive parser.
+
+Sometimes you might also have a definition which you don't want picked up by Irony as this is a placeholder (contains only empty code). There are 2 ways to tell Irony to ignore some definitions:
+1. Put anywhere in a file on a single line:
+
+   ``` # Irony this is a placeholder file please ignore it```
+
+   This will tell Irony to ignore any code in that file when it detects duplicates.
+
+2. Selectively declare definitions by ids using csv. Put on a single line as well:
+
+   ``` # Irony these are placeholder objects please ignore them: id1,id2```
+
+   
+Please note that the following identifiers look for an exact match so be sure to copy and paste exactly. Finally note that sometimes Irony might ignore these comments in situations where it detects that your placeholder might win a conflict in a FIOS\LIOS situation.
