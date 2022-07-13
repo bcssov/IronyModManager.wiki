@@ -61,7 +61,7 @@ license Type:MIT
 
 Package:AutoMapper
 
-Version:10.1.1
+Version:11.0.1
 
 project URL:https://automapper.org/
 
@@ -209,13 +209,13 @@ license Type:MIT OR Unlicense
 
 Package:Castle.Core
 
-Version:4.4.1
+Version:5.0.0
 
 project URL:http://www.castleproject.org/
 
 Description:Castle Core, including DynamicProxy, Logging Abstractions and DictionaryAdapter
 
-licenseUrl:http://www.apache.org/licenses/LICENSE-2.0.html
+licenseUrl:https://licenses.nuget.org/Apache-2.0
 
 license Type:Apache-2.0
 
@@ -225,7 +225,7 @@ license Type:Apache-2.0
 
 Package:CodexMicroORM.Core
 
-Version:0.9.12
+Version:1.0.2
 
 project URL:https://github.com/codexguy/CodexMicroORM
 
@@ -241,15 +241,31 @@ license Type:Apache-2.0
 
 Package:CommandLineParser
 
-Version:2.8.0
+Version:2.9.1
 
 project URL:https://github.com/commandlineparser/commandline
 
 Description:Terse syntax C# command line parser for .NET.  For FSharp support see CommandLineParser.FSharp.  The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command line arguments and related tasks.
 
-licenseUrl:https://www.nuget.org/packages/CommandLineParser/2.8.0/License
+licenseUrl:https://www.nuget.org/packages/CommandLineParser/2.9.1/License
 
 license Type:MIT
+
+
+
+#########################
+
+Package:CompareNETObjects
+
+Version:4.77.0
+
+project URL:https://github.com/GregFinzer/Compare-Net-Objects
+
+Description:What you have been waiting for. Perform a deep compare of any two .NET objects using reflection. Shows the differences between the two objects.
+
+licenseUrl:https://www.nuget.org/packages/CompareNETObjects/4.77.0/License
+
+license Type:Microsoft Public License (Ms-PL)
 
 
 
@@ -273,7 +289,7 @@ license Type:MIT
 
 Package:DiffPlex
 
-Version:1.7.0
+Version:1.7.1
 
 project URL:https://github.com/mmanela/diffplex/
 
@@ -289,7 +305,7 @@ license Type:Apache-2.0
 
 Package:DotNetZip
 
-Version:1.15.0
+Version:1.16.0
 
 project URL:https://github.com/haf/DotNetZip.Semverd
 
@@ -305,13 +321,13 @@ license Type:BSD, Apache, zlib and MIT
 
 Package:FluentAssertions
 
-Version:6.2.0
+Version:6.7.0
 
 project URL:https://www.fluentassertions.com/
 
 Description:A very extensive set of extension methods that allow you to more naturally specify the expected outcome of a TDD or
 
-      BDD-style unit tests. Targets .NET Framework 4.7, .NET Core 2.1 and 3.0, as well as .NET Standard 2.0 and 2.1.
+      BDD-style unit tests. Targets .NET Framework 4.7, .NET Core 2.1 and 3.0, .NET 6, as well as .NET Standard 2.0 and 2.1.
 
       Supports the unit test frameworks MSTest2, NUnit3, XUnit2, MSpec, and NSpec3.
 
@@ -325,11 +341,11 @@ license Type:Apache-2.0
 
 Package:FSharp.Core
 
-Version:6.0.1
+Version:6.0.5
 
 project URL:https://github.com/dotnet/fsharp
 
-Description:FSharp.Core redistributables from F# Tools version 12.0.0 For F# 6.0.  Contains code from the F# Software Foundation.
+Description:FSharp.Core redistributables from F# Tools version 12.0.4 For F# 6.0.  Contains code from the F# Software Foundation.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -341,7 +357,7 @@ license Type:MIT
 
 Package:Gameloop.Vdf
 
-Version:0.6.1
+Version:0.6.2
 
 project URL:https://github.com/shravan2x/Gameloop.Vdf
 
@@ -387,6 +403,22 @@ license Type:Microsoft Public License (MS-PL)
 
 #########################
 
+Package:Magick.NET-Q8-x64
+
+Version:11.2.1
+
+project URL:https://github.com/dlemstra/Magick.NET
+
+Description:ImageMagick is a powerful image manipulation library that supports over 100 major file formats (not including sub-formats). With Magick.NET you can use ImageMagick without having to install ImageMagick on your server or desktop. Visit https://github.com/dlemstra/Magick.NET/tree/main/docs before installing to help you decide the best version.
+
+licenseUrl:https://licenses.nuget.org/Apache-2.0
+
+license Type:Apache-2.0
+
+
+
+#########################
+
 Package:Jot
 
 Version:2.1.11
@@ -396,6 +428,22 @@ project URL:https://github.com/anakic/Jot
 Description:Jot is a library for tracking application state. Typically this includes window sizes and locations, last entered data, application settings, and user preferences. In short: a better alternative to using settings files.
 
 licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Material.Icons.Avalonia
+
+Version:1.0.2
+
+project URL:https://github.com/AvaloniaUtils/Material.Icons.Avalonia/
+
+Description:Avalonia control for display material icons from Material.Icons
+
+licenseUrl:https://github.com/AvaloniaUtils/Material.Icons.Avalonia/blob/master/LICENSE
 
 license Type:MIT
 
@@ -437,9 +485,9 @@ license Type:MIT
 
 Package:Microsoft.Bcl.AsyncInterfaces
 
-Version:5.0.0
+Version:6.0.0
 
-project URL:https://github.com/dotnet/runtime
+project URL:https://dot.net/
 
 Description:Provides the IAsyncEnumerable<T> and IAsyncDisposable interfaces and helper types for .NET Standard 2.0. This package is not required starting with .NET Standard 2.1 and .NET Core 3.0.
 
@@ -453,10 +501,6 @@ System.Collections.Generic.IAsyncEnumerable
 
 System.Collections.Generic.IAsyncEnumerator
 
- 
-
-When using NuGet 3.x this package requires at least version 3.4.
-
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
@@ -467,13 +511,13 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:17.0.0
+Version:17.2.0
 
 project URL:https://github.com/microsoft/vstest/
 
 Description:The MSbuild targets and properties for building .NET test projects.
 
-licenseUrl:https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/17.0.0/License
+licenseUrl:https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/17.2.0/License
 
 license Type:MICROSOFT SOFTWARE LICENSE TERMS
 
@@ -483,13 +527,47 @@ license Type:MICROSOFT SOFTWARE LICENSE TERMS
 
 Package:Microsoft.VisualStudio.SlowCheetah
 
-Version:3.2.26
+Version:4.0.8
 
 project URL:https://github.com/Microsoft/slow-cheetah
 
 Description:Allows for configuration based XML and JSON transformations at build time.
 
 licenseUrl:https://raw.githubusercontent.com/Microsoft/slow-cheetah/master/LICENSE
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Microsoft.Win32.Registry
+
+Version:5.0.0
+
+project URL:https://github.com/dotnet/runtime
+
+Description:Provides support for accessing and modifying the Windows Registry.
+
+
+
+Commonly Used Types:
+
+Microsoft.Win32.RegistryKey
+
+Microsoft.Win32.Registry
+
+Microsoft.Win32.RegistryValueKind
+
+Microsoft.Win32.RegistryHive
+
+Microsoft.Win32.RegistryView
+
+ 
+
+When using NuGet 3.x this package requires at least version 3.4.
+
+licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
 
@@ -529,7 +607,7 @@ license Type:MIT
 
 Package:MimeTypes
 
-Version:2.2.1
+Version:2.4.0
 
 project URL:https://github.com/khellang/MimeTypes
 
@@ -545,7 +623,7 @@ license Type:Apache-2.0
 
 Package:Moq
 
-Version:4.16.1
+Version:4.18.1
 
 project URL:https://github.com/moq/moq4
 
@@ -553,9 +631,9 @@ Description:Moq is the most popular and friendly mocking framework for .NET.
 
 
 
-Built from https://github.com/moq/moq4/tree/fc484fb85
+Built from https://github.com/moq/moq4/tree/ecd540409
 
-licenseUrl:https://raw.githubusercontent.com/moq/moq4/master/License.txt
+licenseUrl:https://raw.githubusercontent.com/moq/moq4/main/License.txt
 
 license Type:BSD 3-Clause License
 
@@ -581,13 +659,13 @@ license Type:MIT
 
 Package:NetSparkleUpdater.SparkleUpdater
 
-Version:2.0.8
+Version:2.1.1
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
 Description:NetSparkleUpdater/NetSparkle is a C# .NET software update framework that allows you to easily download installer files and update your C# .NET Framework or .NET Core software. Built-in UIs are available for WinForms, WPF, and Avalonia; if you want a built-in UI, please reference a NetSparkleUpdater.UI package. You provide, somewhere on the internet, an XML appcast with software version information along with release notes in Markdown or HTML format. The NetSparkle framework then checks for an update in the background, displays the release notes to the user, and lets users download or skip the software update. The framework can also perform silent downloads so that you can present all of the UI yourself or set up your own silent software update system, as allowed by your software architecture. It was inspired by the Sparkle (https://sparkle-project.org/) project for Cocoa developers and the WinSparkle (https://winsparkle.org/) project (a Win32 port).
 
-licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.0.8/License
+licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.1.1/License
 
 license Type:MIT
 
@@ -629,7 +707,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:4.7.12
+Version:5.0.1
 
 project URL:https://nlog-project.org/
 
@@ -643,23 +721,15 @@ Supported platforms:
 
 
 
-- .NET 5
+- .NET 5 and 6
 
 - .NET Core 1, 2 and 3
 
-- .NET Standard 1.3+ and 2.0+;
+- .NET Standard 1.3+ and 2.0+
 
-- .NET Framework 3.5, 4, 4.5, 4.6, 4.7 & 4.8
+- .NET Framework 3.5 - 4.8
 
-- .NET Framework 4 client profile
-
-- Xamarin Android, Xamarin iOs
-
-- UWP
-
-- Windows Phone 8
-
-- Silverlight 4 and 5
+- Xamarin Android + iOS (.NET Standard)
 
 - Mono 4
 
@@ -667,9 +737,9 @@ Supported platforms:
 
 For ASP.NET Core, check: https://www.nuget.org/packages/NLog.Web.AspNetCore
 
-licenseUrl:https://github.com/NLog/NLog/blob/master/LICENSE.txt
+licenseUrl:https://licenses.nuget.org/BSD-3-Clause
 
-license Type:BSD 3-Clause "New" or "Revised" License
+license Type:BSD-3-Clause
 
 
 
@@ -677,7 +747,7 @@ license Type:BSD 3-Clause "New" or "Revised" License
 
 Package:Pfim
 
-Version:0.10.1
+Version:0.10.3
 
 project URL:https://nickbabcock.github.io/Pfim/
 
@@ -709,7 +779,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:16.3.9
+Version:18.2.9
 
 project URL:https://reactiveui.net/
 
@@ -725,13 +795,13 @@ license Type:MIT
 
 Package:RepoDb
 
-Version:1.12.9
+Version:1.12.10
 
 project URL:https://repodb.net/
 
 Description:A hybrid ORM library for .NET.
 
-licenseUrl:https://www.nuget.org/packages/RepoDb/1.12.9/License
+licenseUrl:https://www.nuget.org/packages/RepoDb/1.12.10/License
 
 license Type:Apache License 2.0
 
@@ -757,7 +827,7 @@ license Type:Apache License 2.0
 
 Package:SharpCompress
 
-Version:0.30.0
+Version:0.32.1
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
@@ -773,7 +843,7 @@ license Type:MIT
 
 Package:SimpleInjector
 
-Version:5.3.2
+Version:5.3.3
 
 project URL:https://simpleinjector.org/
 
@@ -837,7 +907,7 @@ license Type:Apache-2.0
 
 Package:SlimMessageBus.Host.Memory
 
-Version:1.14.1
+Version:1.19.0
 
 project URL:https://github.com/zarusz/SlimMessageBus
 
@@ -851,13 +921,21 @@ license Type:Apache-2.0
 
 #########################
 
-Package:SmartFormat.NET
+Package:SmartFormat
 
-Version:2.7.1
+Version:3.1.0
 
 project URL:https://github.com/axuno/SmartFormat
 
-Description:A string composition library written in C# that can format data into a string with a minimal, intuitive syntax. It uses extensions to provide named placeholders, pluralization, gender conjugation, and time and list formatting.
+Description:This package contains the core SmartFormat assemblies with core extensions built-in.
+
+
+
+SmartFormat is a lightweight text templating library written in C#.
+
+It can format various data sources into a string with a minimal, intuitive syntax similar to string.Format.
+
+It uses extensions to provide named placeholders, localization, pluralization, gender conjugation, and list and time formatting.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -869,7 +947,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:13.1.30
+Version:14.3.4
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -885,11 +963,27 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:13.1.30
+Version:14.3.4
 
 project URL:https://github.com/reactiveui/splat/
 
 Description:A library to make things cross-platform that should be.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
+Package:Steamworks.NET
+
+Version:20.1.0
+
+project URL:https://github.com/rlabrecque/Steamworks.NET
+
+Description:Steamworks.NET
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -917,7 +1011,7 @@ license Type:MIT
 
 Package:Syroot.Windows.IO.KnownFolders
 
-Version:1.2.3
+Version:1.3.0
 
 project URL:https://gitlab.com/Syroot/KnownFolders
 
@@ -985,11 +1079,11 @@ license Type:Apache-2
 
 Package:xunit.runner.visualstudio
 
-Version:2.4.3
+Version:2.4.5
 
 project URL:https://github.com/xunit/visualstudio.xunit
 
-Description:Visual Studio 2017 15.9+ Test Explorer runner for the xUnit.net framework. Capable of running xUnit.net v1.9.2 and v2.0+ tests. Supports .NET 2.0 or later, .NET Core 2.1 or later, and Universal Windows 10.0.16299 or later.
+Description:Visual Studio 2019 16.8+ Test Explorer runner for the xUnit.net framework. Capable of running xUnit.net v1.9.2 and v2.0+ tests. Supports .NET 4.7.2 or later, .NET Core 3.1 or later, and Universal Windows 10.0.16299 or later.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
