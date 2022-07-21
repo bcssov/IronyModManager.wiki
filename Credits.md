@@ -14,7 +14,6 @@
 Irony Mod Manager wouldn't be possible without these components.
 
 
-
 #########################
 
 Package:Noto Sans Font
@@ -355,6 +354,22 @@ license Type:MIT
 
 #########################
 
+Package:GameFinder.StoreHandlers.GOG
+
+Version:1.8.0
+
+project URL:https://github.com/erri120/GameFinder
+
+Description:.NET library for finding games on Windows.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
 Package:Gameloop.Vdf
 
 Version:0.6.2
@@ -405,7 +420,7 @@ license Type:Microsoft Public License (MS-PL)
 
 Package:Magick.NET-Q8-x64
 
-Version:11.2.1
+Version:11.3.0
 
 project URL:https://github.com/dlemstra/Magick.NET
 
@@ -437,7 +452,7 @@ license Type:MIT
 
 Package:Material.Icons.Avalonia
 
-Version:1.0.2
+Version:1.1.10
 
 project URL:https://github.com/AvaloniaUtils/Material.Icons.Avalonia/
 
@@ -575,36 +590,6 @@ license Type:MIT
 
 #########################
 
-Package:MimeMapping
-
-Version:1.0.1.37
-
-project URL:https://github.com/zone117x/MimeMapping
-
-Description:Constants for (almost) all MIME types and method to determine MIME type from a file name. Contains just over 1000 mime types.
-
-
-
-Generated from the Apache server mime.types file and the H5PB nginx mime.types file. Works similar to .NET's System.Web.MimeMapping.GetMimeMapping.
-
-
-
-See:
-
-http://svn.apache.org/repos/asf/httpd/httpd/trunk/docs/conf/mime.types
-
-https://github.com/h5bp/server-configs-nginx/blob/master/mime.types
-
-https://msdn.microsoft.com/en-us/library/system.web.mimemapping.getmimemapping(v=vs.110).aspx
-
-licenseUrl:https://github.com/zone117x/MimeMapping/blob/master/LICENSE.md
-
-license Type:MIT
-
-
-
-#########################
-
 Package:MimeTypes
 
 Version:2.4.0
@@ -643,7 +628,7 @@ license Type:BSD 3-Clause License
 
 Package:Nerdbank.GitVersioning
 
-Version:3.3.37
+Version:3.5.108
 
 project URL:https://github.com/dotnet/Nerdbank.GitVersioning
 
@@ -659,7 +644,7 @@ license Type:MIT
 
 Package:NetSparkleUpdater.SparkleUpdater
 
-Version:2.1.1
+Version:2.1.2
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
@@ -761,6 +746,22 @@ license Type:MIT
 
 #########################
 
+Package:PommaLabs.MimeTypes
+
+Version:2.7.0+c6194cd
+
+project URL:https://gitlab.com/pommalabs/mime-types
+
+Description:Provides a library and registry for information about MIME content type definitions.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
 Package:Portable.BouncyCastle
 
 Version:1.9.0
@@ -779,7 +780,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:18.2.9
+Version:18.3.1
 
 project URL:https://reactiveui.net/
 
@@ -907,7 +908,7 @@ license Type:Apache-2.0
 
 Package:SlimMessageBus.Host.Memory
 
-Version:1.19.0
+Version:1.19.1
 
 project URL:https://github.com/zarusz/SlimMessageBus
 
@@ -947,7 +948,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:14.3.4
+Version:14.4.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -963,7 +964,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:14.3.4
+Version:14.4.1
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -1003,7 +1004,7 @@ Description:Strong Namer will automatically add strong names to referenced assem
 
 licenseUrl:
 
-license Type:MIT
+license Type:
 
 
 
@@ -1035,7 +1036,7 @@ Description:Data.HashFunction implementation of MetroHash (https://github.com/ja
 
 licenseUrl:https://raw.githubusercontent.com/brandondahler/Data.HashFunction/master/LICENSE
 
-license Type:Apache-2
+license Type:
 
 
 
@@ -1052,6 +1053,60 @@ Description:Reactive Extensions (Rx) for .NET
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
+
+
+#########################
+
+Package:UTF.Unknown
+
+Version:2.5.1
+
+project URL:https://github.com/CharsetDetector/UTF-unknown
+
+Description:Detect character set for files, streams and other bytes.
+
+
+
+      This package is based on Ude and since version 2 also on uchardet, which are ports of the Mozilla Universal Charset Detector.
+
+
+
+Features:
+
+- Easy to use API
+
+- Supports frameworks:
+
+  - .NET Standard 1.0
+
+  - .NET Standard 1.3 and 2.0
+
+  - .NET Core 3.0 (because `System.Text.Encoding.CodePages` in shared framework)
+
+  - .NET Framework 4.0
+
+- Strong named
+
+- XML documentation included
+
+
+
+ Compared to Ude:
+
+ 
+
+ - Refactor of API, namespaces and deadcode removal
+
+ - Added some docs
+
+ - Improve error handling
+
+ - Improved unit tests
+
+licenseUrl:https://github.com/CharsetDetector/UTF-unknown/blob/master/license/MPL-1.1.txt
+
+license Type:Mozilla Public License
 
 
 
