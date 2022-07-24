@@ -44,3 +44,14 @@ There are 3 options:
 1. Merge -> Compress
 2. Merge -> Basic
 3. Duplicate collection -> Export -> Whole Collection -> Import collection (Now all your mods are local in the exact same state -- zipped or unzipped just all are local)
+
+* _I'm on Mac and when I merge or export the whole collection I run out of RAM. What can I do?_
+
+OSX has a very low ulimit (256 by default) which means Irony cannot have many file handles open. It keeps files in memory instead while creating zips. There is now an appSettings option which you can use to toggle Irony to behave just as in Linux or Windows. There is a catch you must increase the ulimit before running Irony. To get started:
+1. We need to turn this option on, go to where you have Irony and copy `appSettings.json` and rename it to `appSettings.override.json`
+2. Open `appSettings.override.json` with a text editor and set `"UseFileStreams": false` to `"UseFileStreams": true` under `OSXOptions`
+3. Open terminal and navigate to where you have Irony unpacked
+4. Type `ulimit -n 200000`
+5. Launch Irony by typing `./IronyModManager`
+
+From this moment on to run Irony you'll need to repeat steps 4 and 5 before running Irony. While there are many ways to change ulimit this option is valid only for the current terminal session. The current terminal session means these changes are valid only while you have this specific terminal window open. Any other terminal window will not have these changes. To make changes permanent please use Google.
