@@ -10,6 +10,8 @@ Hotkeys react to hovered mod.
 | `CTRL`+`DOWN` | Move down mod |
 | `CTRL`+`SHIFT`+`Down Arrow` | Move mod to top |
 | `CTRL`+`SHIFT`+`Bottom Arrow` (`⤓`) | Move mod to bottom |
+| `CTRL`+`Z` | Undo |
+| `CTRL`+`Y` | Redo |
 
 ### Conflict Solver
 
