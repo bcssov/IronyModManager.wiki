@@ -7,19 +7,25 @@ By entering a query term in the Filter Mods text box you can filter mods by name
 1. search term (supports OR operator syntax)
 2. Use && to split various filters
 3. Use || as an or operator
-4. achievements:[yes|true] to include [no|false] to exclude
-5. selected:[yes|true] to include [no|false] to exclude
-6. source:[steam|paradox|local] (supports OR operator syntax)
-7. version:[version syntax] (supports OR operator syntax)
+4. Use -- as a negation operator. All fieldssupport negation operator.
+5. achievements:[yes|true] to include [no|false] to exclude
+6. selected:[yes|true] to include [no|false] to exclude
+7. source:[steam|paradox|local] (supports OR operator syntax)
+8. version:[version syntax] (supports OR operator syntax)
 
 Example:
 ```
 my mod && achievements:yes && source:steam && selected:no && version:2.0
 ```
 
-Or operator example
+Or operator example:
 ```
 my mod || another mod && source:steam||paradox
+```
+
+Negate operator example:
+```
+--my mod && source:--local
 ```
 
 In order to reset the textbox either hit the X button next to the textbox or simply delete all text.
