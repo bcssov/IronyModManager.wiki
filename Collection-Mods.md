@@ -135,11 +135,11 @@ NOTE:
 ### Conflict Solver
 Clicking this button will initiate conflict solver. If this is your first time you will be prompted with a small dialog to select a mode (Default, Advanced or Analyze Only):
 #### Default 
-This is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag
+This is the mode that was used in 1.0 version and in this mode Irony will respect the descriptor.mod dependencies tag and ignore mods that superseded mods via this tag. Default without localization will behave the same it will only skip localization folders.
 #### Advanced 
-In this mode Irony will not respect the dependencies tag and instead it will treat these as conflicts
+In this mode Irony will not respect the dependencies tag and instead it will treat these as conflicts. Advanced without localization will behave the same it will only skip localization folders.
 #### Analyze Only 
-This mode will just analyze conflicts and show them, it will not perform any fixes or patching. This mode in is read-only
+This mode will just analyze conflicts and show them, it will not perform any fixes or patching. This mode in is read-only. Analyze without localization will behave the same it will only skip localization folders.
 
 NOTE: 
 * Once a mod is set for the collection there is no supported way of switching to another version 
