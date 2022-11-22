@@ -56,6 +56,6 @@ OSX has a very low ulimit (256 by default) which means Irony cannot have many fi
 
 From this moment on to run Irony you'll need to repeat steps 4 and 5 before running Irony. While there are many ways to change ulimit this option is valid only for the current terminal session. The current terminal session means these changes are valid only while you have this specific terminal window open. Any other terminal window will not have these changes. To make changes permanent please use Google.
 
-* Does Irony support Wayland (Linux)?
+* _Does Irony support Wayland (Linux)?_
 
 Nope. Install XWayland if not already.
