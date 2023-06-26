@@ -74,7 +74,7 @@ license Type:MIT
 
 Package:AutoMapper
 
-Version:12.0.0
+Version:12.0.1
 
 project URL:https://automapper.org/
 
@@ -90,7 +90,7 @@ license Type:MIT
 
 Package:Avalonia
 
-Version:0.10.10
+Version:0.10.21
 
 project URL:https://avaloniaui.net/
 
@@ -106,7 +106,7 @@ license Type:MIT
 
 Package:Avalonia.AvaloniaEdit
 
-Version:0.10.10
+Version:0.10.21
 
 project URL:https://github.com/AvaloniaUI/AvaloniaEdit
 
@@ -122,7 +122,7 @@ license Type:MIT
 
 Package:Avalonia.Desktop
 
-Version:0.10.10
+Version:0.10.21
 
 project URL:https://avaloniaui.net/
 
@@ -138,7 +138,7 @@ license Type:MIT
 
 Package:Avalonia.Diagnostics
 
-Version:0.10.10
+Version:0.10.21
 
 project URL:https://avaloniaui.net/
 
@@ -154,7 +154,7 @@ license Type:MIT
 
 Package:Avalonia.ReactiveUI
 
-Version:0.10.10
+Version:0.10.21
 
 project URL:https://avaloniaui.net/
 
@@ -170,11 +170,11 @@ license Type:MIT
 
 Package: Avalonia.HtmlRenderer
 
-Version:0.10.10
+Version:0.10.21
 
 project URL:https://avaloniaui.net/
 
-Description:Avalonia front-end for the HtmlRenderer project. Binaries were taken from NetSparkleUpdater project.
+Description:Avalonia front-end for the HtmlRenderer project.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -222,7 +222,7 @@ license Type:MIT OR Unlicense
 
 Package:Castle.Core
 
-Version:5.1.0
+Version:5.1.1
 
 project URL:http://www.castleproject.org/
 
@@ -238,7 +238,7 @@ license Type:Apache-2.0
 
 Package:CodexMicroORM.Core
 
-Version:1.0.2
+Version:1.1.0
 
 project URL:https://github.com/codexguy/CodexMicroORM
 
@@ -270,7 +270,7 @@ license Type:MIT
 
 Package:CompareNETObjects
 
-Version:4.78.0
+Version:4.79.0
 
 project URL:https://github.com/GregFinzer/Compare-Net-Objects
 
@@ -334,7 +334,7 @@ license Type:BSD, Apache, zlib and MIT
 
 Package:FluentAssertions
 
-Version:6.8.0
+Version:6.11.0
 
 project URL:https://www.fluentassertions.com/
 
@@ -342,9 +342,9 @@ Description:A very extensive set of extension methods that allow you to more nat
 
       BDD-style unit tests. Targets .NET Framework 4.7, .NET Core 2.1 and 3.0, .NET 6, as well as .NET Standard 2.0 and 2.1.
 
-      Supports the unit test frameworks MSTest2, NUnit3, XUnit2, MSpec, and NSpec3. 
+      Supports the unit test frameworks MSTest2, NUnit3, XUnit2, MSpec, and NSpec3.
 
-      
+
 
       Supported by InfoSupport B.V.
 
@@ -358,7 +358,7 @@ license Type:Apache-2.0
 
 Package:FSharp.Core
 
-Version:7.0.0
+Version:7.0.300
 
 project URL:https://github.com/dotnet/fsharp
 
@@ -367,18 +367,6 @@ Description:FSharp.Core redistributables from F# Tools version 12.4.0 For F# 7.0
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
-
-
-#########################
-
-Package:GameFinder.StoreHandlers.GOG
-
-Version:2.2.2
-
-project URL:https://github.com/erri120/GameFinder
-
-Description:Library for finding games installed with GOG Galaxy.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -436,9 +424,25 @@ license Type:Microsoft Public License (MS-PL)
 
 #########################
 
+Package:Jering.KeyValueStore
+
+Version:1.1.0
+
+project URL:https://github.com/JeringTech/KeyValueStore
+
+Description:Jering.KeyValueStore enables you to store key-value data across memory and disk. This library is a Microsoft.Faster wrapper.
+
+licenseUrl:https://github.com/JeringTech/KeyValueStore/blob/master/License.md
+
+license Type:Apache-2.0
+
+
+
+#########################
+
 Package:Magick.NET-Q8-x64
 
-Version:12.2.1
+Version:13.1.3
 
 project URL:https://github.com/dlemstra/Magick.NET
 
@@ -454,7 +458,7 @@ license Type:Apache-2.0
 
 Package:Jot
 
-Version:2.1.11
+Version:2.1.16
 
 project URL:https://github.com/anakic/Jot
 
@@ -544,7 +548,7 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:17.4.0
+Version:17.6.2
 
 project URL:https://github.com/microsoft/vstest/
 
@@ -560,7 +564,7 @@ license Type:MICROSOFT SOFTWARE LICENSE TERMS
 
 Package:Microsoft.VisualStudio.SlowCheetah
 
-Version:4.0.8
+Version:4.0.50
 
 project URL:https://github.com/Microsoft/slow-cheetah
 
@@ -610,7 +614,7 @@ license Type:MIT
 
 Package:MimeTypes
 
-Version:2.4.0
+Version:2.4.1
 
 project URL:https://github.com/khellang/MimeTypes
 
@@ -626,7 +630,7 @@ license Type:Apache-2.0
 
 Package:Moq
 
-Version:4.18.2
+Version:4.18.4
 
 project URL:https://github.com/moq/moq4
 
@@ -634,7 +638,7 @@ Description:Moq is the most popular and friendly mocking framework for .NET.
 
 
 
-Built from https://github.com/moq/moq4/tree/c60833da6
+Built from https://github.com/moq/moq4/tree/042a2ebbe
 
 licenseUrl:https://raw.githubusercontent.com/moq/moq4/main/License.txt
 
@@ -646,7 +650,7 @@ license Type:BSD 3-Clause License
 
 Package:Nerdbank.GitVersioning
 
-Version:3.5.119
+Version:3.6.133
 
 project URL:https://github.com/dotnet/Nerdbank.GitVersioning
 
@@ -662,13 +666,13 @@ license Type:MIT
 
 Package:NetSparkleUpdater.SparkleUpdater
 
-Version:2.2.1
+Version:2.2.3
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
 Description:NetSparkleUpdater/NetSparkle is a C# .NET software update framework that allows you to easily download installer files and update your C# .NET Framework or .NET Core software. Built-in UIs are available for WinForms, WPF, and Avalonia; if you want a built-in UI, please reference a NetSparkleUpdater.UI package. You provide, somewhere on the internet, an XML appcast with software version information along with release notes in Markdown or HTML format. The NetSparkle framework then checks for an update in the background, displays the release notes to the user, and lets users download or skip the software update. The framework can also perform silent downloads so that you can present all of the UI yourself or set up your own silent software update system, as allowed by your software architecture. It was inspired by the Sparkle (https://sparkle-project.org/) project for Cocoa developers and the WinSparkle (https://winsparkle.org/) project (a Win32 port).
 
-licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.1.2/License
+licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.2.3/License
 
 license Type:MIT
 
@@ -710,7 +714,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:5.0.5
+Version:5.2.0
 
 project URL:https://nlog-project.org/
 
@@ -724,7 +728,7 @@ Supported platforms:
 
 
 
-- .NET 5 and 6
+- .NET 5, 6 and 7
 
 - .NET Core 1, 2 and 3
 
@@ -750,7 +754,7 @@ license Type:BSD-3-Clause
 
 Package:Pfim
 
-Version:0.11.1
+Version:0.11.2
 
 project URL:https://nickbabcock.github.io/Pfim/
 
@@ -766,7 +770,7 @@ license Type:MIT
 
 Package:PommaLabs.MimeTypes
 
-Version:2.7.2+92dcc3e
+Version:2.8.3+5c6b155
 
 project URL:https://gitlab.com/pommalabs/mime-types
 
@@ -798,7 +802,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:18.4.1
+Version:19.2.1
 
 project URL:https://reactiveui.net/
 
@@ -814,7 +818,7 @@ license Type:MIT
 
 Package:RepoDb
 
-Version:1.13.0
+Version:1.13.1
 
 project URL:https://repodb.net/
 
@@ -830,13 +834,13 @@ license Type:Apache License 2.0
 
 Package:RepoDb.Sqlite.Microsoft
 
-Version:1.13.0
+Version:1.13.1
 
 project URL:https://repodb.net/tutorial/get-started-sqlite
 
 Description:A hybrid .NET ORM library for SQLite (using Microsoft.Data.Sqlite).
 
-licenseUrl:https://www.nuget.org/packages/RepoDb.Sqlite.Microsoft/1.13.0/License
+licenseUrl:https://www.nuget.org/packages/RepoDb.Sqlite.Microsoft/1.13.1/License
 
 license Type:Apache License 2.0
 
@@ -862,13 +866,13 @@ license Type:MIT
 
 Package:SharpCompress
 
-Version:0.32.2
+Version:0.33.0
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
-Description:SharpCompress is a compression library for NET Standard 2.0/2.1/NET 5.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
+Description:SharpCompress is a compression library for NET Standard 2.0/2.1/NET 6.0/NET 7.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/untar lzip/unlzip, bzip2/unbzip2 and gzip/ungzip with forward-only reading and file random access APIs. Write support for zip/tar/bzip2/gzip is implemented.
 
-licenseUrl:https://www.nuget.org/packages/SharpCompress/0.32.2/License
+licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
 
@@ -942,7 +946,7 @@ license Type:Apache-2.0
 
 Package:SlimMessageBus.Host.Memory
 
-Version:1.22.1
+Version:2.1.8
 
 project URL:https://github.com/zarusz/SlimMessageBus
 
@@ -958,7 +962,7 @@ license Type:Apache-2.0
 
 Package:SmartFormat
 
-Version:3.2.0
+Version:3.2.1
 
 project URL:https://github.com/axuno/SmartFormat
 
@@ -982,7 +986,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:14.5.1
+Version:14.6.37
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -998,7 +1002,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:14.5.1
+Version:14.6.37
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -1060,15 +1064,47 @@ license Type:
 
 #########################
 
+Package:System.Linq.Async
+
+Version:6.0.1
+
+project URL:https://github.com/dotnet/reactive
+
+Description:Provides support for Language-Integrated Query (LINQ) over IAsyncEnumerable<T> sequences.
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
 Package:System.Reactive
 
-Version:5.0.0
+Version:6.0.0
 
 project URL:https://github.com/dotnet/reactive
 
 Description:Reactive Extensions (Rx) for .NET
 
 licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
+
+
+
+#########################
+
+Package:TrieNet2
+
+Version:2.0.2
+
+project URL:https://github.com/OliBomby/trienet
+
+Description:.NET Implementations of Trie Data Structures for Substring Search, Auto-completion and Intelli-sense. Includes: patricia trie, suffix trie and a trie implementation using Ukkonen's algorithm. This is a modern .NET update for the old TrieNet package.
+
+licenseUrl:https://www.nuget.org/packages/TrieNet2/2.0.2/License
 
 license Type:MIT
 
@@ -1177,4 +1213,7 @@ Description:Visual Studio 2019 16.8+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
+
+
+
 
