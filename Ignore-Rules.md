@@ -16,6 +16,8 @@ common/defines
 # And Irony will include this subfolder regardless of the main rule telling Irony to ignore anything
 # Mods can also be excluded by name
 modName:Name of the mod you'd like to exclude
+# As of 1.25 you mod filter behavior changed, excluded mods are excluded always provided they match the count setting. IE. Irony if it finds a conflict which has 2 definitions from 2 different mods will not show a specified conflict if the count setting was set to 3. The new syntax:
+modname:Name of the mod you'd like to exclude--count:3
 # However there is also a more user friendly Mod Filter which you can use and just toggle on\off mods.
 # With 1.6 Irony also supports wildcards as well, for example
 localisation\*l_german.yml
