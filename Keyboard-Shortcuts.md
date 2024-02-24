@@ -17,10 +17,10 @@ Hotkeys react to hovered mod.
 
 | Hotkey | What the Hotkey Does |
 | ----------------------------- | ------------- |
-| `CTRL`+`UP `| Find next conflict |
-| `CTRL`+`DOWN` | Find prev conflict |
-| `CTRL`+`LEFT` | Find next conflict (skips imaginary lines) |
-| `CTRL`+`Right` | Find prev conflict (skips imaginary lines) |
+| `CTRL`+`UP `| Find prev conflict |
+| `CTRL`+`DOWN` | Find next conflict |
+| `CTRL`+`LEFT` | Find prev conflict (skips imaginary lines) |
+| `CTRL`+`Right` | Find next conflict (skips imaginary lines) |
 | `CTRL`+`SHIFT`+`UP` | Scroll down the merge viewer |
 | `CTRL`+`SHIFT`+`DOWN` | Scroll up the merge viewer |
 | `SHIFT`+`UP` | Select next conflict |
