@@ -23,7 +23,7 @@ This is the virtual definition which Irony has taken as the default one and copi
 These indicate the reason why the definition was chosen. For more information about this terminology please visit the [Stellaris Modding Wiki](https://stellaris.paradoxwikis.com/Modding). If you are an experienced Stellaris modder and find that an item has been flagged as a false positive please report this on the [issue tracker](https://github.com/bcssov/IronyModManager/issues). Irony only uses publicly available information from the modding wiki to make such assumptions and information can be erroneous at times.
 
 ### Merge Viewer Actions (Non Virtual Definition)
-The code is readonly and cannot be directly edited, this was done in order to make the tool friendly for inexperienced users. The merge process offers the following actions:
+The code is readonly (if you use old viewer) and cannot be directly edited. The merge process offers the following actions:
 * Next\Prev conflict
 
 Finds next\prev conflict.
@@ -54,6 +54,9 @@ The merge process offers the following actions:
 * External Merge
 
 If you configured an external editor on the options screen this context menu action will be visible. By clicking it Irony will launch the external diff viewer and wait for you to finish editing before taking back the changes made in the external editor. Be sure to save the changes via the external editor before toggling confirm button to signal Irony to take back the changes.
+
+* Toggle Diff Compare Mode
+Toggles between 2 new different modes (new and old). New is more advanced winmerge like experience while the old is the legacy editor available since the earliest Irony version.
 
 * Next\Prev conflict
 
