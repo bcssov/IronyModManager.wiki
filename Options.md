@@ -73,6 +73,7 @@ NOTE: You can share your external editor args with others [here](https://github.
 #### Conflict Solver Options
 
 * Allowed languages
+
 These toggles allow you to prevent Irony from parsing certain languages that you don't support. If you only play the game using English localization you don't want Irony parsing German localization files for example. These options are global.
 
 #### Update Options
