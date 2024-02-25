@@ -57,7 +57,7 @@ Irony will delete and recreate all descriptors before launching the game
 
 If disabled Irony will not shut itself down after you launch the game using Irony.
 
-### External Editor Options
+#### External Editor Options
 This option is used in Conflict Solver which allows you to specify an external diff compare editor which you can launch using the context menu on the Irony virtual definition.
 
 * Editor Executable
