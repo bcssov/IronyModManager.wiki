@@ -76,6 +76,19 @@ NOTE: You can share your external editor args with others [here](https://github.
 
 These toggles allow you to prevent Irony from parsing certain languages that you don't support. If you only play the game using English localization you don't want Irony parsing German localization files for example. These options are global.
 
+* New Diff Viewer Colors
+
+Allows customization of new diff viewer colors.
+
+#### Mod Merge Options
+* Mod Template
+
+Allows customization of the naming format when compress merge is performed. Must contain {Name} and {Merged} formatting tags.
+
+* Collection Template
+
+Allows customization of the naming format when merged collection name is generated. Must contain {Name} and {Merged} formatting tags.
+
 #### Update Options
 
 * Check for updates at startup
