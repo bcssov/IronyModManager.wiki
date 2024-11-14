@@ -75,7 +75,7 @@ license Type:MIT
 
 Package:AutoMapper
 
-Version:12.0.1
+Version:13.0.1
 
 project URL:https://automapper.org/
 
@@ -271,13 +271,13 @@ license Type:MIT
 
 Package:CompareNETObjects
 
-Version:4.79.0
+Version:4.83.0
 
 project URL:https://github.com/GregFinzer/Compare-Net-Objects
 
 Description:What you have been waiting for. Perform a deep compare of any two .NET objects using reflection. Shows the differences between the two objects.
 
-licenseUrl:https://www.nuget.org/packages/CompareNETObjects/4.77.0/License
+licenseUrl:https://www.nuget.org/packages/CompareNETObjects/4.83.0/License
 
 license Type:Microsoft Public License (Ms-PL)
 
@@ -303,7 +303,7 @@ license Type:MIT
 
 Package:DiffPlex
 
-Version:1.7.1
+Version:1.7.2
 
 project URL:https://github.com/mmanela/diffplex/
 
@@ -317,15 +317,15 @@ license Type:Apache-2.0
 
 #########################
 
-Package:DotNetZip
+Package:ProDotNetZip
 
-Version:1.16.0
+Version:1.18.0
 
-project URL:https://github.com/haf/DotNetZip.Semverd
+project URL:https://github.com/mihula/ProDotNetZip
 
-Description:A fork of the DotNetZip project without signing with a solution that compiles cleanly. This project aims to follow semver to avoid versioning conflicts. DotNetZip is a FAST, FREE class library and toolset for manipulating zip files. Use VB, C# or any .NET language to easily create, extract, or update zip files.
+Description:A fork of the DotNetZip project without signing with a solution that compiles cleanly. This project aims to use only up-to-date references. DotNetZip is a FAST, FREE class library and toolset for manipulating zip files. Use VB, C# or any .NET language to easily create, extract, or update zip files.
 
-licenseUrl:https://raw.githubusercontent.com/haf/DotNetZip.Semverd/master/LICENSE
+licenseUrl:https://www.nuget.org/packages/ProDotNetZip/1.18.0/License
 
 license Type:BSD, Apache, zlib and MIT
 
@@ -335,7 +335,7 @@ license Type:BSD, Apache, zlib and MIT
 
 Package:FluentAssertions
 
-Version:6.11.0
+Version:6.12.0
 
 project URL:https://www.fluentassertions.com/
 
@@ -359,15 +359,11 @@ license Type:Apache-2.0
 
 Package:FSharp.Core
 
-Version:7.0.300
+Version:8.0.200
 
 project URL:https://github.com/dotnet/fsharp
 
-Description:FSharp.Core redistributables from F# Tools version 12.4.0 For F# 7.0.  Contains code from the F# Software Foundation.
-
-licenseUrl:https://licenses.nuget.org/MIT
-
-license Type:MIT
+Description:FSharp.Core redistributables from F# Tools version 12.8.200 For F# 8.0.  Contains code from the F# Software Foundation.
 
 licenseUrl:https://licenses.nuget.org/MIT
 
@@ -443,7 +439,7 @@ license Type:Apache-2.0
 
 Package:Magick.NET-Q8-x64
 
-Version:13.1.3
+Version:13.6.0
 
 project URL:https://github.com/dlemstra/Magick.NET
 
@@ -523,7 +519,7 @@ license Type:MIT
 
 Package:Microsoft.Bcl.AsyncInterfaces
 
-Version:7.0.0
+Version:8.0.0
 
 project URL:https://dot.net/
 
@@ -549,9 +545,9 @@ license Type:MIT
 
 Package:Microsoft.NET.Test.Sdk
 
-Version:17.6.2
+Version:17.9.0
 
-project URL:https://github.com/microsoft/vstest/
+project URL:https://github.com/microsoft/vstest
 
 Description:The MSbuild targets and properties for building .NET test projects.
 
@@ -631,19 +627,31 @@ license Type:Apache-2.0
 
 Package:Moq
 
-Version:4.18.4
+Version:4.20.70
 
-project URL:https://github.com/moq/moq4
+project URL:https://github.com/moq/moq
 
 Description:Moq is the most popular and friendly mocking framework for .NET.
 
+licenseUrl:https://licenses.nuget.org/BSD-3-Clause
+
+license Type:BSD-3-Clause
 
 
-Built from https://github.com/moq/moq4/tree/042a2ebbe
 
-licenseUrl:https://raw.githubusercontent.com/moq/moq4/main/License.txt
+#########################
 
-license Type:BSD 3-Clause License
+Package:NaturalSort.Extension
+
+Version:4.2.0+build.231
+
+project URL:https://github.com/tompazourek/NaturalSort.Extension
+
+Description:Extension method for StringComparison that adds support for natural sorting  (e.g. "abc1", "abc2", "abc10" instead of "abc1", "abc10", "abc2").
+
+licenseUrl:https://licenses.nuget.org/MIT
+
+license Type:MIT
 
 
 
@@ -667,13 +675,13 @@ license Type:MIT
 
 Package:NetSparkleUpdater.SparkleUpdater
 
-Version:2.2.3
+Version:2.3.0
 
 project URL:https://github.com/NetSparkleUpdater/NetSparkle
 
 Description:NetSparkleUpdater/NetSparkle is a C# .NET software update framework that allows you to easily download installer files and update your C# .NET Framework or .NET Core software. Built-in UIs are available for WinForms, WPF, and Avalonia; if you want a built-in UI, please reference a NetSparkleUpdater.UI package. You provide, somewhere on the internet, an XML appcast with software version information along with release notes in Markdown or HTML format. The NetSparkle framework then checks for an update in the background, displays the release notes to the user, and lets users download or skip the software update. The framework can also perform silent downloads so that you can present all of the UI yourself or set up your own silent software update system, as allowed by your software architecture. It was inspired by the Sparkle (https://sparkle-project.org/) project for Cocoa developers and the WinSparkle (https://winsparkle.org/) project (a Win32 port).
 
-licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.2.3/License
+licenseUrl:https://www.nuget.org/packages/NetSparkleUpdater.SparkleUpdater/2.3.0/License
 
 license Type:MIT
 
@@ -715,7 +723,7 @@ license Type:MIT
 
 Package:NLog
 
-Version:5.2.0
+Version:5.2.8
 
 project URL:https://nlog-project.org/
 
@@ -729,7 +737,7 @@ Supported platforms:
 
 
 
-- .NET 5, 6 and 7
+- .NET 5, 6, 7 and 8
 
 - .NET Core 1, 2 and 3
 
@@ -771,7 +779,7 @@ license Type:MIT
 
 Package:PommaLabs.MimeTypes
 
-Version:2.8.3+5c6b155
+Version:2.9.1+63b5125a
 
 project URL:https://gitlab.com/pommalabs/mime-types
 
@@ -803,7 +811,7 @@ license Type:Adapted MIT License
 
 Package:ReactiveUI
 
-Version:19.2.1
+Version:19.5.41
 
 project URL:https://reactiveui.net/
 
@@ -825,7 +833,7 @@ project URL:https://repodb.net/
 
 Description:A hybrid ORM library for .NET.
 
-licenseUrl:https://www.nuget.org/packages/RepoDb/1.12.10/License
+licenseUrl:https://www.nuget.org/packages/RepoDb/1.13.1/License
 
 license Type:Apache License 2.0
 
@@ -867,7 +875,7 @@ license Type:MIT
 
 Package:SharpCompress
 
-Version:0.33.0
+Version:0.36.0
 
 project URL:https://github.com/adamhathcock/sharpcompress
 
@@ -883,7 +891,7 @@ license Type:MIT
 
 Package:SimpleInjector
 
-Version:5.4.1
+Version:5.4.4
 
 project URL:https://simpleinjector.org/
 
@@ -945,9 +953,27 @@ license Type:Apache-2.0
 
 #########################
 
+Package:SkiaSharp
+
+Version:2.88.7
+
+project URL:https://go.microsoft.com/fwlink/?linkid=868515
+
+Description:SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library.
+
+It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render images.
+
+licenseUrl:https://go.microsoft.com/fwlink/?linkid=868514
+
+license Type:MIT License
+
+
+
+#########################
+
 Package:SlimMessageBus.Host.Memory
 
-Version:2.1.8
+Version:2.2.3
 
 project URL:https://github.com/zarusz/SlimMessageBus
 
@@ -963,7 +989,7 @@ license Type:Apache-2.0
 
 Package:SmartFormat
 
-Version:3.2.1
+Version:3.3.2
 
 project URL:https://github.com/axuno/SmartFormat
 
@@ -987,7 +1013,7 @@ license Type:MIT
 
 Package:Splat.NLog
 
-Version:14.6.37
+Version:14.8.12
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -1003,7 +1029,7 @@ license Type:MIT
 
 Package:Splat.SimpleInjector
 
-Version:14.6.37
+Version:14.8.12
 
 project URL:https://github.com/reactiveui/splat/
 
@@ -1185,7 +1211,7 @@ license Type:MIT
 
 Package:xunit
 
-Version:2.4.2
+Version:2.7.0
 
 project URL:https://github.com/xunit/xunit
 
@@ -1214,7 +1240,5 @@ Description:Visual Studio 2019 16.8+ Test Explorer runner for the xUnit.net fram
 licenseUrl:https://licenses.nuget.org/MIT
 
 license Type:MIT
-
-
 
 
