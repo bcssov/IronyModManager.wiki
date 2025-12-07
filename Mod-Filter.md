@@ -1,11 +1,129 @@
-This function can be accessed within the conflict solver just toggle the Mod Filter button. It allows you to turn off specific mods from showing in the conflicts. That is provided their count settings filter matches the criteria. IE. Irony if it finds a conflict which has 2 definitions from 2 different mods will not show a specified conflict if the count setting was set to 3. 
+# Mod Filtering
 
-Aside from this there are several options:
-1. Ignore Game Conflicts (on by default). If you toggle this option off Irony will show conflicts with game objects which can increase conflict count by a significant margin. This is useful if you want to update a mod to a newer version of the game (ex. migrating mod from 3.2 version of Stellaris to 3.3 version).
+The **Filter Mods** search box allows you to quickly find mods by name, ID, or advanced criteria.  
+Filtering supports partial matching, logical operators, negation, and field-specific queries.
 
-2. Show Self Conflicts (off by default). If you toggle this option Irony will show conflicts in mods which conflict by itself. This means that certain mods declare the same object 2 or 3 times (be it intentional or accidental).
+This system is powerful and flexible, allowing both simple searches and complex filters.
 
-3. Show Only Reset Conflicts (off by default). If you toggle this option Irony will show conflicts only which were reset or will be reset (depending on the Conflict Solver mode). This option can be left on because it will only take effect if a conflict resolution was reset; otherwise it will be treated as being turned off internally. Please note that if this option is toggled on any other filters that were set in mod filters is ignored (in scenarios where the filter can take effect).
+Filtering is available in the **Installed Mods** panel:  
+→ [Installed Mods](Installed-Mods)
 
+---
 
-![Image2](https://github.com/bcssov/IronyModManager/assets/5864390/b969f6f8-a189-446c-951d-b07263f0cefe)
+## Basic Filtering
+
+Typing any text will show all mods whose name or remote ID **contains** the search term.
+
+Examples:
+
+- `star` → matches “Star Wars Mod”, “Starlane Improvements”  
+- `1234` → matches mods with remote ID containing 1234  
+
+Matching is **partial** and **case-insensitive**.
+
+---
+
+## Logical Operators
+
+### **AND Operator**
+Use `&&` to combine multiple filters:
+
+```
+my mod && source:steam
+```
+
+### **OR Operator**
+Use `||` to match either condition:
+
+```
+my mod || another mod
+```
+
+### **NOT Operator (Negation)**
+Use `--` before a term or field:
+
+```
+--my mod
+source:--local
+```
+
+Negation works on **all** supported fields.
+
+---
+
+## Field Filters
+
+You can filter mods using structured keywords:
+
+### **Achievements**
+```
+achievements:yes
+achievements:no
+achievements:true
+achievements:false
+```
+
+### **Selected (in the current collection)**
+```
+selected:yes
+selected:no
+```
+
+### **Source**
+```
+source:steam
+source:paradox
+source:local
+```
+
+Supports OR syntax:
+```
+source:steam||paradox
+```
+
+### **Version**
+Matches version fields declared in descriptors:
+
+```
+version:2.0
+version:3.2.1
+version:2.0||3.0
+```
+
+(Partial matching applies.)
+
+---
+
+## Combined Examples
+
+### Match a specific mod from Steam that supports achievements:
+```
+my mod && achievements:yes && source:steam && selected:no && version:2.0
+```
+
+### OR operator example:
+```
+my mod || another mod && source:steam||paradox
+```
+
+### Negation example:
+```
+--my mod && source:--local
+```
+
+---
+
+## Summary
+
+Filtering in Irony allows:
+
+- Partial name or ID searches  
+- Combining multiple criteria  
+- Logical AND / OR  
+- Negation  
+- Filtering by achievements support  
+- Filtering by selection state  
+- Filtering by source (steam / paradox / local)  
+- Filtering by version  
+
+This system makes managing large mod lists fast and efficient.

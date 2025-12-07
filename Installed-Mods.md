@@ -1,93 +1,100 @@
-![installedmods](https://user-images.githubusercontent.com/5864390/79086848-d3e99880-7d3d-11ea-9e10-a9e85cc34445.jpg)
+# Installing New Mods
 
-Installed Mods section is where all of your installed mods are visible. This selection does not have any impact whether a mod will be enabled or disabled in the game. 
+Irony Mod Manager does **not** install mods itself.  
+Mods must be installed through the game’s platform (Steam, Paradox Mods, manual folders), and Irony will detect them automatically.
 
-### Filtering Mods
-By entering a query term in the Filter Mods text box you can filter mods by name or by their remote id. Querying will be performed by partial matching. This means that anything that matches the entered query term will be shown. Additional filters can be applied using the following syntax:
-1. search term (supports OR operator syntax)
-2. Use && to split various filters
-3. Use || as an or operator
-4. Use -- as a negation operator. All fieldssupport negation operator.
-5. achievements:[yes|true] to include [no|false] to exclude
-6. selected:[yes|true] to include [no|false] to exclude
-7. source:[steam|paradox|local] (supports OR operator syntax)
-8. version:[version syntax] (supports OR operator syntax)
+This page explains how mods are installed depending on the platform and how to ensure Irony sees them.
 
-Example:
-```
-my mod && achievements:yes && source:steam && selected:no && version:2.0
-```
+---
 
-Or operator example:
-```
-my mod || another mod && source:steam||paradox
-```
+## Steam Workshop Mods
 
-Negate operator example:
-```
---my mod && source:--local
-```
+To install a mod from Steam:
 
-In order to reset the textbox either hit the X button next to the textbox or simply delete all text.
+1. Open the mod’s Steam Workshop page  
+2. Click **Subscribe**  
+3. Wait for Steam to download the mod  
+4. Launch the game once (optional but recommended)  
+5. Start Irony — the mod will appear under **Installed Mods**  
+   → [Installed Mods](Installed-Mods)
 
-### Sorting Mods
-Mods can be sorted by toggling the installed mods column headers. The grid supports sorting by all the column headers.
+No manual steps are required.  
+Irony will detect the mod as soon as Steam finishes downloading it.
 
-### Moving the mod to the Collection Mods section
-In order to move a mod to the Collection Mods section just toggle the selected checkbox. By performing this action the mod will be active in game. If you deselect the checkbox the mod will be removed from the Collection Mods section as well.
+---
 
-If you toggle the column header checkbox all visible mods will be selected. You can use this in combination with filters textbox to enable\disable certain mods from the Collection.
+## Paradox Mods
 
-### Saving Options
-The application will remember all of your options as soon as you perform an operation. What is remembered is the following:
-1. Sort column
-2. Sort column sort order
-3. Filter Mods text
+To install a mod from Paradox Mods:
 
-### Determining achievement compatibility
+1. Go to the Paradox Mods page for your game  
+2. Click **Subscribe**  
+3. Launch the Paradox Launcher  
+4. It will download the mod into the Paradox Mods directory  
+5. Start Irony — the mod will appear under **Installed Mods**  
+   → [Installed Mods](Installed-Mods)
 
-Irony will indicate next to the mod name an icon whether a mod is achievement compatible. Broken trophy icon indicates that a mod is not achievement compatible, while an intact trophy indicates that it is achievement compatible.
+---
 
-### Context Actions
-By right clicking on a Mod you can perform the following actions:
-* Open Mod File/Directory
+## Local Mods
 
-It opens the mod location in file explorer.
+Local mods are mods placed manually in the game’s mod folder.
 
-* Open Mod Url
+Examples of local mods:
 
-It opens the mod homepage in the browser.
+- Mods downloaded manually as ZIP or folder  
+- Mods created using Irony’s merge features  
+  → [Collection Mods](Collection-Mods)  
+- Mods exported from a collection  
+  → [Collection Mods](Collection-Mods)  
+- Mods created by the conflict solver (patch mod)  
+  → [Conflict Solver Modes](Conflict-Solver-Modes)
 
-* Open in Steam
+To install a local mod:
 
-It opens the mod homepage in the steam app.
+1. Extract the mod into the game’s local mod folder  
+2. Ensure it contains a valid `.mod` or `.json` descriptor file  
+3. Start Irony — the mod will appear under **Installed Mods**  
+   → [Installed Mods](Installed-Mods)
 
-* Copy Mod Url
+---
 
-It will copy the mod homepage url to the clipboard.
+## Forcing Irony to Detect Newly Installed Mods
 
-* Check new mods
+If you installed a mod and it does not appear immediately, use:
 
-Irony will rescan the whole workshop directory and mods directory to see if there are any new mods added and generate a mod file for them.
+**Right Click → Check New Mods**  
+(Available in Installed Mods context menu.)
 
-* Delete And Reload
+This forces Irony to rescan:
 
-It will delete the hovered mod descriptor and regenerate the descriptor.
-* Delete All And Reload
+- Steam Workshop directory  
+- Paradox Mods directory  
+- Local mod directory
 
-It will delete all visible mod descriptors and regenerate the descriptors.
-* Lock
+Any new mods found will be added automatically.
 
-It will set the readonly descriptor file flag attribute for the hovered mod.
+→ See full list of actions under: [Installed Mods](Installed-Mods)
 
-* Lock All
+---
 
-It will set the readonly descriptor file flag attribute for all visible mods.
+## Descriptor Requirements
 
-* Unlock
+A mod must contain:
 
-It will remove the readonly descriptor file flag attribute for the hovered mod.
+- A valid descriptor file (`.mod` or `.json`)  
+- A content root (folder that matches the descriptor’s path)
 
-* Unlock All
+If the descriptor is missing, corrupted, or incomplete, Irony will show a popup warning.
 
-It will remove the readonly descriptor file flag attribute for all visible mods.
+---
+
+## Summary
+
+- Steam → Subscribe → wait → Irony detects  
+- Paradox Mods → Subscribe → Launcher downloads → Irony detects  
+- Local mods → extract + valid descriptor → Irony detects  
+- Use **Check New Mods** for rescanning  
+- Irony never installs mods — it only detects what the system provides
+
+This page covers everything related to installing mods for Irony.

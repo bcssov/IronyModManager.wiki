@@ -1,87 +1,163 @@
-![mergeviewer](https://user-images.githubusercontent.com/5864390/79090009-91798900-7d48-11ea-8d05-7c29ff5a997f.jpg)
+# Merge Viewer
 
-### Definitions
-![1](https://user-images.githubusercontent.com/5864390/80548946-38eaf280-89bc-11ea-8c36-c3beb0bb0f3f.jpg)
+The **Merge Viewer** is the central tool used to inspect, compare, and resolve conflicts detected by the Conflict Solver → [Conflict Solver Modes](Conflict-Solver-Modes).  
+It allows you to analyze differences between mods, understand which definition “wins,” and build a merged version using a virtual definition.
 
-This section will list all valid detected conflicts. It doesn't matter whether you pick a definition to be on the left or the right side.
+---
 
-On all text based conflicts you will notice a special definition usually called "IronyModManager_[name of the collection]" colored green. This is a special virtual definition on which only merge actions **can be performed**. The virtual definition is created from the content of the definition colored orange in the list (unless conflict history is available). Once a conflict is resolved Irony Mod Manager will store the resolved code in a state.json file in the patch mod collection and if available this code will be used for virtual definition.
+# 1. Overview
 
-#### Definition color codes
-* Green 
+The Merge Viewer opens when you select a conflicted definition inside **Conflicted Objects** → [Conflicted Objects](Conflicted-Objects).  
+It presents:
 
-This is a virtual definition on which you can perform editing actions
+- All definitions contributing to the conflict  
+- A virtual, editable definition  
+- Comparison tools for navigating and understanding differences  
 
-* Orange
+The Merge Viewer may operate in **editable** or **read-only** mode depending on the capabilities of the underlying conflict data for that specific definition.
 
-This is the virtual definition which Irony has taken as the default one and copied its content (unless conflict history is available as previously stated). This definition was chosen by Irony as it believes it will be the one used by the game. On this definition you may also notice the following terms appended:
-1. FIOS
-2. LIOS
-3. Load Order
-4. Override (This is shown in advanced conflict solver mode and indicates that this definition wins due to dependencies tag)
+---
 
-These indicate the reason why the definition was chosen. For more information about this terminology please visit the [Stellaris Modding Wiki](https://stellaris.paradoxwikis.com/Modding). If you are an experienced Stellaris modder and find that an item has been flagged as a false positive please report this on the [issue tracker](https://github.com/bcssov/IronyModManager/issues). Irony only uses publicly available information from the modding wiki to make such assumptions and information can be erroneous at times.
+# 2. Definitions Pane
 
-### Merge Viewer Actions (Non Virtual Definition)
-The code is readonly (if you use old viewer) and cannot be directly edited. The merge process offers the following actions:
-* Next\Prev conflict
+The left side lists all **definitions** contributing to the conflict.
 
-Finds next\prev conflict.
+Example screenshot:
 
-* Copy text
+![definitions](https://user-images.githubusercontent.com/5864390/80548946-38eaf280-89bc-11ea-8c36-c3beb0bb0f3f.jpg)
 
-Copies definition code to clipboard.
+Each definition is color-coded:
 
-* Copy all
+## 🟢 Green — Virtual Definition
+This is the **editable** definition.  
+All merge actions apply to this virtual definition.
 
-This action will copy all code blocks to the virtual definition. Consider this as a shortcut to CTRL-A and Copy this.
+The virtual definition is created by copying the content of the **orange** definition, unless conflict history is available.
 
-* Copy this
+## 🟠 Orange — Chosen Game-Winning Definition
 
-This action will copy the selected code block to the virtual definition.
+This is the definition that Irony believes the **game will actually use** if you do not resolve the conflict.
 
-* Copy this before line
+It may display labels such as:
 
-This action will copy the selected code block to the virtual definition before the highlighted code block.
+- **FIOS**
+- **LIOS**
+- **Load Order**
+- **Override**
 
-* Copy this after line
+These labels indicate **why** this definition is expected to win in-game under the current load order and dependency rules.
 
-This action will copy the selected code block to the virtual definition after the highlighted code block.
+Irony uses this definition as the starting point for the virtual definition, unless conflict history is available.
 
-### Merge Viewer Actions (Virtual Definition)
-The merge process offers the following actions:
+---
 
-* External Merge
+# 3. Merge Viewer Actions (Non-Virtual Definitions)
 
-If you configured an external editor on the options screen this context menu action will be visible. By clicking it Irony will launch the external diff viewer and wait for you to finish editing before taking back the changes made in the external editor. Be sure to save the changes via the external editor before toggling confirm button to signal Irony to take back the changes.
+Non-virtual definitions are **read-only**.  
+You cannot edit their contents directly.
 
-* Toggle Diff Compare Mode
-Toggles between 2 new different modes (new and old). New is more advanced winmerge like experience while the old is the legacy editor available since the earliest Irony version.
+Available actions:
 
-* Next\Prev conflict
+### • Next / Prev conflict  
+Moves to the next or previous difference.
 
-Finds next\prev conflict.
+### • Copy text  
+Copies the entire definition to the clipboard.
 
-* Copy text
+### • Copy all  
+Copies **all code blocks** from the selected definition into the virtual definition.
 
-Copies definition code to clipboard.
+### • Copy this  
+Copies only the selected code block into the virtual definition.
 
-* Edit
+### • Copy this before line  
+Inserts the selected block **above** the highlighted block in the virtual definition.
 
-Allows you to edit the virtual definition code directly in a textbox.
+### • Copy this after line  
+Inserts the selected block **below** the highlighted block in the virtual definition.
 
-* Move up\down
+---
 
-Moves the selected code block up or down.
+# 4. Merge Viewer Actions (Virtual Definition)
 
-### Resolve
-Resolving a conflict will write the virtual definition code to the patch collection. The conflict will disappear from the conflicted objects tree view. Conflicted objects will only be shown again (when conflict solver is run again) under these conditions:
-1. Mod collection has been changed (mod added\removed)
-2. An existing definition was changed (due to a mod update)
-3. Conflict was reset using "Reset Conflicts" feature
+The virtual definition (green) is where all merging takes place.
 
-### Ignore
-Ignoring a conflict will tell Irony to ignore this conflict until the contents of the conflicted objects change again. After that point the conflict will be shown again. From that point on you can also ignore or resolve it again.
+Available actions:
 
-### Back
-Navigates back to the main screen.
+### • External Merge  
+If an external merge tool is configured in **Options** → [Options](Options),  
+Irony can launch it with the current conflict.  
+Irony waits for you to finish editing and **save** changes in the external tool before importing them back.
+
+### • Toggle Diff Compare Mode  
+Switches between the new diff interface and the legacy viewer.
+
+### • Next / Prev conflict  
+Navigates between conflict points inside the virtual definition.
+
+### • Copy text  
+Copies the virtual definition to the clipboard.
+
+### • Edit  
+Allows direct editing of the virtual definition.
+
+### • Move up / down  
+Moves the selected code block within the virtual definition.
+
+---
+
+# 5. Resolve & Ignore
+
+## Resolve
+Writes the virtual definition to the **patch mod**.  
+The conflict disappears from the Conflicted Objects view → [Conflicted Objects](Conflicted-Objects)
+
+A conflict reappears if:
+
+1. The mod collection changes  
+2. A mod affecting the definition is updated  
+3. You manually **Reset Conflicts** → [Reset Conflicts](Reset-Conflicts)
+
+## Ignore
+Marks the conflict as ignored.  
+It remains hidden until the underlying content changes again.
+
+---
+
+# 6. Back
+
+Returns to the main Irony interface without resolving or ignoring the conflict.  
+Edits to the virtual definition are preserved until the solver is closed or the collection changes.
+
+---
+
+# 7. Read-Only Scenarios
+
+Merge Viewer operates in **read-only mode** when:
+
+- The definition type cannot be auto-merged  
+- The conflict is being analyzed only  
+- The data structure does not support merge operations  
+
+You may still:
+
+- Navigate conflicts  
+- Copy text  
+- Inspect differences  
+
+…but you cannot modify or merge them.
+
+---
+
+# Summary
+
+The Merge Viewer provides:
+
+- A detailed comparison of all definitions involved in a conflict  
+- A virtual definition for building a resolved version  
+- Tools for selective merging and navigation  
+- Optional integration with external merge tools  
+- Resolve/Ignore workflows  
+- Support for both editable and read-only scenarios  
+
+It is the primary interface for analyzing and resolving conflicts in Irony.

@@ -1,102 +1,208 @@
-**Q:** What mod load order does this mod manager use?
+# Frequently Asked Questions (FAQ)
 
-**A:** It uses the same load order as the official mod manager aka Paradox Launcher v2. For more information please refer the official guidelines.
+This page answers common questions about load order, conflict solver behavior, mod metadata, Linux/macOS issues, updates, and troubleshooting.
 
-##
+---
 
-**Q:** Does drag and drop support multiple items?
+# 1. Load Order & Mod Manager Behavior
 
-**A:** No, but it's scheduled for sometime in the future. The feature can be tracked [here](https://github.com/bcssov/IronyModManager/issues/12).
+### Q: What load order does Irony use?
+Irony uses the same load order as the **Paradox Launcher v2**.  
+Changes you make in Irony are applied directly to the game’s mod registry in a launcher-compatible format.
 
-##
+---
 
-**Q:** I modified the collection how do I purge the patch mod? Or how do I force Irony to clean up the patch mod? Or Irony patch mod seems to cause issues in my game!
+### Q: Does drag-and-drop support multiple items?
+Not yet. Multi-select drag-and-drop is planned.  
+You can track the feature request here:  
+https://github.com/bcssov/IronyModManager/issues/12
 
-**A:** If you ran the conflict solver once and you've modified the collection please rerun the conflict solver again to allow Irony to clean up the patch mod. Alternatively you can deactivate or delete the patch mod on the collections mods area.
+---
 
-##
+### Q: I modified the collection — how do I clean up the patch mod?
+You don't need to do anything manually.
 
-**Q:** My Game or Stellaris is not detected on Linux. What's wrong?
+- If you rerun the **Conflict Solver**, Irony will automatically clean outdated patch entries.  
+- You can also temporarily disable or delete the patch mod inside the **Collection Mods** panel.
 
-**A:** Some Linux distros don't set an environment variable that is used to detect the LocalAppData directory. According to [this](https://developers.redhat.com/blog/2018/11/07/dotnet-special-folder-api-linux/) `XDG_DATA_HOME `is not set.
+---
 
-##
+# 2. Conflict Solver & Merging
 
-**Q:** App Freezes on Linux. What's wrong?
+### Q: The conflict solver is missing for my game — why?
+Only **Stellaris** has full conflict solver support.
 
-**A:** This is caused by an Avalonia bug (nothing I can do at the moment) and on some distros the app hangs due to tooltips. In this case please edit the ```appSettings.json``` and set ```Tooltips.Disable``` flag to ```true```. Alternatively you can try to edit one of the exposed ```LinuxOptions``` to see if different rendering methods fix the issue for you. Be sure to restart the app once you edit ```appSettings.json```.
+- **HOI4** supports **Analysis Only** mode  
+- All other supported games use merging only  
 
-##
+See the **Supported Games** page for details.
 
-**Q:** Irony fails to launch of OSX Catalina. What seems to be wrong?
+---
 
-**A:** Please see [this ticket](https://github.com/bcssov/IronyModManager/issues/119).
+### Q: Editing some conflicts is difficult. Any tips?
+Some definitions are extremely complex.  
+You can configure an external merge tool in **Options → External Editor** (e.g., WinMerge, KDiff, VS Code) and use:
 
-##
+**Right-click → External Merge**
 
-**Q:** Editing some conflicts is hard. Any tips?
+The external tool will open the virtual definition and allow full editing.
 
-**A:** Some conflicts are extremely complex and Irony might not be suited to fully handle this at times. You might want configure the External Editor in the options screen and use a third party tool to perform a diff merge (ex. KDiff, VS Code, WinMerge). Please see the Options and Merge Viewer sections for more info.
+---
 
-##
+# 3. Mod Metadata & Invalid Definitions
 
-**Q:** Irony is crashing unexpectedly! Or Irony auto update doesn't work!
+### Q: Irony reports "invalid definitions". Is this a problem?
+Invalid definitions are detected using CWTools.  
+They usually indicate malformed syntax or unsupported structures in a mod.
 
-**A:** Please check whether your anti virus is blocking Irony. I could probably solve this by digitally signing the binaries but that costs quite a lot and I've already invested much of my spare time into this project as is.
+You can:
 
-##
+- Inspect errors in the **Invalid** folder inside Conflict Solver  
+- Provide custom overrides via **Custom Patches**  
+- Fix your own mods directly  
 
-**Q:** Irony is crashing on startup on Windows.
+If you believe Irony incorrectly flagged something, you can report it.
 
-**A:** Try installing Microsoft Visual C++ 2017 Redistributable from [here](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). Or direct links [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe) and [vc_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe).
+---
 
-##
+### Q: My mod is flagged incorrectly. Can I tell Irony to ignore a file?
+Yes. Inside the file, add one of the following comments on a line by itself:
 
-**Q:** Can Irony upload to workshop?
+```
+# Dear Irony please fallback to simple parser
+```
 
-**A:** No.
+or
 
-##
+```
+# Irony this is a placeholder file please ignore it
+```
 
-**Q:** How can I freeze my game state?
+or specify placeholder IDs:
 
-**A:** There are 3 options:
-1. Merge -> Compress
-2. Merge -> Basic
-3. Duplicate collection -> Export -> Whole Collection -> Import collection (Now all your mods are local in the exact same state -- zipped or unzipped just all are local)
+```
+# Irony these are placeholder objects please ignore them: id1,id2
+```
 
-##
+These prevent the definition from being used in conflict evaluation.
 
-**Q:** I'm on Mac and when I merge or export the whole collection I run out of RAM. What can I do?
+---
 
-**A:** OSX has a very low ulimit (256 by default) which means Irony cannot have many file handles open. It keeps files in memory instead while creating zips. There is now an appSettings option which you can use to toggle Irony to behave just as in Linux or Windows. There is a catch you must increase the ulimit before running Irony. To get started:
-1. We need to turn this option on, go to where you have Irony and copy `appSettings.json` and rename it to `appSettings.override.json`
-2. Open `appSettings.override.json` with a text editor and set `"UseFileStreams": false` to `"UseFileStreams": true` under `OSXOptions`
-3. Open terminal and navigate to where you have Irony unpacked
-4. Type `ulimit -n 200000`
-5. Launch Irony by typing `./IronyModManager`
+# 4. Linux, macOS & Technical Environment
 
-From this moment on to run Irony you'll need to repeat steps 4 and 5 before running Irony. While there are many ways to change ulimit this option is valid only for the current terminal session. The current terminal session means these changes are valid only while you have this specific terminal window open. Any other terminal window will not have these changes. To make changes permanent please use Google.
+### Q: Irony does not detect Stellaris (or another game) on Linux.
+Some distros do not set `XDG_DATA_HOME`.  
+Irony depends on this path to locate Paradox game directories.
 
-##
+Setting this variable or launching the game once usually resolves the problem.
 
-**Q:**  Help!  I'm on Wayland and Irony's window shows only a black screen on Linux.
+---
 
-**A:** There is either an issue with XWayland, an issue with your distro specifically, or you do not have XWayland installed.  The two options provided below on running Irony with Wayland should fix this issue.
+### Q: Irony freezes or shows black windows on Linux.
+Possible causes:
 
-##
+- Avalonia UI bugs on certain distros  
+- Wayland incompatibility  
+- Tooltips causing UI deadlocks  
 
-**Q:**  I'm running a Linux distro under Wayland, how do I run Irony Mod Manager?
+You can fix this by editing `appSettings.json`:
 
-**A:** There are two options:
+```
+"Tooltips": { "Disable": true }
+```
 
-1. Ensure XWayland is installed via your distro's package manager (e.g. for Debian-based distros it is simply `xwayland`, while for Arch-based distros the corresponding package is `xorg-xwayland`)
-2. In the `linux-x64` folder, open the file `appSettings.json` with an editor of your choice, and under the `"LinuxOptions"` block modify the setting `"DisplayServer"` from `"x11"` to either `"auto"` or `"wayland"` (`"auto"` should work but if you run into issues feel free to try `"wayland"` instead.)
+Or enable Wayland support:
 
-##
+```
+"LinuxOptions": { "DisplayServer": "wayland" }
+```
 
-**Q:**  Is there a specific package of Irony Mod Manager in my Linux distro's package manager I can use that works with Wayland?
+Ensure `xwayland` is installed if using X11 fallback.
 
-**A:** There may be community-built packages of Irony such as `irony-mod-manager-bin` in the Arch User Repository (AUR), but they are not guaranteed to work with Wayland (or in general), and any issues with these packages should be brought to the package maintainers themselves.
+---
 
-##
+### Q: Irony fails to launch on macOS Catalina.
+See:  
+https://github.com/bcssov/IronyModManager/issues/119
+
+This is related to Apple’s notarization and quarantine system.
+
+---
+
+### Q: I run out of RAM when exporting/merging on macOS.
+macOS has a very low `ulimit` (256), limiting how many file handles Irony can use.
+
+Workaround:
+
+1. Copy `appSettings.json` → `appSettings.override.json`  
+2. Set `"UseFileStreams": true` under `"OSXOptions"`  
+3. Open Terminal → run:  
+   `ulimit -n 200000`  
+4. Launch Irony via Terminal:  
+   `./IronyModManager`
+
+You must repeat step 3 for each Terminal session unless you make the limit permanent.
+
+---
+
+# 5. Updates & Crashes
+
+### Q: Irony crashes unexpectedly or auto-update fails.
+Most commonly caused by:
+
+- Antivirus blocking Irony  
+- Incomplete downloads  
+- System-level restrictions  
+
+Digitally signed binaries would prevent false positives, but code signing is expensive.
+
+---
+
+### Q: Irony is crashing on startup on Windows.
+Install the Microsoft Visual C++ 2017 Redistributable:
+
+- x86: https://aka.ms/vs/16/release/vc_redist.x86.exe  
+- x64: https://aka.ms/vs/16/release/vc_redist.x64.exe  
+
+---
+
+# 6. Workshop & Distribution Behavior
+
+### Q: Can Irony upload mods to the Steam Workshop?
+No. Irony is a mod manager and conflict solver only.  
+It cannot upload or publish Workshop mods.
+
+---
+
+### Q: How do I "freeze" my game state?
+Options:
+
+1. **Merge → Compress**  
+2. **Merge → Basic**  
+3. Duplicate a collection → **Export → Whole Collection** → re-import later  
+
+This ensures all mods exist locally in their exact state.
+
+---
+
+# 7. Wayland / Linux Issues
+
+### Q: Irony shows only a black window under Wayland.
+Fix options:
+
+1. Install **xwayland**  
+2. Change `"DisplayServer"` to `"wayland"` or `"auto"` in `appSettings.json`
+
+---
+
+### Q: Is there a Wayland-ready package in my distro’s repository?
+Some distros (e.g., Arch) offer community packages like `irony-mod-manager-bin`,  
+but they are **not officially maintained**.  
+Report issues to the package maintainers, not Irony.
+
+---
+
+# Summary
+
+The FAQ covers common questions about load order, conflicts, metadata, Linux/macOS issues, updates, and mod management behavior.  
+If something is not covered here, check GitHub Discussions or open a new issue.
