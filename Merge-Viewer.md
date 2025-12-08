@@ -1,11 +1,10 @@
-# Merge Viewer
 
 The **Merge Viewer** is the central tool used to inspect, compare, and resolve conflicts detected by the Conflict Solver → [Conflict Solver Modes](Conflict-Solver-Modes).  
 It allows you to analyze differences between mods, understand which definition “wins,” and build a merged version using a virtual definition.
 
 ---
 
-# 1. Overview
+### 1. Overview
 
 The Merge Viewer opens when you select a conflicted definition inside **Conflicted Objects** → [Conflicted Objects](Conflicted-Objects).  
 It presents:
@@ -18,7 +17,7 @@ The Merge Viewer may operate in **editable** or **read-only** mode depending on 
 
 ---
 
-# 2. Definitions Pane
+### 2. Definitions Pane
 
 The left side lists all **definitions** contributing to the conflict.
 
@@ -28,13 +27,13 @@ Example screenshot:
 
 Each definition is color-coded:
 
-## 🟢 Green — Virtual Definition
+##  🟢 Green — Virtual Definition
 This is the **editable** definition.  
 All merge actions apply to this virtual definition.
 
 The virtual definition is created by copying the content of the **orange** definition, unless conflict history is available.
 
-## 🟠 Orange — Chosen Game-Winning Definition
+##  🟠 Orange — Chosen Game-Winning Definition
 
 This is the definition that Irony believes the **game will actually use** if you do not resolve the conflict.
 
@@ -51,7 +50,7 @@ Irony uses this definition as the starting point for the virtual definition, unl
 
 ---
 
-# 3. Merge Viewer Actions (Non-Virtual Definitions)
+### 3. Merge Viewer Actions (Non-Virtual Definitions)
 
 Non-virtual definitions are **read-only**.  
 You cannot edit their contents directly.
@@ -78,7 +77,7 @@ Inserts the selected block **below** the highlighted block in the virtual defini
 
 ---
 
-# 4. Merge Viewer Actions (Virtual Definition)
+### 4. Merge Viewer Actions (Virtual Definition)
 
 The virtual definition (green) is where all merging takes place.
 
@@ -106,9 +105,9 @@ Moves the selected code block within the virtual definition.
 
 ---
 
-# 5. Resolve & Ignore
+### 5. Resolve & Ignore
 
-## Resolve
+##  Resolve
 Writes the virtual definition to the **patch mod**.  
 The conflict disappears from the Conflicted Objects view → [Conflicted Objects](Conflicted-Objects)
 
@@ -118,20 +117,20 @@ A conflict reappears if:
 2. A mod affecting the definition is updated  
 3. You manually **Reset Conflicts** → [Reset Conflicts](Reset-Conflicts)
 
-## Ignore
+##  Ignore
 Marks the conflict as ignored.  
 It remains hidden until the underlying content changes again.
 
 ---
 
-# 6. Back
+### 6. Back
 
 Returns to the main Irony interface without resolving or ignoring the conflict.  
 Edits to the virtual definition are preserved until the solver is closed or the collection changes.
 
 ---
 
-# 7. Read-Only Scenarios
+### 7. Read-Only Scenarios
 
 Merge Viewer operates in **read-only mode** when:
 
@@ -149,7 +148,7 @@ You may still:
 
 ---
 
-# Summary
+### Summary
 
 The Merge Viewer provides:
 

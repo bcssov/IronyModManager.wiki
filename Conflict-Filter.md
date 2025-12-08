@@ -1,4 +1,3 @@
-# Conflict Filter
 
 The **Conflict Filter** is a feature inside the Conflict Solver.  
 It controls which mods and which conflict types are shown, helping you focus only on what matters.
@@ -8,7 +7,7 @@ You can access it by toggling the **Mod Filter** button inside the Conflict Solv
 
 ---
 
-## What Mod Filter Does
+##  What Mod Filter Does
 
 Mod Filter allows you to temporarily hide conflicts coming from specific mods, based on the filter settings.
 
@@ -19,7 +18,7 @@ This is useful when reducing noise, especially in large mod lists.
 
 ---
 
-## Mod Filter Options
+##  Mod Filter Options
 
 These options allow you to refine which conflicts are visible.
 
@@ -60,13 +59,13 @@ If nothing was reset, this option behaves as if it is turned off.
 
 ---
 
-## Screenshot
+##  Screenshot
 
 ![Conflict Filter](https://github.com/bcssov/IronyModManager/assets/5864390/b969f6f8-a189-446c-951d-b07263f0cefe)
 
 ---
 
-## Summary
+##  Summary
 
 Conflict Filter helps you:
 

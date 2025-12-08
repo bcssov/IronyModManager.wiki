@@ -1,4 +1,3 @@
-# Conflict Solver Modes
 
 The Conflict Solver offers multiple modes that determine how Irony detects, displays, and processes mod conflicts.  
 Each mode changes how strictly conflicts are interpreted and whether Irony is allowed to generate patch output.
@@ -13,7 +12,7 @@ Each mode also has a **No Localization** variant.
 
 ---
 
-# 1. Overview
+### 1. Overview
 
 When starting the Conflict Solver, Irony presents a mode selection dialog.  
 This determines:
@@ -28,7 +27,7 @@ Irony will prompt for mode selection every time you run the solver unless confli
 
 ---
 
-# 2. Mode Selector Dialog
+### 2. Mode Selector Dialog
 
 The dialog provides:
 
@@ -40,7 +39,7 @@ After choosing a mode, Irony loads and analyzes all affected definitions.
 
 ---
 
-# 3. Default Mode
+### 3. Default Mode
 
 Default Mode is designed for normal use and hides noise from expected overriding behavior.
 
@@ -56,7 +55,7 @@ Recommended for all non-modders and for regular modlist maintenance.
 
 ---
 
-# 4. Default (No Localization)
+### 4. Default (No Localization)
 
 Same behavior as Default Mode, but excludes localization files entirely.
 
@@ -66,7 +65,7 @@ Same behavior as Default Mode, but excludes localization files entirely.
 
 ---
 
-# 5. Advanced Mode
+### 5. Advanced Mode
 
 Advanced Mode bypasses dependency pruning entirely.
 
@@ -84,7 +83,7 @@ Full visibility for debugging, creating compatibility patches, or validating lar
 
 ---
 
-# 6. Advanced (No Localization)
+### 6. Advanced (No Localization)
 
 Same as Advanced Mode, but excludes all localization files.
 
@@ -95,7 +94,7 @@ Same as Advanced Mode, but excludes all localization files.
 
 ---
 
-# 7. Analyze Only
+### 7. Analyze Only
 
 Analyze Only Mode loads conflicts but **never produces patch output**.
 
@@ -112,7 +111,7 @@ Analyze Only Mode loads conflicts but **never produces patch output**.
 
 ---
 
-# 8. Analyze Only (No Localization)
+### 8. Analyze Only (No Localization)
 
 Same as Analyze Only, but excludes localization folders.
 
@@ -123,7 +122,7 @@ Same as Analyze Only, but excludes localization folders.
 
 ---
 
-# 9. When Irony Prompts Again
+### 9. When Irony Prompts Again
 
 Irony tracks the internal state of each conflict.  
 Even after selecting a mode, Irony will ask again under these conditions:
@@ -149,7 +148,7 @@ More info:
 
 ---
 
-# 10. Background Change Detection
+### 10. Background Change Detection
 
 Irony automatically scans mod structure in the background:
 
@@ -164,7 +163,7 @@ Patch files are **not** removed automatically unless the conflict becomes irrele
 
 ---
 
-# 11. When to Use Each Mode
+### 11. When to Use Each Mode
 
 ### **Use Default Mode**
 - Normal gameplay  
@@ -188,7 +187,7 @@ Patch files are **not** removed automatically unless the conflict becomes irrele
 
 ---
 
-# 12. Summary
+### 12. Summary
 
 Conflict Solver Modes define how Irony interprets and displays conflicts:
 

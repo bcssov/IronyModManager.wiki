@@ -1,11 +1,10 @@
-# Irony Mod Manager
 
 - [Home](Home)
 - [New User Checklist](New-User-Checklist)
 
 ---
 
-## Mod Usage
+##  Mod Usage
 
 - [Installed Mods](Installed-Mods)
 - [Installing New Mods](Installing-New-Mods)
@@ -14,7 +13,7 @@
 
 ---
 
-## Conflict Solver & Merging
+##  Conflict Solver & Merging
 
 - [Conflicted Objects](Conflicted-Objects)
 - [Merge Viewer](Merge-Viewer)
@@ -28,7 +27,7 @@
 
 ---
 
-## Configuration & Integration
+##  Configuration & Integration
 
 - [Options](Options)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
@@ -36,8 +35,7 @@
 
 ---
 
-## Other
+##  Other
 
 - [FAQ](FAQ)
-- [Credits](Credits)
 - [Privacy Policy](Privacy-Policy)

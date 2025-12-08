@@ -1,4 +1,3 @@
-# Custom Patches
 
 Custom Patches allow you to add your **own manual fixes** directly into the Irony Patch Mod.  
 They are intended for small, targeted corrections that you want Irony to respect during conflict analysis without creating a separate standalone mod.
@@ -11,7 +10,7 @@ See also:
 
 ---
 
-# 1. What Custom Patches Are For
+### 1. What Custom Patches Are For
 
 Custom Patches let you:
 
@@ -26,7 +25,7 @@ They give you full control when you need a small fix *now*, without waiting for 
 
 ---
 
-# 2. Recommended Use Cases
+### 2. Recommended Use Cases
 
 Use Custom Patches when:
 
@@ -40,7 +39,7 @@ For larger edits or long-term maintenance, it is recommended to create a dedicat
 
 ---
 
-# 3. Custom Patches and Invalid Definitions
+### 3. Custom Patches and Invalid Definitions
 
 Custom Patches fully support overriding **Invalid** definitions.
 
@@ -58,7 +57,7 @@ Irony will then:
 
 ---
 
-# 4. How Custom Patches Integrate With Irony Patch Mod
+### 4. How Custom Patches Integrate With Irony Patch Mod
 
 When you save a Custom Patch:
 
@@ -71,7 +70,7 @@ Custom patches **do not** get auto-resolved or auto-reset like normal conflicts 
 
 ---
 
-# 5. Important Notes
+### 5. Important Notes
 
 - After creating or editing a Custom Patch, you **must rerun the Conflict Solver**  
 - Custom Patches override the original mod’s data during analysis and merging  
@@ -81,7 +80,7 @@ Custom patches **do not** get auto-resolved or auto-reset like normal conflicts 
 
 ---
 
-# Summary
+### Summary
 
 Custom Patches provide a lightweight way to fix or override definitions directly inside the Irony Patch Mod.  
 They are perfect for quick corrections, invalid definition fixes, and small personal tweaks — without needing to build a standalone mod.

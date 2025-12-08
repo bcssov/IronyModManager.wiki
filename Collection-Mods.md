@@ -1,4 +1,3 @@
-# Collection Mods
 
 The **Collection Mods** panel is where you manage the mods that will be enabled in the game.  
 Here you control your **active mod list**, **load order**, **exports/imports**, **merging**, and access advanced tools such as hashing and conflict solving.
@@ -7,7 +6,7 @@ A collection must be selected before editing. If the dropdown list is empty, you
 
 ---
 
-# 1. Overview
+### 1. Overview
 
 The Collection Mods section (right side of the UI) allows you to:
 
@@ -23,38 +22,38 @@ The Collection Mods section (right side of the UI) allows you to:
 
 ---
 
-# 2. Collection Management (Dropdown Actions)
+### 2. Collection Management (Dropdown Actions)
 
 The dropdown above the Collection Mods list represents the **currently selected collection**.
 
-## Create Collection
+##  Create Collection
 Click the **+** button next to the dropdown.  
 Enter a name and confirm.
 
-## Delete Collection
+##  Delete Collection
 Click the **–** button.  
 This permanently deletes the collection and its associated patch mod.
 
-## Duplicate Collection
+##  Duplicate Collection
 Creates a new copy following Windows file naming conventions (e.g., “Collection (2)”).
 
-## Rename Collection
+##  Rename Collection
 Click the rename button and enter a new name.  
 Both the collection and its patch mod (if present) are renamed.
 
 ---
 
-# 3. Exporting Collections
+### 3. Exporting Collections
 
 Click the **Export** button to save a collection as a ZIP file.  
 Available export modes:
 
-## Standard Export
+##  Standard Export
 Exports:
 1. Collection data (name, mod order)
 2. Patch collection mod (if it exists)
 
-## Additional Export Options (`...` menu)
+##  Additional Export Options (`...` menu)
 
 ### Export Order Only
 Exports only the collection name and mod order.
@@ -78,7 +77,7 @@ Paradox Launcher exports only non-local mods. Irony follows the same rule.
 
 ---
 
-# 4. Importing Collections
+### 4. Importing Collections
 
 Click **Import** to load a previously exported Irony collection.
 
@@ -88,7 +87,7 @@ Imports:
 
 If a collection with the same name exists, Irony will prompt you to overwrite it.
 
-## Additional Import Options (`...` menu)
+##  Additional Import Options (`...` menu)
 
 ### Import from Paradoxos
 Imports Paradoxos load orders.
@@ -107,14 +106,14 @@ Imports a Paradox Launcher JSON export (all supported formats accepted).
 
 ---
 
-# 5. Managing Mods Within a Collection
+### 5. Managing Mods Within a Collection
 
-## Adding Mods
+##  Adding Mods
 Select mods in **Installed Mods** → [Installed Mods](Installed-Mods)  
 and add them to the collection.  
 They will appear in the right-side list.
 
-## Searching Mods
+##  Searching Mods
 Search performs partial matching by mod name or remote ID.  
 Advanced syntax is supported:
 
@@ -130,10 +129,10 @@ Advanced syntax is supported:
 Use the up/down buttons next to the search box to navigate between matches.  
 (See full syntax: → [Mod Filter](Mod-Filter))
 
-## Sorting Mods
+##  Sorting Mods
 Click the **mod name** column header to sort alphabetically.
 
-## Reordering Mods
+##  Reordering Mods
 Load order controls override behavior — **bottom mods override mods above them**.
 
 Reorder using:
@@ -141,14 +140,14 @@ Reorder using:
 - Numeric up/down buttons  
 - Editing the position number directly  
 
-## Saved Options
+##  Saved Options
 Irony remembers:
 - Sort order  
 - Search text  
 
 ---
 
-# 6. Patch Mod Controls
+### 6. Patch Mod Controls
 
 Irony visually indicates when a **patch mod** exists.
 
@@ -160,7 +159,7 @@ Patch mods are created by the Conflict Solver → [Conflicted Objects](Conflicte
 
 ---
 
-# 7. Conflict Solver
+### 7. Conflict Solver
 
 Clicking **Conflict Solver** opens the solver.  
 First-time use will prompt you to select a mode:
@@ -174,7 +173,7 @@ First-time use will prompt you to select a mode:
 
 ---
 
-# 8. Context Actions (Right-Click Menu)
+### 8. Context Actions (Right-Click Menu)
 
 Right-click inside Collection Mods to access:
 
@@ -210,26 +209,26 @@ Copies the mod’s homepage URL.
 
 ---
 
-# 9. Apply & Launch
+### 9. Apply & Launch
 
-## Apply
+##  Apply
 Writes the collection load order to the Paradox Launcher / game registry.
 
 Note:  
 Changes done directly in Paradox Launcher do **not** sync back to Irony.
 
-## Launch Game
+##  Launch Game
 Applies the collection and runs the configured executable.  
 If Steam is required but not running, Irony will start Steam first.
 
-## Resume Game
+##  Resume Game
 Launches the game and loads the **last saved** game automatically.
 
 Shown only when a valid `continue_game.json` exists.
 
 ---
 
-# 10. Notes & Limitations
+### 10. Notes & Limitations
 
 - Collections cannot switch mod versions (per Paradox limitations).  
 - Paradox Launcher changes do not modify Irony collections.  

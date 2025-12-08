@@ -1,4 +1,3 @@
-# New User Checklist
 
 Welcome! This guide shows the essential steps to get started with **Irony Mod Manager**.  
 It uses real screenshots of the UI to help new users understand where everything is.
@@ -8,7 +7,7 @@ Follow the steps below to set up your first working collection.
 
 ---
 
-## 1. Select a Game
+##  1. Select a Game
 
 When Irony starts, you will see the **game selection screen**.  
 Choose the Paradox game you want to manage.
@@ -19,7 +18,7 @@ Irony will remember the selected game on next launch.
 
 ---
 
-## 2. Create a New Collection
+##  2. Create a New Collection
 
 Collections define which mods are active and in which order.
 
@@ -29,7 +28,7 @@ Click **Create New Collection (+ button)**.
 
 ---
 
-## 3. Enter a Collection Name
+##  3. Enter a Collection Name
 
 Choose any name you like — for example “My Stellaris Setup” or “CK3 Mods”.
 
@@ -39,7 +38,7 @@ Click **OK** to create it.
 
 ---
 
-## 4. Select Mods in the Installed Mods Area
+##  4. Select Mods in the Installed Mods Area
 
 On the bottom-left area, you will see your **Installed Mods** list  
 → [Installed Mods](Installed-Mods)
@@ -52,7 +51,7 @@ You can select multiple mods using Ctrl or Shift as needed.
 
 ---
 
-## 5. Mods Will Appear Under “Collection Mods” (Right Side)
+##  5. Mods Will Appear Under “Collection Mods” (Right Side)
 
 Selected mods appear on the **right side** of the UI, under **Collection Mods**  
 → [Collection Mods](Collection-Mods)
@@ -65,7 +64,7 @@ You can drag them up and down to change order.
 
 ---
 
-## Optional: Run the Conflict Solver
+##  Optional: Run the Conflict Solver
 
 - **Stellaris** → Full conflict solver  
 - **HOI4** → Analysis only  
@@ -75,7 +74,7 @@ If available, you can inspect conflicts, apply merges or patches, and clean up t
 
 ---
 
-## Optional: Merge Mods
+##  Optional: Merge Mods
 
 You can merge mods via merge menu:
 
@@ -86,7 +85,7 @@ Merged mods appear as local mods and can be used in any collection.
 
 ---
 
-## 6. Apply or Launch Game
+##  6. Apply or Launch Game
 
 Once everything looks good:
 
@@ -95,7 +94,7 @@ Once everything looks good:
 
 ---
 
-## Troubleshooting
+##  Troubleshooting
 
 If something goes wrong:
 

@@ -1,10 +1,9 @@
-# Frequently Asked Questions (FAQ)
 
 This page answers common questions about load order, conflict solver behavior, mod metadata, Linux/macOS issues, updates, and troubleshooting.
 
 ---
 
-# 1. Load Order & Mod Manager Behavior
+### 1. Load Order & Mod Manager Behavior
 
 ### Q: What load order does Irony use?
 Irony uses the same load order as the **Paradox Launcher v2**.  
@@ -27,7 +26,7 @@ You don't need to do anything manually.
 
 ---
 
-# 2. Conflict Solver & Merging
+### 2. Conflict Solver & Merging
 
 ### Q: The conflict solver is missing for my game — why?
 Only **Stellaris** has full conflict solver support.
@@ -49,7 +48,7 @@ The external tool will open the virtual definition and allow full editing.
 
 ---
 
-# 3. Mod Metadata & Invalid Definitions
+### 3. Mod Metadata & Invalid Definitions
 
 ### Q: Irony reports "invalid definitions". Is this a problem?
 Invalid definitions are detected using CWTools.  
@@ -69,26 +68,26 @@ If you believe Irony incorrectly flagged something, you can report it.
 Yes. Inside the file, add one of the following comments on a line by itself:
 
 ```
-# Dear Irony please fallback to simple parser
+### Dear Irony please fallback to simple parser
 ```
 
 or
 
 ```
-# Irony this is a placeholder file please ignore it
+### Irony this is a placeholder file please ignore it
 ```
 
 or specify placeholder IDs:
 
 ```
-# Irony these are placeholder objects please ignore them: id1,id2
+### Irony these are placeholder objects please ignore them: id1,id2
 ```
 
 These prevent the definition from being used in conflict evaluation.
 
 ---
 
-# 4. Linux, macOS & Technical Environment
+### 4. Linux, macOS & Technical Environment
 
 ### Q: Irony does not detect Stellaris (or another game) on Linux.
 Some distros do not set `XDG_DATA_HOME`.  
@@ -145,7 +144,7 @@ You must repeat step 3 for each Terminal session unless you make the limit perma
 
 ---
 
-# 5. Updates & Crashes
+### 5. Updates & Crashes
 
 ### Q: Irony crashes unexpectedly or auto-update fails.
 Most commonly caused by:
@@ -166,7 +165,7 @@ Install the Microsoft Visual C++ 2017 Redistributable:
 
 ---
 
-# 6. Workshop & Distribution Behavior
+### 6. Workshop & Distribution Behavior
 
 ### Q: Can Irony upload mods to the Steam Workshop?
 No. Irony is a mod manager and conflict solver only.  
@@ -185,7 +184,7 @@ This ensures all mods exist locally in their exact state.
 
 ---
 
-# 7. Wayland / Linux Issues
+### 7. Wayland / Linux Issues
 
 ### Q: Irony shows only a black window under Wayland.
 Fix options:
@@ -202,7 +201,7 @@ Report issues to the package maintainers, not Irony.
 
 ---
 
-# Summary
+### Summary
 
 The FAQ covers common questions about load order, conflicts, metadata, Linux/macOS issues, updates, and mod management behavior.  
 If something is not covered here, check GitHub Discussions or open a new issue.

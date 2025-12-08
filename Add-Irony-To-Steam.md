@@ -1,4 +1,3 @@
-# Add Irony Mod Manager to Steam
 
 You can add Irony Mod Manager to Steam as a Non-Steam Game.  
 This is useful if you want:
@@ -14,7 +13,7 @@ On Linux, **Proton is NOT required** because Irony provides a native Linux binar
 
 ---
 
-# 1. Add Irony as a Non-Steam Game
+### 1. Add Irony as a Non-Steam Game
 
 1. Open **Steam**  
 2. Go to **Games → Add a Non-Steam Game to My Library…**
@@ -37,7 +36,7 @@ Irony will now appear in your Steam library.
 
 ---
 
-# 2. Set Irony to Launch With a Specific Game Selected
+### 2. Set Irony to Launch With a Specific Game Selected
 
 Steam allows you to customize the launch command so Irony opens *directly on the chosen game tab*.
 
@@ -59,7 +58,7 @@ This tells Irony to start with Stellaris pre-selected.
 
 ---
 
-# 3. Supported Game Launch Flags
+### 3. Supported Game Launch Flags
 
 Replace `Stellaris` with one of these identifiers:
 
@@ -86,7 +85,7 @@ Example for Crusader Kings III:
 
 ---
 
-# 4. Linux / Steam Deck Notes
+### 4. Linux / Steam Deck Notes
 
 - Irony has a **native Linux executable**, so **do not enable Proton**.  
 - Add Irony exactly like any other Linux-native program.  
@@ -94,7 +93,7 @@ Example for Crusader Kings III:
 
 ---
 
-# Summary
+### Summary
 
 Adding Irony to Steam improves workflow and lets you launch Irony directly into the game you're modding.  
 Just add it as a Non-Steam Game and optionally set a `-g <game>` launch flag for automatic game selection.

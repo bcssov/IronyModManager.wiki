@@ -1,23 +1,22 @@
-# Options
 
 The Options panel contains all global and game-specific settings for Irony Mod Manager.  
 These settings control language, themes, game paths, editor integration, update behavior, and advanced conflict solver options.
 
 ---
 
-# 1. General Options
+### 1. General Options
 
-## Language
+##  Language
 Selects the application UI language.
 
-## Themes
+##  Themes
 Choose between available visual themes for the Irony UI.
 
-## Game
+##  Game
 Changes the currently active game.  
 All game-specific settings below apply only to the selected game.
 
-## Actions
+##  Actions
 Provides quick access to useful tools:
 
 - **Open DLC Manager**  
@@ -27,14 +26,14 @@ Provides quick access to useful tools:
 
 ---
 
-# 2. DLC Manager
+### 2. DLC Manager
 Allows enabling or disabling DLCs for the selected game.
 
 After adjusting DLC checkboxes, press **Close** to apply.
 
 ---
 
-# 3. Options Screen Overview
+### 3. Options Screen Overview
 
 ![pptions-screen](https://user-images.githubusercontent.com/5864390/108550534-fac61300-72ee-11eb-91f2-34e05e440570.png)
 
@@ -50,9 +49,9 @@ Each section is described below.
 
 ---
 
-# 4. Game Options
+### 4. Game Options
 
-## Configure All
+##  Configure All
 Automatically detects game paths and settings when you select the **root installation folder**.
 
 Irony attempts to determine:
@@ -64,13 +63,13 @@ Irony attempts to determine:
 **Note:** Irony does not require selecting the exact root folder.  
 If you select a deeper folder (e.g. `.../Stellaris/common`), Irony walks upward until it finds a valid game structure.
 
-## Game Executable
+##  Game Executable
 Path to the file Irony should launch when “Launch Game” is pressed.
 
-## Game Args
+##  Game Args
 Additional command-line arguments to pass to the game executable.
 
-## Data Directory
+##  Data Directory
 Location where the game stores:
 
 - settings  
@@ -81,14 +80,14 @@ Location where the game stores:
 Example (Stellaris):  
 `Documents/Paradox Interactive/Stellaris`
 
-## Custom Mod Directory
+##  Custom Mod Directory
 Adds an **extra** folder from which Irony will load mods.  
 If enabled, this folder also becomes the location for:
 
 - merged mods  
 - patch mods  
 
-## Refresh Descriptors Before Playing
+##  Refresh Descriptors Before Playing
 Before launching the game, Irony:
 
 - deletes existing mod descriptors  
@@ -96,20 +95,20 @@ Before launching the game, Irony:
 
 Useful for stale or partially written `.mod` files.
 
-## Close After Launching Game
+##  Close After Launching Game
 If enabled, Irony closes automatically after launching the game.  
 If disabled, it remains open.
 
 ---
 
-# 5. External Editor Options
+### 5. External Editor Options
 
 Used in the Conflict Solver to open the virtual definition in a third-party merge/diff tool.
 
-## Editor Executable
+##  Editor Executable
 Path to the external editor binary (e.g. `winmerge.exe`, `code.exe`).
 
-## Editor Args
+##  Editor Args
 Arguments passed when launching the external editor.
 
 Working examples may be shared here:  
@@ -117,29 +116,29 @@ https://github.com/bcssov/IronyModManager/discussions/176
 
 ---
 
-# 6. Conflict Solver Options
+### 6. Conflict Solver Options
 
-## Allowed Languages
+##  Allowed Languages
 Enable/disable parsing of specific localization languages.
 
 Disabling unused languages (e.g. German, Spanish) improves performance.
 
-## New Diff Viewer Colors
+##  New Diff Viewer Colors
 Customize colors used in the new diff viewer.
 
 (Does not affect the legacy merge viewer.)
 ---
 
-# 7. Mod Merge Options
+### 7. Mod Merge Options
 
-## Mod Template
+##  Mod Template
 Naming format for individually compressed-merge mods.  
 Must include:
 
 - `{Name}`  
 - `{Merged}`
 
-## Collection Template
+##  Collection Template
 Naming format for merged collections.  
 Must include:
 
@@ -148,12 +147,12 @@ Must include:
 
 ---
 
-# 8. Update Options
+### 8. Update Options
 
-## Check for Updates at Startup
+##  Check for Updates at Startup
 Automatically checks Irony's update feed each time the application starts.
 
-## Update to Prerelease Versions
+##  Update to Prerelease Versions
 If enabled, Irony may update to:
 
 - alpha  
@@ -163,12 +162,12 @@ If enabled, Irony may update to:
 
 If disabled, only stable releases are used.
 
-## Download and Install
+##  Download and Install
 Begins the update process when a new version is available.
 
 ---
 
-# 9. Understanding the Update Process
+### 9. Understanding the Update Process
 
 On first run, Irony displays:
 
@@ -197,9 +196,9 @@ Files are signature-verified and then installed depending on installation type.
 
 ---
 
-# 10. Installation Types
+### 10. Installation Types
 
-## 1. Portable Installation
+##  1. Portable Installation
 - Zip is unpacked  
 - Console updater is launched  
 - Irony closes  
@@ -207,7 +206,7 @@ Files are signature-verified and then installed depending on installation type.
 - Irony restarts  
 - On macOS/Linux: executable permissions restored (`chmod +x`)
 
-## 2. Installer Installation
+##  2. Installer Installation
 - Zip is unpacked  
 - Setup installer is launched  
 - Update applies via installer UI
@@ -216,7 +215,7 @@ Update files remain for ~3 days before automatic cleanup.
 
 ---
 
-# Summary
+### Summary
 
 The Options screen centralizes all configuration for paths, editor tools, updates, conflict solver behavior, and merge templates.  
 Most users configure it once; advanced users may fine-tune tools and parsing behavior to suit their workflow.

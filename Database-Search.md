@@ -1,4 +1,3 @@
-# Database Search
 
 The **Database Search** tool allows you to search through Irony’s internal metadata database built during the mod scanning phase.  
 This system is extremely fast because Irony indexes **only IDs**, not full file contents.
@@ -7,7 +6,7 @@ Database Search is ideal for quickly finding which mods define or override speci
 
 ---
 
-# 1. What Irony Indexes
+### 1. What Irony Indexes
 
 When Irony parses your mod collection, it builds a metadata database containing:
 
@@ -30,7 +29,7 @@ It indexes only **IDs** extracted from parsed definitions.
 
 ---
 
-# 2. What Database Search Is Used For
+### 2. What Database Search Is Used For
 
 Database Search is perfect for answering questions like:
 
@@ -44,7 +43,7 @@ This is extremely useful when analyzing conflicts, creating compatibility patche
 
 ---
 
-# 3. How to Use Database Search
+### 3. How to Use Database Search
 
 1. Open the **Database Search** tool  
 2. Type the ID or partial ID you want to find  
@@ -60,7 +59,7 @@ The search is nearly instant, regardless of how many mods are installed.
 
 ---
 
-# 4. Search Results
+### 4. Search Results
 
 Each result typically displays:
 
@@ -78,7 +77,7 @@ This allows you to quickly identify:
 
 ---
 
-# 5. How It Differs From Conflict Solver
+### 5. How It Differs From Conflict Solver
 
 **Database Search:**
 
@@ -97,7 +96,7 @@ Together, they form a complete analysis toolkit.
 
 ---
 
-# 6. Use Cases
+### 6. Use Cases
 
 Database Search is especially useful for:
 
@@ -119,7 +118,7 @@ anomaly.555
 
 ---
 
-# 7. Limitations
+### 7. Limitations
 
 - Only IDs are indexed  
 - Full-text code search is **not** supported  
@@ -127,7 +126,7 @@ anomaly.555
 
 ---
 
-# Summary
+### Summary
 
 Database Search is a powerful, fast, ID-based index of your entire mod collection.  
 It allows you to instantly find which mods define or override specific objects without manually inspecting files.

@@ -1,11 +1,10 @@
-# Binary Merge Viewer
 
 The **Binary Merge Viewer** is used when Irony detects a conflict involving a **binary file**, such as a texture, model, sound, or any non-text game asset.  
 Binary files cannot be diffed or merged like script files, so Irony provides a minimal, focused interface for selecting which version of the binary file should be used in the final patch mod.
 
 ---
 
-# 1. Overview
+### 1. Overview
 
 Binary Merge Viewer opens automatically whenever a conflicted file is **not text-based**.  
 Examples include:
@@ -26,7 +25,7 @@ See the main Merge Viewer documentation for general behavior:
 
 ---
 
-# 2. Definitions
+### 2. Definitions
 
 The list of definitions behaves the same as in the main Merge Viewer, except for one important difference:
 
@@ -39,7 +38,7 @@ See the regular Merge Viewer page for how definitions work:
 
 ---
 
-# 3. Preview (Images Only)
+### 3. Preview (Images Only)
 
 As of Irony **1.6**, the Binary Merge Viewer attempts to show a **preview** for supported image formats.
 
@@ -55,7 +54,7 @@ Other binary files (audio, models, etc.) **cannot** be previewed and are listed 
 
 ---
 
-# 4. Choosing a Binary File (Take Left / Take Right)
+### 4. Choosing a Binary File (Take Left / Take Right)
 
 Binary conflicts are resolved by choosing **which version of the file should win**.
 
@@ -73,7 +72,7 @@ Once you select Left or Right, the **Resolve** button becomes available.
 
 ---
 
-# 5. Resolve
+### 5. Resolve
 
 Clicking **Resolve** performs the following:
 
@@ -88,7 +87,7 @@ Binary files cannot be merged—only selected.
 
 ---
 
-# 6. Limitations
+### 6. Limitations
 
 Binary Merge Viewer does **not** support:
 
@@ -104,7 +103,7 @@ Binary conflict resolution is binary in the literal sense:
 
 ---
 
-# Summary
+### Summary
 
 Binary Merge Viewer provides:
 

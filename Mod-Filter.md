@@ -1,4 +1,3 @@
-# Mod Filtering
 
 The **Filter Mods** search box allows you to quickly find mods by name, ID, or advanced criteria.  
 Filtering supports partial matching, logical operators, negation, and field-specific queries.
@@ -10,7 +9,7 @@ Filtering is available in the **Installed Mods** panel:
 
 ---
 
-## Basic Filtering
+##  Basic Filtering
 
 Typing any text will show all mods whose name or remote ID **contains** the search term.
 
@@ -23,7 +22,7 @@ Matching is **partial** and **case-insensitive**.
 
 ---
 
-## Logical Operators
+##  Logical Operators
 
 ### **AND Operator**
 Use `&&` to combine multiple filters:
@@ -51,7 +50,7 @@ Negation works on **all** supported fields.
 
 ---
 
-## Field Filters
+##  Field Filters
 
 You can filter mods using structured keywords:
 
@@ -94,7 +93,7 @@ version:2.0||3.0
 
 ---
 
-## Combined Examples
+##  Combined Examples
 
 ### Match a specific mod from Steam that supports achievements:
 ```
@@ -113,7 +112,7 @@ my mod || another mod && source:steam||paradox
 
 ---
 
-## Summary
+##  Summary
 
 Filtering in Irony allows:
 

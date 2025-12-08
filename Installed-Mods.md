@@ -1,100 +1,149 @@
-# Installing New Mods
+The **Installed Mods** panel lists all mods detected on your system.  
+This view does **not** decide whether a mod is enabled or disabled in the game -- it only shows what exists on disk.
 
-Irony Mod Manager does **not** install mods itself.  
-Mods must be installed through the game’s platform (Steam, Paradox Mods, manual folders), and Irony will detect them automatically.
-
-This page explains how mods are installed depending on the platform and how to ensure Irony sees them.
-
----
-
-## Steam Workshop Mods
-
-To install a mod from Steam:
-
-1. Open the mod’s Steam Workshop page  
-2. Click **Subscribe**  
-3. Wait for Steam to download the mod  
-4. Launch the game once (optional but recommended)  
-5. Start Irony — the mod will appear under **Installed Mods**  
-   → [Installed Mods](Installed-Mods)
-
-No manual steps are required.  
-Irony will detect the mod as soon as Steam finishes downloading it.
+Mods become active/inactive when they are added to or removed from a **Collection**:  
+→ See: [Collection Mods](Collection-Mods)
 
 ---
 
-## Paradox Mods
+##  1. Overview
 
-To install a mod from Paradox Mods:
+The Installed Mods panel allows you to:
 
-1. Go to the Paradox Mods page for your game  
-2. Click **Subscribe**  
-3. Launch the Paradox Launcher  
-4. It will download the mod into the Paradox Mods directory  
-5. Start Irony — the mod will appear under **Installed Mods**  
-   → [Installed Mods](Installed-Mods)
+- View all installed mods (Steam, Paradox, local)
+- Filter and search using advanced syntax
+- Sort mods by any column
+- Move mods into or out of a Collection
+- Inspect and regenerate mod descriptors
+- Lock/unlock descriptors as readonly
+- Rescan for newly installed mods
 
----
-
-## Local Mods
-
-Local mods are mods placed manually in the game’s mod folder.
-
-Examples of local mods:
-
-- Mods downloaded manually as ZIP or folder  
-- Mods created using Irony’s merge features  
-  → [Collection Mods](Collection-Mods)  
-- Mods exported from a collection  
-  → [Collection Mods](Collection-Mods)  
-- Mods created by the conflict solver (patch mod)  
-  → [Conflict Solver Modes](Conflict-Solver-Modes)
-
-To install a local mod:
-
-1. Extract the mod into the game’s local mod folder  
-2. Ensure it contains a valid `.mod` or `.json` descriptor file  
-3. Start Irony — the mod will appear under **Installed Mods**  
-   → [Installed Mods](Installed-Mods)
+This panel works independently from the **Collection Mods** panel.
 
 ---
 
-## Forcing Irony to Detect Newly Installed Mods
+##  2. Filtering Mods
 
-If you installed a mod and it does not appear immediately, use:
+See **[Filter Mods](Mod-Filter)** for the full syntax reference.
 
-**Right Click → Check New Mods**  
-(Available in Installed Mods context menu.)
+Filtering supports:
 
-This forces Irony to rescan:
+- Mod name  
+- Remote ID  
+- All advanced operators and field filters  
 
-- Steam Workshop directory  
-- Paradox Mods directory  
-- Local mod directory
+### Resetting the Filter
 
-Any new mods found will be added automatically.
-
-→ See full list of actions under: [Installed Mods](Installed-Mods)
+- Click the **X** button in the textbox, or  
+- Delete all text.
 
 ---
 
-## Descriptor Requirements
+##  3. Sorting Mods
 
-A mod must contain:
+Click any column header to sort by that column.  
 
-- A valid descriptor file (`.mod` or `.json`)  
-- A content root (folder that matches the descriptor’s path)
+Sort order and selected column are saved automatically.
 
-If the descriptor is missing, corrupted, or incomplete, Irony will show a popup warning.
+Supported sort columns include:
+
+- Name  
+- Version  
+- Source  
+- Achievement compatibility  
+- Selection status  
+- Remote ID  
 
 ---
 
-## Summary
+##  4. Moving Mods to the Collection Mods panel
 
-- Steam → Subscribe → wait → Irony detects  
-- Paradox Mods → Subscribe → Launcher downloads → Irony detects  
-- Local mods → extract + valid descriptor → Irony detects  
-- Use **Check New Mods** for rescanning  
-- Irony never installs mods — it only detects what the system provides
+To activate a mod in-game:
 
-This page covers everything related to installing mods for Irony.
+1. Tick the **Selected** checkbox.  
+2. The mod appears in **Collection Mods**.  
+3. The game will load it as part of that collection.
+
+To deactivate:
+
+- Untick the checkbox — the mod is removed from the Collection.
+
+### 4.1 Bulk Selection
+
+You can enable/disable many mods at once:
+
+- Click the **checkbox in the column header**  
+- Together with filters, this affects only **visible mods**
+
+Example workflow:
+
+    Filter: source:steam && achievements:no
+    Click header checkbox → toggles only these mods
+
+---
+
+##  5. Saved Options
+
+Irony automatically remembers:
+
+- Sort column  
+- Sort direction  
+- Filter text  
+
+Settings persist instantly.
+
+---
+
+##  6. Determining Achievement Compatibility
+
+Next to each mod, Irony shows an icon:
+
+- **Broken trophy** → the mod is not achievement compatible  
+- **Intact trophy** → the mod is achievement compatible  
+
+This integrates with filtering (`achievements:yes/no`).
+
+---
+
+##  7. Context Actions (Right-Click Menu)
+
+Right-click a mod to access advanced actions:
+
+**Open Mod File/Directory**  
+    Opens the mod folder in your file explorer.
+
+**Open Mod Url**  
+    Opens the mod’s homepage in your browser.
+
+**Open in Steam**  
+    Opens the mod’s Workshop page in the Steam client.
+
+**Copy Mod Url**  
+    Copies the mod homepage URL.
+
+**Check New Mods**  
+    Rescans workshop and local mod folders and generates descriptors.
+
+**Delete And Reload**  
+    Deletes descriptor for the selected mod and regenerates it.
+
+**Delete All And Reload**  
+    Deletes descriptors for all **visible** mods and regenerates them.  
+    Works well with filters.
+
+**Lock**  
+    Sets the readonly attribute on the descriptor file of the hovered mod.
+
+**Lock All**  
+    Locks descriptors for all **visible** mods.
+
+**Unlock / Unlock All**  
+    Removes the readonly attribute from descriptor files.
+
+---
+
+##  8. Notes
+
+- The Installed Mods panel does **not** control load order — Collections do.  
+- Selection controls activation; this panel shows only what exists on disk.  
+- Descriptor regeneration is safe and produces normalized files.

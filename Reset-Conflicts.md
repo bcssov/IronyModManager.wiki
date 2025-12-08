@@ -1,11 +1,10 @@
-# Reset Conflicts
 
 The **Reset Conflicts** tool allows you to manually reset the state of conflicts that were previously **resolved** or **ignored**, returning them to a fresh unresolved state.  
 This tool works alongside Irony's **automatic reset and cleanup system**, which is triggered when underlying mod data changes.
 
 ---
 
-# 1. How to Use Reset Conflicts
+### 1. How to Use Reset Conflicts
 
 1. Open the **Conflict Solver**  
 2. Click the **Reset Conflicts** button  
@@ -24,11 +23,11 @@ Related pages:
 
 ---
 
-# 2. What Manual Reset Does
+### 2. What Manual Reset Does
 
 Manual reset clears Irony's stored decision for that conflict.
 
-## Resetting a Resolved Conflict
+##  Resetting a Resolved Conflict
 - The previously generated resolved output is **removed** from the patch mod  
 - The “resolved” state marker is cleared  
 - The conflict appears again as **new/unresolved** the next time the solver loads (if it still exists)
@@ -37,7 +36,7 @@ Use this when you want to redo a merge manually.
 
 ---
 
-## Resetting an Ignored Conflict
+##  Resetting an Ignored Conflict
 - No patch files are affected  
 - The “ignored” marker is cleared  
 - The conflict appears again as **new/unresolved**
@@ -46,7 +45,7 @@ Use this when you want to review a previously ignored conflict.
 
 ---
 
-# 3. Automatic Reset (Irony’s Smart System)
+### 3. Automatic Reset (Irony’s Smart System)
 
 Irony automatically resets conflicts when it detects that the underlying data has changed.  
 This includes:
@@ -67,7 +66,7 @@ Automatic reset ensures that outdated resolves or ignores do not silently remain
 
 ---
 
-# 4. Automatic Cleanup (No Conflict Remaining)
+### 4. Automatic Cleanup (No Conflict Remaining)
 
 If the underlying conflict disappears completely — for example:
 
@@ -87,7 +86,7 @@ This behavior prevents “dangling overrides” in the patch collection.
 
 ---
 
-# 5. Visual Indicators (Automatic Reset Only)
+### 5. Visual Indicators (Automatic Reset Only)
 
 In the **Conflicted Objects** listbox:
 
@@ -100,7 +99,7 @@ Manual reset does **not** show any border.
 
 ---
 
-# 6. When to Use Manual Reset
+### 6. When to Use Manual Reset
 
 Use manual Reset Conflicts when:
 
@@ -114,7 +113,7 @@ Do **not** use manual reset to handle mod updates — Irony already handles thes
 
 ---
 
-# 7. Screenshot
+### 7. Screenshot
 
 ![2020-06-26_21-09-59](https://user-images.githubusercontent.com/5864390/85892560-71a71c80-b7f1-11ea-8c69-27b1cffdafcd.png)
 

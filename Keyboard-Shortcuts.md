@@ -1,13 +1,12 @@
-# Keyboard Shortcuts
 
 Irony provides a wide range of keyboard shortcuts to speed up navigation, conflict resolution, and mod ordering.  
 Shortcuts react to the **currently active window** and often to the **hovered item**.
 
 ---
 
-# 1. Main Screen
+### 1. Main Screen
 
-## Collection Mods Area
+##  Collection Mods Area
 Shortcuts apply to the mod currently **hovered** or selected in the Collection Mods list.
 
 | Hotkey | Action |
@@ -23,11 +22,11 @@ Shortcuts apply to the mod currently **hovered** or selected in the Collection M
 
 ---
 
-# 2. Conflict Solver
+### 2. Conflict Solver
 
 These shortcuts apply inside the Conflict Solver, including the Merge Viewer.
 
-## Navigation
+##  Navigation
 
 | Hotkey | Action |
 |--------|--------|
@@ -42,7 +41,7 @@ These shortcuts apply inside the Conflict Solver, including the Merge Viewer.
 
 ---
 
-## Definition Selection (Merge Viewer)
+##  Definition Selection (Merge Viewer)
 
 | Hotkey | Action |
 |--------|--------|
@@ -51,7 +50,7 @@ These shortcuts apply inside the Conflict Solver, including the Merge Viewer.
 
 ---
 
-## Conflict Actions
+##  Conflict Actions
 
 | Hotkey | Action |
 |--------|--------|
@@ -62,7 +61,7 @@ These shortcuts apply inside the Conflict Solver, including the Merge Viewer.
 
 ---
 
-## Text / Block Copy Actions
+##  Text / Block Copy Actions
 
 | Hotkey | Action |
 |--------|--------|
@@ -74,7 +73,7 @@ These shortcuts apply inside the Conflict Solver, including the Merge Viewer.
 
 ---
 
-## Conflict Solver Undo / Redo
+##  Conflict Solver Undo / Redo
 
 | Hotkey | Action |
 |--------|--------|
@@ -83,7 +82,7 @@ These shortcuts apply inside the Conflict Solver, including the Merge Viewer.
 
 ---
 
-# Summary
+### Summary
 
 Irony’s keyboard shortcuts are designed to streamline mod ordering, conflict navigation, and merge editing.  
 Learning just a handful of these dramatically speeds up workflow — especially when resolving a large number of conflicts.

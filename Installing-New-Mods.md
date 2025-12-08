@@ -1,4 +1,3 @@
-# Installing New Mods
 
 Irony Mod Manager does **not** install mods itself.  
 Mods must be installed through the game’s platform (Steam, Paradox Mods, manual folders), and Irony will detect them automatically.
@@ -7,7 +6,7 @@ This page explains how mods are installed depending on the platform and how to e
 
 ---
 
-## Steam Workshop Mods
+##  Steam Workshop Mods
 
 To install a mod from Steam:
 
@@ -23,7 +22,7 @@ Irony will detect the mod as soon as Steam finishes downloading it.
 
 ---
 
-## Paradox Mods
+##  Paradox Mods
 
 To install a mod from Paradox Mods:
 
@@ -36,7 +35,7 @@ To install a mod from Paradox Mods:
 
 ---
 
-## Local Mods
+##  Local Mods
 
 Local mods are mods placed manually in the game’s mod folder.
 
@@ -59,7 +58,7 @@ To install a local mod:
 
 ---
 
-## Forcing Irony to Detect Newly Installed Mods
+##  Forcing Irony to Detect Newly Installed Mods
 
 If you installed a mod and it does not appear immediately, use:
 
@@ -78,7 +77,7 @@ Any new mods found will be added automatically.
 
 ---
 
-## Descriptor Requirements
+##  Descriptor Requirements
 
 A mod must contain:
 
@@ -89,7 +88,7 @@ If the descriptor is missing, corrupted, or incomplete, Irony will show a popup 
 
 ---
 
-## Summary
+##  Summary
 
 - Steam → Subscribe → wait → Irony detects  
 - Paradox Mods → Subscribe → Launcher downloads → Irony detects  

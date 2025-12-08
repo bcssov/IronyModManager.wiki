@@ -1,4 +1,3 @@
-# Irony Mod Manager Documentation
 
 Welcome to the official Irony Mod Manager Wiki.  
 This documentation provides detailed information about Irony’s features, workflows, configuration options, and advanced tools.
@@ -10,7 +9,7 @@ If you are new to Irony, start with the **[New User Checklist](New-User-Checklis
 
 ---
 
-## 🔰 Getting Started
+##  🔰 Getting Started
 
 If you're just beginning with Irony:
 
@@ -23,7 +22,7 @@ Irony works on Windows, Linux and macOS, and supports portable operation on all 
 
 ---
 
-## 🧩 Key Features (Overview)
+##  🧩 Key Features (Overview)
 
 Irony offers:
 
@@ -38,7 +37,7 @@ Irony offers:
 
 ---
 
-## 📚 Documentation Structure
+##  📚 Documentation Structure
 
 Use the sidebar to navigate through:
 
@@ -69,7 +68,7 @@ Use the sidebar to navigate through:
 
 ---
 
-## 🔍 Additional Resources
+##  🔍 Additional Resources
 
 For release notes, downloads, and platform-specific installation steps, refer to the GitHub Releases page.
 
@@ -77,7 +76,7 @@ For interactive help, tutorials, and discussions, visit the Irony Discord commun
 
 ---
 
-## 📩 Need Help?
+##  📩 Need Help?
 
 If you encounter issues:
 

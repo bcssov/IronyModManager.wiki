@@ -1,11 +1,10 @@
-# Conflicted Objects
 
 The **Conflicted Objects** view shows all detected conflicts for the currently selected collection.  
 It presents a structured, game-logic hierarchy where you can inspect definitions, understand which mods touch the same objects, and open them in the Merge Viewer for resolution → [Merge Viewer](Merge-Viewer).
 
 ---
 
-# 1. Overview
+### 1. Overview
 
 Conflicted Objects are displayed in two parts:
 
@@ -19,9 +18,9 @@ This view is the starting point for analyzing and fixing mod conflicts.
 
 ---
 
-# 2. Navigating Conflicts
+### 2. Navigating Conflicts
 
-## Conflict Hierarchy Dropdown
+##  Conflict Hierarchy Dropdown
 
 The dropdown displays all conflicted files and logic nodes Irony has detected.  
 Each entry expands the game’s internal structure, allowing you to drill down to the exact definition that has conflicting contributors.
@@ -37,7 +36,7 @@ Simply select a node to load its definitions in the listbox.
 
 ---
 
-## Definitions Listbox
+##  Definitions Listbox
 
 After selecting a node, the listbox shows all definitions inside that file that have conflicts.
 
@@ -49,7 +48,7 @@ Selecting a definition loads it into the Merge Viewer → [Merge Viewer](Merge-V
 
 ---
 
-# 3. Reset Indicators
+### 3. Reset Indicators
 
 Irony automatically **resets conflicts** when it detects that mod files have changed  
 (for example, a mod author updated a file after you previously resolved or ignored a conflict).
@@ -66,7 +65,7 @@ You can filter to only show reset conflicts by enabling:
 
 ---
 
-# 4. Invalid Objects
+### 4. Invalid Objects
 
 Occasionally, Irony can detect **invalid definitions**.  
 This analysis is powered by CWTools.
@@ -87,27 +86,27 @@ These issues may prevent a mod from working correctly in-game.
 
 ---
 
-# 5. Developer Overrides
+### 5. Developer Overrides
 
 Mod developers can instruct Irony how to treat certain files or definitions.
 
 Irony supports three special comment directives:
 
-## 1. Fallback to Simple Parser
+##  1. Fallback to Simple Parser
 ```
-# Dear Irony please fallback to simple parser
+### Dear Irony please fallback to simple parser
 ```
 Forces Irony to bypass CWTools parsing for this file and use a less strict parser.
 
-## 2. Ignore Entire File (placeholder)
+##  2. Ignore Entire File (placeholder)
 ```
-# Irony this is a placeholder file please ignore it
+### Irony this is a placeholder file please ignore it
 ```
 Irony will ignore duplicate detection inside this file.
 
-## 3. Ignore Specific Definitions (placeholder objects)
+##  3. Ignore Specific Definitions (placeholder objects)
 ```
-# Irony these are placeholder objects please ignore them: id1,id2
+### Irony these are placeholder objects please ignore them: id1,id2
 ```
 Only the listed definition IDs will be ignored.
 
@@ -120,7 +119,7 @@ This is intentional to prevent mod load order issues.
 
 ---
 
-# 6. Tips for Modders
+### 6. Tips for Modders
 
 - Use placeholder ignore comments for prototype or empty files  
 - Use fallback parser for files with non-standard syntax  
@@ -130,7 +129,7 @@ This is intentional to prevent mod load order issues.
 
 ---
 
-# Summary
+### Summary
 
 The **Conflicted Objects** view provides:
 
