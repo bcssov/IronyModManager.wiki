@@ -36,7 +36,7 @@ After adjusting DLC checkboxes, press **Close** to apply.
 
 # 3. Options Screen Overview
 
-![options_screen](2021-02-19_20-17-25.png)
+![pptions-screen](https://user-images.githubusercontent.com/5864390/108550534-fac61300-72ee-11eb-91f2-34e05e440570.png)
 
 The options screen is divided into several categories:
 
@@ -172,7 +172,7 @@ Begins the update process when a new version is available.
 
 On first run, Irony displays:
 
-![update_check](update_check.png)
+![update_check](https://user-images.githubusercontent.com/5864390/94176785-e7765f00-fe98-11ea-8b8a-a97a161b4616.png)
 
 If allowed, Irony checks the feed:
 
@@ -184,7 +184,7 @@ Which lists available releases.
 
 ### When updates are found:
 
-![updates_available](updates_available.png)
+![updates_available](https://user-images.githubusercontent.com/5864390/94177052-44721500-fe99-11ea-9cd3-51a19cc4b1b6.png)
 
 ### Download Behavior
 Update packages are stored in:
