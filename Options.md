@@ -112,7 +112,7 @@ Path to the external editor binary (e.g. `winmerge.exe`, `code.exe`).
 Arguments passed when launching the external editor.
 
 Working examples may be shared here:  
-https://github.com/bcssov/IronyModManager/discussions/176
+[https://github.com/bcssov/IronyModManager/discussions/176](https://github.com/bcssov/IronyModManager/discussions/176)
 
 ---
 

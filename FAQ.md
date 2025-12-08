@@ -14,7 +14,7 @@ Changes you make in Irony are applied directly to the game’s mod registry in a
 ### Q: Does drag-and-drop support multiple items?
 Not yet. Multi-select drag-and-drop is planned.  
 You can track the feature request here:  
-https://github.com/bcssov/IronyModManager/issues/12
+[https://github.com/bcssov/IronyModManager/issues/12](https://github.com/bcssov/IronyModManager/issues/12)
 
 ---
 
@@ -122,7 +122,7 @@ Ensure `xwayland` is installed if using X11 fallback.
 
 ### Q: Irony fails to launch on macOS Catalina.
 See:  
-https://github.com/bcssov/IronyModManager/issues/119
+[https://github.com/bcssov/IronyModManager/issues/119](https://github.com/bcssov/IronyModManager/issues/119)
 
 This is related to Apple’s notarization and quarantine system.
 
@@ -160,8 +160,8 @@ Digitally signed binaries would prevent false positives, but code signing is exp
 ### Q: Irony is crashing on startup on Windows.
 Install the Microsoft Visual C++ 2017 Redistributable:
 
-- x86: https://aka.ms/vs/16/release/vc_redist.x86.exe  
-- x64: https://aka.ms/vs/16/release/vc_redist.x64.exe  
+- x86: [https://aka.ms/vs/16/release/vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
+- x64: [https://aka.ms/vs/16/release/vc_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe)
 
 ---
 

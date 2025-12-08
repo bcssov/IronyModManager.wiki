@@ -170,7 +170,7 @@ To remove a rule, simply delete its line and save again.
 
 You can share your Ignore Rules configurations or see examples from other users in the community discussion:
 
-https://github.com/bcssov/IronyModManager/discussions/156
+[https://github.com/bcssov/IronyModManager/discussions/156](https://github.com/bcssov/IronyModManager/discussions/156)
 
 ---
 
