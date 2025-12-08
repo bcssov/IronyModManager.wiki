@@ -39,3 +39,4 @@
 
 - [FAQ](FAQ)
 - [Privacy Policy](Privacy-Policy)
+- [Credits](Credits)
