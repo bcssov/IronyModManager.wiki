@@ -72,6 +72,9 @@ Use the sidebar to navigate through:
 
 For release notes, downloads, and platform-specific installation steps, refer to the GitHub Releases page.
 
+Official Irony Mod Manager binaries are published on GitHub Releases.  
+Package managers such as winget and AUR source their downloads from there.
+
 For interactive help, tutorials, and discussions, visit the Irony Discord community.
 
 ---
