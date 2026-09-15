@@ -162,8 +162,10 @@ If enabled, Irony may update to:
 
 If disabled, only stable releases are used.
 
-##  Download and Install
-Begins the update process when a new version is available.
+##  Download and Install / Open Release Page
+On Windows and Linux, **Download and Install** begins the existing update process when a new version is available.
+
+On macOS, automatic installation is disabled. **Open Release Page** opens the official GitHub Releases page so you can download and replace either the recommended `.app` bundle or portable build manually.
 
 ---
 
@@ -192,7 +194,7 @@ Update packages are stored in:
 %AppData%/Mario/IronyModManager-Updates
 ```
 
-Files are signature-verified and then installed depending on installation type.
+On Windows and Linux, downloaded files are signature-verified and installed according to the installation type. On macOS, update checking remains available, but Irony does not download or execute the updater helper.
 
 ---
 
@@ -204,12 +206,18 @@ Files are signature-verified and then installed depending on installation type.
 - Irony closes  
 - Updater copies new files into the install directory  
 - Irony restarts  
-- On macOS/Linux: executable permissions restored (`chmod +x`)
+- On Linux: executable permissions restored (`chmod +x`)
 
 ##  2. Installer Installation
 - Zip is unpacked  
 - Setup installer is launched  
 - Update applies via installer UI
+
+##  3. macOS Manual Update
+- Irony checks the existing update feed and displays release information
+- **Open Release Page** opens the official GitHub Releases page
+- Download the latest macOS bundle or portable fallback and replace the existing copy manually
+- No downloaded updater helper is executed
 
 Update files remain for ~3 days before automatic cleanup.
 

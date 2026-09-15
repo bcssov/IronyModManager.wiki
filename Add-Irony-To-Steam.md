@@ -8,7 +8,7 @@ This is useful if you want:
 - Steam overlay behavior (Windows)  
 - Automatic game pre-selection when launching Irony  
 
-Irony works as a **native app** on Windows, Linux, and macOS.  
+Irony provides platform-specific builds for Windows, Linux, and macOS.
 On Linux, **Proton is NOT required** because Irony provides a native Linux binary.
 
 ---
@@ -24,7 +24,8 @@ On Linux, **Proton is NOT required** because Irony provides a native Linux binar
    or click **Browse…** and locate the executable:
 
    - **Windows:** `IronyModManager.exe`  
-   - **Linux/macOS:** `IronyModManager`  
+   - **Linux:** `IronyModManager`
+   - **macOS:** `IronyModManager.app` (recommended bundle), or `IronyModManager` from the portable fallback
 
 ![2](https://user-images.githubusercontent.com/5864390/109973556-d4de3c80-7cf8-11eb-95d7-351b3abbf0c9.png)
 

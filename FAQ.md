@@ -120,11 +120,19 @@ Ensure `xwayland` is installed if using X11 fallback.
 
 ---
 
-### Q: Irony fails to launch on macOS Catalina.
-See:  
-[https://github.com/bcssov/IronyModManager/issues/119](https://github.com/bcssov/IronyModManager/issues/119)
+### Q: How do I install and update Irony on macOS?
+The recommended download is `IronyModManager-osx-x64-app.tar.gz`. Extract it using a method that preserves Unix executable permissions, then open `IronyModManager.app` from Finder. The bundle is an unsigned, unnotarized convenience bundle—not a native installer—so macOS may require its normal approval flow for downloaded unsigned software. The 1.28 bundle has been verified to launch from Finder on macOS 11.
 
-This is related to Apple’s notarization and quarantine system.
+The portable fallback is `osx-x64.zip`. Extract it, open Terminal in the extracted directory, and run:
+
+```
+chmod +x IronyModManager
+./IronyModManager
+```
+
+Irony still checks for updates on macOS, but installation is manual. When an update is available, select **Open Release Page**, download the preferred macOS build, and replace the existing copy. Irony does not run the downloaded updater helper on macOS.
+
+For older launch troubleshooting, see [issue #119](https://github.com/bcssov/IronyModManager/issues/119).
 
 ---
 
@@ -146,7 +154,7 @@ You must repeat step 3 for each Terminal session unless you make the limit perma
 
 ### 5. Updates & Crashes
 
-### Q: Irony crashes unexpectedly or auto-update fails.
+### Q: Irony crashes unexpectedly or an update fails.
 Most commonly caused by:
 
 - Antivirus blocking Irony  
@@ -154,6 +162,8 @@ Most commonly caused by:
 - System-level restrictions  
 
 Digitally signed binaries would prevent false positives, but code signing is expensive.
+
+On macOS, automatic update installation is intentionally unavailable; use **Open Release Page** and replace the application manually.
 
 ---
 

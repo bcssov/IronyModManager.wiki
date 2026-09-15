@@ -18,7 +18,7 @@ If you're just beginning with Irony:
 - Understand how to create and manage a Collection → **[Collection Mods](Collection-Mods)**  
 - Explore sorting, filtering, and basic UI elements → **[Mod Filter](Mod-Filter)**  
 
-Irony works on Windows, Linux and macOS, and supports portable operation on all platforms.
+Irony works on Windows, Linux and macOS. macOS users can use the unsigned Finder convenience bundle or the portable fallback; see the [macOS FAQ](FAQ#q-how-do-i-install-and-update-irony-on-macos).
 
 ---
 
