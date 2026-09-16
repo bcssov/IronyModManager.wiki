@@ -11,11 +11,11 @@ Filtering is available in the **Installed Mods** panel:
 
 ##  Basic Filtering
 
-Typing any text will show all mods whose name or remote ID **contains** the search term.
+Typing any text will show all mods whose canonical name, user-defined display alias, or remote ID **contains** the search term. Aliases are local display preferences; they do not rename the mod or change its collection identity.
 
 Examples:
 
-- `star` → matches “Star Wars Mod”, “Starlane Improvements”  
+- `star` → matches “Star Wars Mod”, “Starlane Improvements”, or an alias containing “star”
 - `1234` → matches mods with remote ID containing 1234  
 
 Matching is **partial** and **case-insensitive**.
