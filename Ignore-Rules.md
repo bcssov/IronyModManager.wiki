@@ -125,7 +125,55 @@ This interacts with the Conflict Filter’s “count settings.”
 
 ---
 
-##  3.8 Wildcards
+##  3.8 Exact Mod Set Rules
+
+Irony 1.28 adds Exact Mod Set rules for conflicts that should be hidden only when the complete set of participating mods matches the rule.
+
+For example:
+
+```
+modSet:"Mod A","Mod B"
+```
+
+This rule matches conflicts involving exactly **Mod A + Mod B**. Participant order does not matter, so **Mod B + Mod A** also matches.
+
+It does not match:
+
+- Mod A only
+- Mod B only
+- Mod A + Mod B + Mod C
+- Mod A + Mod C
+
+An Exact Mod Set rule uses set equality: every named mod must participate, and no additional mod may participate. It is not a count threshold, mod priority, winner/loser rule, or automatic conflict resolution.
+
+### 3.8.1 Quoted Mod Names
+
+Every mod name must be quoted. Inside a quoted name, use `\"` for a literal double quote and `\\` for a literal backslash:
+
+```
+modSet:"Some \"Quoted\" Mod","Other Mod"
+modSet:"Some \\ Strange Mod","Other Mod"
+```
+
+Commas, spaces, Unicode characters, `%`, and `--` may appear inside quoted names. Exact Mod Set rules use canonical mod names; local aliases are for presentation only and do not change persisted rule identity.
+
+### 3.8.2 Managing Exact Mod Set Rules
+
+Open **Ignore Exact Mod Set** in the Conflict Solver to view valid persisted rules as readable mod-name combinations.
+
+- **Add** opens a list of active collection mods. Select every mod that belongs to the exact set, then choose **Save**. **Cancel** returns without making a change.
+- **Delete** removes the selected Exact Mod Set rule without changing unrelated Ignore Rules.
+- In Analysis/read-only mode, the manager shows **Preview only**. Existing rules remain visible, but Add and Delete are unavailable.
+
+The raw **Ignore Rules** editor remains available for direct manual editing. Exact Mod Set rules work alongside path, `modName`, `count`, comment, Ignore Game Mods, and self-conflict settings. Malformed `modSet:` text is preserved in the editor but does not match conflicts.
+
+### 3.8.3 Compatibility with Older Irony Versions
+
+Exact Mod Set rules are new in Irony 1.28. Irony v1.27.199 does not understand `modSet:` semantics and interprets these lines as ordinary path/wildcard rules. Normal round-trips preserve the text, so returning the preserved state to 1.28 restores its meaning, but deleting or replacing Conflict Solver state in an older version can permanently remove the rule. Do not rely on older releases to evaluate or manage Exact Mod Set rules.
+
+---
+
+##  3.9 Wildcards
 
 Wildcards allow matching file name patterns:
 
@@ -145,6 +193,7 @@ Irony processes rules as follows:
 - Rules apply before conflicts are displayed.  
 - Exceptions (`!path`) override earlier path rules.  
 - Mod exclusions always apply (subject to count rules).  
+- Exact Mod Set rules apply only when the complete participating mod set is equal to the configured set.
 - Wildcards allow simple pattern matching for filenames.  
 - Ignore Rules work **alongside** the Conflict Filter.
 
@@ -162,7 +211,7 @@ Click **Save** in the Ignore Rules editor and Irony will immediately:
 
 No restart is required.
 
-To remove a rule, simply delete its line and save again.
+To remove a rule, simply delete its line and save again. Exact Mod Set rules can also be added and deleted through the **Ignore Exact Mod Set** manager.
 
 ---
 
