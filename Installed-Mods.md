@@ -28,7 +28,7 @@ See **[Filter Mods](Mod-Filter)** for the full syntax reference.
 
 Filtering supports:
 
-- Mod name  
+- Canonical mod name or local alias
 - Remote ID  
 - All advanced operators and field filters  
 
@@ -80,6 +80,12 @@ Example workflow:
     Filter: source:steam && achievements:no
     Click header checkbox → toggles only these mods
 
+### 4.2 Mod Aliases
+
+Right-click a mod and choose **Set alias** to give it an Irony-local display name. Use **Edit alias** to change it or **Clear alias** to return to the canonical mod name. The same actions are available from **Collection Mods**.
+
+Aliases help identify mods in large lists and are included in normal search. They do not rename descriptor files or change Steam/Paradox metadata, collection identity, load order, patch/merge behavior, or Apply/Launch behavior. Sorting by **Name** continues to use the canonical mod name.
+
 ---
 
 ##  5. Saved Options
@@ -120,6 +126,10 @@ Right-click a mod to access advanced actions:
 
 **Copy Mod Url**  
     Copies the mod homepage URL.
+
+**Set alias / Edit alias / Clear alias**
+
+Manages an Irony-local display name without changing the actual mod.
 
 **Check New Mods**  
     Rescans workshop and local mod folders and generates descriptors.

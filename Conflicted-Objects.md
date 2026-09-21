@@ -16,6 +16,8 @@ Selecting a definition opens the **Merge Viewer**, where differences between mod
 
 This view is the starting point for analyzing and fixing mod conflicts.
 
+Before displaying results, Irony also applies a conservative equivalence check that can suppress candidates differing only in safe top-level ordering or casing. Nested or order-sensitive differences remain visible as conflicts; this filtering is automatic and has no user setting.
+
 ---
 
 ### 2. Navigating Conflicts

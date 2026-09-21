@@ -11,6 +11,15 @@ Changes you make in Irony are applied directly to the game’s mod registry in a
 
 ---
 
+### Q: What happens if a configured mod source becomes unavailable?
+Irony does not treat a filesystem, permission, or provider failure as proof that all mods disappeared. It preserves the last known-good mod and collection state and places only the affected game in a protected state so unsafe changes cannot be written.
+
+Fix the unavailable source or permissions, then restart Irony. Changing the game’s **Data / User Directory** or **Custom Mod Directory** in Options also triggers controlled validation before operations resume. Irony does not request elevation or introduce a UAC workflow.
+
+Individual unavailable collection members remain as disabled placeholders rather than being silently removed. See [Collection Mods](Collection-Mods#missing-or-unavailable-mods).
+
+---
+
 ### Q: Does drag-and-drop support multiple items?
 Not yet. Multi-select drag-and-drop is planned.  
 You can track the feature request here:  

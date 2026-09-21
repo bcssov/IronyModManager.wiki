@@ -53,6 +53,8 @@ Exports:
 1. Collection data (name, mod order)
 2. Patch collection mod (if it exists)
 
+Collection metadata retains unavailable members so the logical collection can be restored when those mods become available again.
+
 ##  Additional Export Options (`...` menu)
 
 ### Export Order Only
@@ -145,6 +147,21 @@ Irony remembers:
 - Sort order  
 - Search text  
 
+##  Missing or Unavailable Mods
+
+If a collection member is not currently installed or its source is unavailable, Irony keeps it in **Collection Mods** as a clearly marked, disabled placeholder. It is not shown in **Installed Mods**, but its collection position, metadata, and local alias are preserved. Imported collections preserve unavailable members in the same way.
+
+- Right-click the placeholder and choose **Remove from collection** to remove it intentionally.
+- Undo/Redo can restore logical collection membership even while the mod remains unavailable.
+- Installing or restoring the real mod lets Irony resolve the placeholder normally again.
+- Missing entries are excluded from file-dependent and achievement checks.
+
+This behavior prevents a temporary missing folder, disconnected provider, or incomplete import from silently deleting collection membership.
+
+##  Mod Aliases
+
+Right-click either an available or unavailable collection member to **Set alias**, **Edit alias**, or **Clear alias**. An alias is only an Irony-local display name; it does not change canonical identity, ordering, or game metadata. See [Installed Mods](Installed-Mods#42-mod-aliases).
+
 ---
 
 ### 6. Patch Mod Controls
@@ -214,6 +231,8 @@ Copies the mod’s homepage URL.
 ##  Apply
 Writes the collection load order to the Paradox Launcher / game registry.
 
+Unavailable members are skipped and are not written into the effective game load order. Irony warns that they were skipped while keeping them in the collection; available members are still applied.
+
 Note:  
 Changes done directly in Paradox Launcher do **not** sync back to Irony.
 
@@ -221,10 +240,14 @@ Changes done directly in Paradox Launcher do **not** sync back to Irony.
 Applies the collection and runs the configured executable.  
 If Steam is required but not running, Irony will start Steam first.
 
+If the collection contains unavailable members, Irony warns before handing focus to the game and then continues with the available members.
+
 ##  Resume Game
 Launches the game and loads the **last saved** game automatically.
 
 Shown only when a valid `continue_game.json` exists.
+
+The same unavailable-member warning and skip behavior applies before resuming.
 
 ---
 

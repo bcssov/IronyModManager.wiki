@@ -4,10 +4,12 @@ Filtering supports partial matching, logical operators, negation, and field-spec
 
 This system is powerful and flexible, allowing both simple searches and complex filters.
 
-Use the **Advanced Filter** button beside the search box to construct common name, source, selected-state, achievement, and version filters visually. Applying it writes an ordinary query into the same search box; you can still edit that text directly to use the full syntax documented below.
+Use the **Advanced Filter** button beside the search box to construct common filters visually. It provides fields for **Name / Alias / Remote ID**, **Source**, **Selected**, **Achievements**, and version inclusion or exclusion. Applying it writes an ordinary query into the same search box; you can still edit that text directly to use the full syntax documented below.
 
-Filtering is available in the **Installed Mods** panel:  
-→ [Installed Mods](Installed-Mods)
+Filtering and Advanced Filter are shared by the **Installed Mods** and **Collection Mods** panels:
+
+- [Installed Mods](Installed-Mods)
+- [Collection Mods](Collection-Mods)
 
 ---
 

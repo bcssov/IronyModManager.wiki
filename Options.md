@@ -4,7 +4,7 @@ These settings control language, themes, game paths, editor integration, update 
 
 ---
 
-### 1. General Options
+### 1. Application Controls Outside the Options Panel
 
 ##  Language
 Selects the application UI language.
@@ -35,21 +35,38 @@ After adjusting DLC checkboxes, press **Close** to apply.
 
 ### 3. Options Screen Overview
 
-![pptions-screen](https://user-images.githubusercontent.com/5864390/108550534-fac61300-72ee-11eb-91f2-34e05e440570.png)
+The Options panel is divided into four categories:
 
-The options screen is divided into several categories:
+- **Application Options**
+- **Game Options**
+- **Conflict Solver**
+- **Update Options**
 
-- Game Options  
-- External Editor Options  
-- Conflict Solver Options  
-- Mod Merge Options  
-- Update Options  
-
-Each section is described below.
+The panel adapts to constrained or high-scaling displays and can be scrolled when all settings do not fit at once. Each category is described below.
 
 ---
 
-### 4. Game Options
+### 4. Application Options
+
+##  Notification Position
+Controls where Irony displays in-app notifications.
+
+##  External Editor
+Configures the third-party merge/diff tool used by the Conflict Solver.
+
+### Editor Executable
+Path to the external editor binary (for example, `winmerge.exe` or `code.exe`).
+
+### Editor Args
+Arguments passed when launching the external editor.
+
+Working examples may be shared here:
+
+[https://github.com/bcssov/IronyModManager/discussions/176](https://github.com/bcssov/IronyModManager/discussions/176)
+
+---
+
+### 5. Game Options
 
 ##  Configure All
 Automatically detects game paths and settings when you select the **root installation folder**.
@@ -69,7 +86,7 @@ Path to the file Irony should launch when “Launch Game” is pressed.
 ##  Game Args
 Additional command-line arguments to pass to the game executable.
 
-##  Data Directory
+##  Data / User Directory
 Location where the game stores:
 
 - settings  
@@ -87,6 +104,8 @@ If enabled, this folder also becomes the location for:
 - merged mods  
 - patch mods  
 
+Changing the **Data / User Directory** or **Custom Mod Directory** triggers a controlled rescan. If the current game was placed in a protected state because a configured source became unavailable, Irony validates the replacement before allowing modifying operations again.
+
 ##  Refresh Descriptors Before Playing
 Before launching the game, Irony:
 
@@ -99,20 +118,14 @@ Useful for stale or partially written `.mod` files.
 If enabled, Irony closes automatically after launching the game.  
 If disabled, it remains open.
 
----
 
-### 5. External Editor Options
+##  Mod Merge Options
 
-Used in the Conflict Solver to open the virtual definition in a third-party merge/diff tool.
+### Mod Template
+Naming format for individually compressed-merge mods. It must include `{Name}` and `{Merged}`.
 
-##  Editor Executable
-Path to the external editor binary (e.g. `winmerge.exe`, `code.exe`).
-
-##  Editor Args
-Arguments passed when launching the external editor.
-
-Working examples may be shared here:  
-[https://github.com/bcssov/IronyModManager/discussions/176](https://github.com/bcssov/IronyModManager/discussions/176)
+### Collection Template
+Naming format for merged collections. It must include `{Name}` and `{Merged}`.
 
 ---
 
@@ -129,25 +142,7 @@ Customize colors used in the new diff viewer.
 (Does not affect the legacy merge viewer.)
 ---
 
-### 7. Mod Merge Options
-
-##  Mod Template
-Naming format for individually compressed-merge mods.  
-Must include:
-
-- `{Name}`  
-- `{Merged}`
-
-##  Collection Template
-Naming format for merged collections.  
-Must include:
-
-- `{Name}`  
-- `{Merged}`
-
----
-
-### 8. Update Options
+### 7. Update Options
 
 ##  Check for Updates at Startup
 Automatically checks Irony's update feed each time the application starts.
@@ -162,6 +157,9 @@ If enabled, Irony may update to:
 
 If disabled, only stable releases are used.
 
+##  Check for Updates
+Runs an update check immediately. When a release is available, this category shows its version information, changelog, and the actions supported on the current platform.
+
 ##  Download and Install / Open Release Page
 On Windows and Linux, **Download and Install** begins the existing update process when a new version is available.
 
@@ -169,23 +167,15 @@ On macOS, automatic installation is disabled. **Open Release Page** opens the of
 
 ---
 
-### 9. Understanding the Update Process
+### 8. Understanding the Update Process
 
-On first run, Irony displays:
-
-![update_check](https://user-images.githubusercontent.com/5864390/94176785-e7765f00-fe98-11ea-8b8a-a97a161b4616.png)
-
-If allowed, Irony checks the feed:
+When update checking is enabled, Irony checks the feed at startup. You can also run a check manually from **Update Options**:
 
 ```
 https://bcssov.github.io/IronyModManager/appcast.xml
 ```
 
-Which lists available releases.
-
-### When updates are found:
-
-![updates_available](https://user-images.githubusercontent.com/5864390/94177052-44721500-fe99-11ea-9cd3-51a19cc4b1b6.png)
+When an update is found, **Update Options** displays the available version, release information/changelog, and the actions supported on the current platform. Windows and Linux can use the existing download/install flow; macOS provides **Open Release Page** for manual replacement.
 
 ### Download Behavior
 Update packages are stored in:
@@ -198,7 +188,7 @@ On Windows and Linux, downloaded files are signature-verified and installed acco
 
 ---
 
-### 10. Installation Types
+### 9. Installation Types
 
 ##  1. Portable Installation
 - Zip is unpacked  
